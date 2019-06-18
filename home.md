@@ -1,5 +1,20 @@
 # Welcome to the repository containing the python implementation of VIEW
-TODO: add a short description of VIEW
+VIEW is a general purpose tool to analyze calcium imaging data of responses to sensory stimuli. 
+Its philosophy is two-dimensional.
+
+Dimension one - data handling: Data is treated in five steps. 
+(1) load data, 
+(2) calculate signals - e.g. ratio, 
+(3) apply corrections using another data set - e.g. subtract air measurement
+(4) create additional information - e.g. a map of localities for each glomerulus
+(5a) analyze data and generate output, interactively - e.g. time traces or false-color coded images.
+(5b) analyze data and generate output, offline - using a list that controls which datasets to analyze.
+Importantly, 5a and 5b use exactly the same code. 
+Each of these steps offers a variety of options controlled by "flags" (e.g. different data formats, movement corrections, definitions for glomerulus location, format of output data). The sequential nature means new modules can be implemented easily.
+ 
+Dimension two - data analysis process: the user has interactive access to the data in order to evaluate it, and interactive access to all flag values, allowing the user to select the appropriate settings. Once the flags are chosen, the user generates a list of all measurements to be evaluated, and thus analyzes the entire dataset with identical settings, allowing for powerful (and correct) statistical analysis. 
+
+VIEW is based on a previous version written in IDL, mostly by Giovanni with the help of many people, and is now written in Python, mostly by Ajay, again with the help of many people, and including modules from various sources.
 
 # Installation
 1. [Clone](https://docs.gitlab.com/ee/gitlab-basics/command-line-commands.html#start-working-on-your-project) or [Download](https://docs.gitlab.com/ee/user/project/repository/#download-source-code) and unzip the repository to a folder
