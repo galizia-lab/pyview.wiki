@@ -3,12 +3,13 @@ VIEW is a general purpose tool to analyze calcium imaging data of responses to s
 Its philosophy is two-dimensional.
 
 Dimension one - data handling: Data is treated in five steps. 
-(1) load data, 
-(2) calculate signals - e.g. ratio, 
-(3) apply corrections using another data set - e.g. subtract air measurement
-(4) create additional information - e.g. a map of localities for each glomerulus
-(5a) analyze data and generate output, interactively - e.g. time traces or false-color coded images.
-(5b) analyze data and generate output, offline - using a list that controls which datasets to analyze.
+
+1. load data, 
+2. calculate signals - e.g. ratio, movement or bleach correction etc.
+3. apply corrections using another data set - e.g. subtract air measurement
+4. create additional information - e.g. a map of localities for each glomerulus
+5a. analyze data and generate output, interactively - e.g. time traces or false-color coded images.
+5b. analyze data and generate output, offline - using a list that controls which datasets to analyze.
 Importantly, 5a and 5b use exactly the same code. 
 Each of these steps offers a variety of options controlled by "flags" (e.g. different data formats, movement corrections, definitions for glomerulus location, format of output data). The sequential nature means new modules can be implemented easily.
  
