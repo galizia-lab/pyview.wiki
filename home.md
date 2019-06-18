@@ -8,8 +8,12 @@ Dimension one - data handling: Data is treated in five steps.
 2. calculate signals - e.g. ratio, movement or bleach correction etc.
 3. apply corrections using another data set - e.g. subtract air measurement
 4. create additional information - e.g. a map of localities for each glomerulus
-5.a analyze data and generate output, interactively - e.g. time traces or false-color coded images.
-5.b analyze data and generate output, offline - using a list that controls which datasets to analyze.
+5. report about the data
+
+ (a) analyze data and generate output, interactively - e.g. time traces or false-color coded images.
+
+ (b) analyze data and generate output, offline - using a list that controls which datasets to analyze.
+
 Importantly, 5a and 5b use exactly the same code. 
 Each of these steps offers a variety of options controlled by "flags" (e.g. different data formats, movement corrections, definitions for glomerulus location, format of output data). The sequential nature means new modules can be implemented easily.
  
