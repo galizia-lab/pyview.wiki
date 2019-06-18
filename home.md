@@ -14,7 +14,7 @@ Each of these steps offers a variety of options controlled by "flags" (e.g. diff
  
 Dimension two - data analysis process: the user has interactive access to the data in order to evaluate it, and interactive access to all flag values, allowing the user to select the appropriate settings. Once the flags are chosen, the user generates a list of all measurements to be evaluated, and thus analyzes the entire dataset with identical settings, allowing for powerful (and correct) statistical analysis. 
 
-VIEW is based on a previous version written in IDL, mostly by Giovanni with the help of many people, and is now written in Python, mostly by Ajay, again with the help of many people, and including modules from various sources.
+VIEW is based on a previous version written in IDL, mostly by Giovanni (1996-2015) with the help of many people, and is now written in Python, mostly by Ajay (2019), again with the help of many people, and including modules from various sources.
 
 # Installation
 1. [Clone](https://docs.gitlab.com/ee/gitlab-basics/command-line-commands.html#start-working-on-your-project) or [Download](https://docs.gitlab.com/ee/user/project/repository/#download-source-code) and unzip the repository to a folder
