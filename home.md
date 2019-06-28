@@ -53,3 +53,9 @@ view_CalcMethod: 3900
 **Important**: 
   * A space is necessarily required after the colon on every line.
   * The flag definitions in CSV format can be found [here](https://git.uni-konstanz.de/galizia/idl_python_translate/blob/master/idlview/flags_definition/flags_definition.csv).
+
+# Location of log files
+Every time VIEW is started, a log file is created with name "\started_at_<start time>.log" in:
+ 1. **Linux**: `<home directory>/.cache/VIEW/log/`
+ 2. **Windows**: `<home directory>\\AppData\\Local\\UKN-Neuro\\VIEW\\Logs`
+ 3. **Mac**: `<home directory>/Library/Logs/VIEW`
