@@ -21,7 +21,7 @@ VIEW is based on a previous version written in IDL, mostly by Giovanni (1996-201
 
 # Installation
 1. [Clone](https://docs.gitlab.com/ee/gitlab-basics/command-line-commands.html#start-working-on-your-project) or [Download](https://docs.gitlab.com/ee/user/project/repository/#download-source-code) and unzip the repository to a folder
-2. Create a new environment for analysis using conda ([guide](https://docs.conda.io/projects/conda/en/latest/user-guide/tasks/manage-environments.html)), pipenv ([guide](https://pipenv.readthedocs.io/en/latest/basics/#example-pipenv-workflow)), venv or any other python environment manager.
+2. Create a new **Python 3.7** environment for analysis using conda ([guide](https://docs.conda.io/projects/conda/en/latest/user-guide/tasks/manage-environments.html)), pipenv ([guide](https://pipenv.readthedocs.io/en/latest/basics/#example-pipenv-workflow)), venv or any other python environment manager. (**Please specify that a Python 3.7 environment is required when typing in the create command**)
 3. Activate the environment, for example using `conda activate <environment name>` or `pipenv shell`
 4. Install the package "idlview" using `pip install <path to the folder containing the repository>`
 5. Installation is complete!
