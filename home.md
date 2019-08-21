@@ -20,11 +20,6 @@ Dimension two - data analysis process: the user has interactive access to the da
 VIEW is based on a previous version written in IDL, mostly by Giovanni (1996-2015) with the help of many people, and is now written in Python, mostly by Ajay (2019), again with the help of many people, and including modules from various sources.
 
 
-# Usage
-1. Activate the environment, for example using `conda activate <environment name>` or `pipenv shell`
-2. Open a terminal/Powershell and navigate into the folder containing the repository `cd <path to the folder containing the repository>`
-3. Try launching VIEW with the command "view". If this fails, run the script "start_view_gui.py" using `python view/gui/start_view_gui.py`
-
 # Note about YML files and flags
 The first in running VIEW is specifying a YML flags file. This is a file formatted in [YAML](https://en.wikipedia.org/wiki/YAML) and contains one flag per line as follows:
 
