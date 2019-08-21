@@ -1,0 +1,14 @@
+# Note about YML files and flags
+The first in running VIEW is specifying a YML flags file. This is a file formatted in [YAML](https://en.wikipedia.org/wiki/YAML) and contains one flag per line as follows:
+
+```
+batchmode: False
+view_loadexp: 3
+view_CalcMethod: 3900
+......
+......
+```
+
+**Important**: 
+  * A space is necessarily required after the colon on every line.
+  * The flag definitions in CSV format can be found [here](https://git.uni-konstanz.de/galizia/idl_python_translate/blob/master/idlview/flags_definition/flags_definition.csv).
