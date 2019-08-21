@@ -20,20 +20,7 @@ Dimension two - data analysis process: the user has interactive access to the da
 VIEW is based on a previous version written in IDL, mostly by Giovanni (1996-2015) with the help of many people, and is now written in Python, mostly by Ajay (2019), again with the help of many people, and including modules from various sources.
 
 
-# Note about YML files and flags
-The first in running VIEW is specifying a YML flags file. This is a file formatted in [YAML](https://en.wikipedia.org/wiki/YAML) and contains one flag per line as follows:
 
-```
-batchmode: False
-view_loadexp: 3
-view_CalcMethod: 3900
-......
-......
-```
-
-**Important**: 
-  * A space is necessarily required after the colon on every line.
-  * The flag definitions in CSV format can be found [here](https://git.uni-konstanz.de/galizia/idl_python_translate/blob/master/idlview/flags_definition/flags_definition.csv).
 
 # Location of log files
 Every time VIEW is started, a log file is created with name "\started_at_<start time>.log" in:
