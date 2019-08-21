@@ -19,11 +19,7 @@ Dimension two - data analysis process: the user has interactive access to the da
 
 VIEW is based on a previous version written in IDL, mostly by Giovanni (1996-2015) with the help of many people, and is now written in Python, mostly by Ajay (2019), again with the help of many people, and including modules from various sources.
 
+# Contents
+See the links on the right
 
 
-
-# Location of log files
-Every time VIEW is started, a log file is created with name "\started_at_<start time>.log" in:
- 1. **Linux**: `<home directory>/.cache/VIEW/log/`
- 2. **Windows**: `<home directory>\\AppData\\Local\\UKN-Neuro\\VIEW\\Logs`
- 3. **Mac**: `<home directory>/Library/Logs/VIEW`
