@@ -13,4 +13,4 @@ view_CalcMethod: 3900
 **Important**: 
   * A space is necessarily required after the colon on every line.
   * The flag definitions in CSV format can be found [here](https://git.uni-konstanz.de/galizia/idl_python_translate/blob/master/idlview/flags_definition/flags_definition.csv).
-  * You can add comments, starting with a #
+  * You could add comments, starting with a #. However, in view, you can save all flag settings to the yml file, and that overwrites the .yml file with a version that does not contain the comments any more. 
