@@ -1,20 +1,41 @@
+# Pre-Installation
+1. Check if git is installed on your system by opening a terminal/Powershell and typing in "git --version". Otherwise, install it from [here](https://git-scm.com/downloads) (**Note On Windows**: When install Git for windows, in the dialog "Adjusting your PATH environment", choose "Git from command line and also from 3rd-party software)
+2. Make sure ssh is installed by opening a terminal/Powershell and typing in "ssh --version". Else install it. [Windows How-to](https://www.howtogeek.com/336775/how-to-enable-and-use-windows-10s-built-in-ssh-commands/), [Linux How-to](https://www.tecmint.com/install-openssh-server-in-linux/). Should be preinstalled on MAC.
+3. Create an ssh-key pair and add it to your account on this git server (git.uni-konstanz.de) ([How-to](https://docs.gitlab.com/ee/gitlab-basics/create-your-ssh-keys.html)).
+1. Create a new **Python 3.7** environment for analysis using conda ([guide](https://docs.conda.io/projects/conda/en/latest/user-guide/tasks/manage-environments.html)), pipenv ([guide](https://pipenv.readthedocs.io/en/latest/basics/#example-pipenv-workflow)), venv or any other python environment manager. (**Please specify that a Python 3.7 environment is required when typing in the create command**)
+2. Create a folder for organizing the source code of VIEW and projects on which it depends.
+3. Open a terminal/Powershell and navigate into the newly created folder and clone source code for VIEW, iltis and pyqt5 from this server:
+
+```
+git clone git@git.uni-konstanz.de:galizia/idl_python_translate.git
+git clone git@git.uni-konstanz.de:ajayrama.kumaraswamy/tillvisionio.git
+git clone git@git.uni-konstanz.de:ajayrama.kumaraswamy/iltis-pyqt5.git
+```
+7. Now you are ready to install VIEW!
+
+
 # Installation
-1. [Clone](https://docs.gitlab.com/ee/gitlab-basics/command-line-commands.html#start-working-on-your-project) or [Download](https://docs.gitlab.com/ee/user/project/repository/#download-source-code) and unzip the repository to a folder
-2. Create a new **Python 3.7** environment for analysis using conda ([guide](https://docs.conda.io/projects/conda/en/latest/user-guide/tasks/manage-environments.html)), pipenv ([guide](https://pipenv.readthedocs.io/en/latest/basics/#example-pipenv-workflow)), venv or any other python environment manager. (**Please specify that a Python 3.7 environment is required when typing in the create command**)
-3. Activate the environment, for example using `conda activate <environment name>` or `pipenv shell`
-4. [Optional] Checkout the particular version of view that you want to install (see [below](#choosing-particular-version))
-4. Install the package "view" using `pip install <path to the folder containing the repository>` <br> **NOTE:** you might be prompted, multiple times, for your password associated with your ssh key for git.uni-konstanz.de
-5. Installation is complete!
+1. Open a terminal/Powershell.
+2. Activate the environment created [above](#pre-installation), for example using `conda activate <environment name>` or `pipenv shell`
+3. [Optional] Checkout the particular version of view that you want to install (see [below](#choosing-particular-version)). Checking out the latest tag is recommended. If no tags exist, then use master.
+4. Navigate into the folder containing the source code of VIEW and projects it depends on (created [above](#pre-installation), Step 2)
+5. Install tillvisionio: `pip install ./tillvisionio` (**Note:** The "./" before "tillvisionio")<br> (**NOTE:** you might be prompted, multiple times, for your password associated with your ssh key for git.uni-konstanz.de)
+6. Install iltis: `pip install ./iltis-pyqt5`
+7. Install "view": `pip install ./idl_python_translate` 
+8. Installation is complete!
 
 # Choosing particular version
-* If you are downloading the code directly from Gitlab, then choose the appropriate tag and download the corresponding zip file.
-
-**OR**
-
-* If you have cloned the code with git, use the command "git checkout \<tag name\>" to checkout the particular version of the code before installing.
+Use the command "git checkout \<tag name\>" to checkout the particular version of the code before installing / updating (see [here](https://git.uni-konstanz.de/galizia/idl_python_translate/-/tags) for a list of tags).
 
 # Updating to latest version
-1. [Download](https://docs.gitlab.com/ee/user/project/repository/#download-source-code) the latest version of the code and unzip the repository to a folder **OR** [update your previously cloned repository](https://docs.gitlab.com/ee/gitlab-basics/start-using-git.html#download-the-latest-changes-in-the-project)
-2. Activate the environment, for example using `conda activate <environment name>` or `pipenv shell`
-3. ReInstall the package "view" using `pip install <path to the folder containing the repository>`<br> **NOTE:** you might be prompted, multiple times, for your password associated with your ssh key for git.uni-konstanz.de
+1. Activate the environment created [above](#pre-installation), for example using `conda activate <environment name>` or `pipenv shell`
+2. Navigate into the folder containing the source code of iltis. Check for updates and reinstall
+```
+cd <into the folder containing the iltis-pyqt5 repository>
+git pull # if this command says "Already up to date.", then there are no updates. Skip the next command
+pip install -U ./
+```
+<br> **NOTE:** you might be prompted, multiple times, for your password associated with your ssh key for git.uni-konstanz.de
+
+3. Repeat step 1 for tillvisionio and VIEW by navigating into their respective directories.
 4. VIEW has been updated to the latest version!
