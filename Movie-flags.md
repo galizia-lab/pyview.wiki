@@ -224,11 +224,26 @@ No
 ### Special Notes
 Related flags: [mv_individualScale](#mv_individualscale), [mv_percentileValue](#mv_percentilevalue)
 
+# mv_percentileValue
+
+### What does it do?
+Specifies the percentile values, when mv_percentileScale is True.
+
+**Default value:** 0
+
+### What values can it take?
+A float value between 0 and 100.
+
+### Are values expected to be in specific units?
+No
+
+### Special Notes
+Related flags: [mv_percentileScale](#mv_percentilescale)
 
 # mv_individualScale
 
 ### What does it do?
-Specifies how the dynamic range within which data is restricted before creating movie output, i.e., the data values corresponding to the bottom-most and top-most color of the colormap.
+Specifies how the dynamic range within which data is restricted before creating movie output. In other words, specifies the data values that are to correspond to the bottom-most and top-most color of the colormap.
 - When 0 or 1: lower end is set to the value of the flag "scalemin" and the upper end to the value of the flag "scalemax"
 - When 2: lower end is set to the minimum value of the entire movie, where "minimum" is interpreted based on the the flag "mv_percentileScale". Similarly, the upper end is set to the maximum value of the entire movie.
 - When 3: Similar to when 2, but the minimum and maximum values are calculated using a central region of the movie defined by the flag "mv_indiScale2factor"
@@ -250,176 +265,104 @@ Related flags: [mv_percentileScale](#mv_percentilescale), [mv_percentileValue](#
 # mv_indiScale3factor
 
 ### What does it do?
-(auto-generated; needs revision)
-
-
+Defines the central area to use when mv_individualScale=3. If it is set to 0.2, the central area is the part of the frame that remains after excluding 20% of frame width on left and right; and 20% of frame height on the top and bottom.
 
 **Default value:** 0.2
 
 ### What values can it take?
-(auto-generated; needs revision)
-
-**TODO**
+Fractional values between 0 and 0.5
 
 ### Are values expected to be in specific units?
-(auto-generated; needs revision)
-
 No
 
 ### Special Notes
-(auto-generated; needs revision)
-
-None
-
-
-# mv_percentileValue
-
-### What does it do?
-(auto-generated; needs revision)
-
-
-
-**Default value:** 0
-
-### What values can it take?
-(auto-generated; needs revision)
-
-0 <= {flag} <= 100
-
-### Are values expected to be in specific units?
-(auto-generated; needs revision)
-
-No
-
-### Special Notes
-(auto-generated; needs revision)
-
-None
+Related flags: [mv_individualScale](#mv_individualscale)
 
 
 # mv_xgap
 
 ### What does it do?
-(auto-generated; needs revision)
-
-
+Specifies the width of the frame to be added for annnotations. If mv_xgap is 50, the frame will extend 50 pixels to the left of the data and 50 pixels to the right of the data.
 
 **Default value:** 0
 
 ### What values can it take?
-(auto-generated; needs revision)
-
-**TODO**
+An integer value, greater than or equal to 0.
 
 ### Are values expected to be in specific units?
-(auto-generated; needs revision)
-
-No
+Yes. Pixels.
 
 ### Special Notes
-(auto-generated; needs revision)
-
 None
 
 
 # mv_ygap
 
 ### What does it do?
-(auto-generated; needs revision)
-
-
+Specifies the height of the frame to be added for annnotations. If mv_ygap is 50, the frame will extend 50 pixels above the data and 50 pixels below the data.
 
 **Default value:** 0
 
 ### What values can it take?
-(auto-generated; needs revision)
-
-**TODO**
+An integer value, greater than or equal to 0.
 
 ### Are values expected to be in specific units?
-(auto-generated; needs revision)
-
-No
+Yes, Pixels.
 
 ### Special Notes
-(auto-generated; needs revision)
-
 None
 
 
 # mv_correctStimulusOnset
 
 ### What does it do?
-(auto-generated; needs revision)
-
-time delay between stimulus time and imaging time. If more than 1000 interpreted as ms, else as frames
+Specifies the time delay in milliseconds between actual stimulus onset time and that specified in the column "StimON" in the measurement list file.
 
 **Default value:** 0
 
 ### What values can it take?
-(auto-generated; needs revision)
-
-**TODO**
+a float value.
 
 ### Are values expected to be in specific units?
-(auto-generated; needs revision)
-
-No
+Yes. Milliseconds.
 
 ### Special Notes
-(auto-generated; needs revision)
-
 None
 
 
 # mv_displayTime
 
 ### What does it do?
-(auto-generated; needs revision)
-
-if true, sampling times will be added to the bottom of the movie output
+Specifies whether frame times are to be added to the annotation frame of the movie output.
 
 **Default value:** True
 
 ### What values can it take?
-(auto-generated; needs revision)
+True/False. Valid values for True are: ("TRUE", "True", "true", "1") and valid values for False are: ("False", "FALSE", "false", "0").
 
-**TODO**
 
 ### Are values expected to be in specific units?
-(auto-generated; needs revision)
-
 No
 
 ### Special Notes
-(auto-generated; needs revision)
-
 None
 
 
 # mv_suppressMilliseconds
 
 ### What does it do?
-(auto-generated; needs revision)
-
-if true, milliseconds will be excluded when printing time on movie frames
+Specifies whether milliseconds are to excluded when printing frame time
 
 **Default value:** False
 
 ### What values can it take?
-(auto-generated; needs revision)
-
-**TODO**
+True/False. Valid values for True are: ("TRUE", "True", "true", "1") and valid values for False are: ("False", "FALSE", "false", "0").
 
 ### Are values expected to be in specific units?
-(auto-generated; needs revision)
-
 No
 
 ### Special Notes
-(auto-generated; needs revision)
-
-None
+Related flags: [mv_displaytime](#mv_displaytime)
 
 
 # mv_minimumBrightness
@@ -450,123 +393,85 @@ None
 # mv_FirstFrame
 
 ### What does it do?
-(auto-generated; needs revision)
-
-integer indicating the frame number of the data to use as the first frame of output movie
+Specifies the frame number of the data that is to correspond to the first frame of the output.
 
 **Default value:** 0
 
 ### What values can it take?
-(auto-generated; needs revision)
-
-**TODO**
+An integer value greater than or equal to 0.
 
 ### Are values expected to be in specific units?
-(auto-generated; needs revision)
-
-No
+Yes. Frame number.
 
 ### Special Notes
-(auto-generated; needs revision)
-
 None
 
 
 # mv_LastFrame
 
 ### What does it do?
-(auto-generated; needs revision)
+Specifies the frame number of the data that is to correspond to the last frame of the output.
 
-integer indicating the frame number of the data to use as the last frame of output movie
-
-**Default value:** -1
+**Default value:** -1 (is interpreted as the last frame of the data)
 
 ### What values can it take?
-(auto-generated; needs revision)
+An integer value greater than or equal to 0.
 
 **TODO**
 
 ### Are values expected to be in specific units?
-(auto-generated; needs revision)
-
-No
+Yes. Frame numbers.
 
 ### Special Notes
-(auto-generated; needs revision)
-
 None
 
 
 # mv_bgColor
 
 ### What does it do?
-(auto-generated; needs revision)
-
-string indicating the color of border of the output movie. Valid values are those which can be interpreted as matplotlib colors
+Specifies the color of annotation frame of the output movie. 
 
 **Default value:** k
 
 ### What values can it take?
-(auto-generated; needs revision)
-
-**TODO**
+A string value. Valid values are those which can be interpreted as [matplotlib colors](https://matplotlib.org/3.1.0/api/colors_api.html)
 
 ### Are values expected to be in specific units?
-(auto-generated; needs revision)
-
 No
 
 ### Special Notes
-(auto-generated; needs revision)
-
 None
 
 
 # mv_fgColor
 
 ### What does it do?
-(auto-generated; needs revision)
-
-string indicating the color of annotations to be added onto the border of the output movie. Valid values are those which can be interpreted as matplotlib colors
+Specifies the color of the text/patterns printed on the annotation frame of the output movie. 
 
 **Default value:** w
 
 ### What values can it take?
-(auto-generated; needs revision)
-
-**TODO**
+A string value. Valid values are those which can be interpreted as [matplotlib colors](https://matplotlib.org/3.1.0/api/colors_api.html)
 
 ### Are values expected to be in specific units?
-(auto-generated; needs revision)
-
 No
 
 ### Special Notes
-(auto-generated; needs revision)
-
 None
 
 
 # mv_bitrate
 
 ### What does it do?
-(auto-generated; needs revision)
-
-string indicating the bitrate for exporting movies. E.g.: 100k is 100 kilobits/s, 1M is 1 megabits/s
+Specifies the bitrate of the output. Only used when "mv_exportFormat" is specified to be a video codec. E.g.: 100k is 100 kilobits/s, 1M is 1 megabits/s
 
 **Default value:** 1024k
 
 ### What values can it take?
-(auto-generated; needs revision)
-
-**TODO**
+A string value.
 
 ### Are values expected to be in specific units?
-(auto-generated; needs revision)
-
-No
+Yes, bits per second.
 
 ### Special Notes
-(auto-generated; needs revision)
-
-None
+Related flags: [mv_exportFormat](#mv_exportformat)
