@@ -53,22 +53,17 @@ None
 # mv_SpeedFactor
 
 ### What does it do?
-Specifies the factor by which the output movie is to be speedup. When set to 1, the frame rate of the output movie will be the same as during camera acquisition. When set to 2, twice as fast and when set to 0.5, half as fast. 
+Specifies the factor by which the output movie is to be spedup. When set to 1, the frame rate of the output movie will be the same as during camera acquisition. When set to 2, twice as fast and when set to 0.5, half as fast. 
 
 **Default value:** 1
 
 ### What values can it take?
-(auto-generated; needs revision)
-Floats. Must be greater than 0.
+A float. Must be greater than 0.
 
 ### Are values expected to be in specific units?
-(auto-generated; needs revision)
-
 No
 
 ### Special Notes
-(auto-generated; needs revision)
-
 None
 
 
@@ -80,7 +75,7 @@ Specifies whether to flip vertically each movie frame
 **Default value:** False
 
 ### What values can it take?
-Boolean values. Valid values for True are: ("TRUE", "True", "true", "1") and valid values for False are: ("False", "FALSE", "false", "0").
+True/False. Valid values for True are: ("TRUE", "True", "true", "1") and valid values for False are: ("False", "FALSE", "false", "0").
 
 ### Are values expected to be in specific units?
 No
@@ -92,12 +87,12 @@ None
 # mv_rotateImage
 
 ### What does it do?
-Specifies the rotation to be applied to each movie frame. When set to 0, no rotation is applied. [This](https://www.harrisgeospatial.com/docs/ROTATE.html.) page contains specifys the mapping between numbers and rotations.
+Specifies the rotation to be applied to each movie frame. When set to 0, no rotation is applied. [This](https://www.harrisgeospatial.com/docs/ROTATE.html) page contains specifys the mapping between numbers and rotations.
 
 **Default value:** 0
 
 ### What values can it take?
-Integers among (0, 1, 2, 3, 4, 5, 6, 7)
+An integer, among (0, 1, 2, 3, 4, 5, 6, 7)
 
 ### Are values expected to be in specific units?
 No
@@ -114,7 +109,7 @@ Specifies the number of pixels to remove (cut) from all sides of each movie fram
 **Default value:** 0
 
 ### What values can it take?
-Integers. Must be greater than or equal to 0.
+An integer. Must be greater than or equal to 0.
 
 ### Are values expected to be in specific units?
 Yes. Pixels.
@@ -206,7 +201,7 @@ Specifies the kind of stimulus marking to include. Use 0 for no marking, 1 for a
 **Default value:** 0
 
 ### What values can it take?
-Integer among (0, 1, 2)
+An integer value among (0, 1, 2)
 
 ### Are values expected to be in specific units?
 No
@@ -221,13 +216,13 @@ Specifies what minimum and maximum mean during movie scaling. When False, minumu
 **Default value:** False
 
 ### What values can it take?
-Boolean values. Valid values for True are: ("TRUE", "True", "true", "1") and valid values for False are: ("False", "FALSE", "false", "0").
+True/False. Valid values for True are: ("TRUE", "True", "true", "1") and valid values for False are: ("False", "FALSE", "false", "0").
 
 ### Are values expected to be in specific units?
 No
 
 ### Special Notes
-Related flags: [mv_individualScale](#mv_individualScale), [mv_percentileValue](#mv_percentileValue)
+Related flags: [mv_individualScale](#mv_individualscale), [mv_percentileValue](#mv_percentilevalue)
 
 None
 
