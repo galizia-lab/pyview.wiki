@@ -2,6 +2,7 @@
 
 Developmental versions might have minor changes in what the flags do. Please consult [this](https://git.uni-konstanz.de/galizia/idl_python_translate/blob/master/idlview/flags_definition/flags_definition.csv) internal csv file for the most up-to-date information.
 
-Categories:
-- System: [batchmode](System-flags#batchmode) [colortable](System-flags#colortable)
+### Categories:
+- System: [batchmode](System-flags#batchmode), [colortable](System-flags#colortable)
+- Movie: [mv_exportFormat](Movie-flags#mv_exportFormat), [mv_realTime](Movie-flags#mv_realTime), [mv_SpeedFactor](Movie-flags#mv_SpeedFactor), [mv_reverseIt](Movie-flags#mv_reverseIt), [mv_rotateImage](Movie-flags#mv_rotateImage), [mv_cutborder](Movie-flags#mv_cutborder), [mv_morphoThreshold](Movie-flags#mv_morphoThreshold), [mv_withinMask](Movie-flags#mv_withinMask), [mv_sdSignificanceCut](Movie-flags#mv_sdSignificanceCut), [mv_markStimulus](Movie-flags#mv_markStimulus), [mv_percentileScale](Movie-flags#mv_percentileScale), [mv_individualScale](Movie-flags#mv_individualScale), [mv_indiScale3factor](Movie-flags#mv_indiScale3factor), [mv_percentileValue](Movie-flags#mv_percentileValue), [mv_xgap](Movie-flags#mv_xgap), [mv_ygap](Movie-flags#mv_ygap), [mv_correctStimulusOnset](Movie-flags#mv_correctStimulusOnset), [mv_displayTime](Movie-flags#mv_displayTime), [mv_suppressMilliseconds](Movie-flags#mv_suppressMilliseconds), [mv_minimumBrightness](Movie-flags#mv_minimumBrightness), [mv_FirstFrame](Movie-flags#mv_FirstFrame), [mv_LastFrame](Movie-flags#mv_LastFrame), [mv_bgColor](Movie-flags#mv_bgColor), [mv_fgColor](Movie-flags#mv_fgColor), [mv_bitrate](Movie-flags#mv_bitrate)
 
