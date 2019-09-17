@@ -70,7 +70,7 @@ None
 # mv_reverseIt
 
 ### What does it do?
-Specifies whether to flip vertically each movie frame
+Specifies whether to flip vertically (i.e. left-right) each movie frame. Is identical to mv_RotateImate eq 7. 
 
 **Default value:** False
 
@@ -87,7 +87,8 @@ None
 # mv_rotateImage
 
 ### What does it do?
-Specifies the rotation to be applied to each movie frame. When set to 0, no rotation is applied. [This](https://www.harrisgeospatial.com/docs/ROTATE.html) page contains specifys the mapping between numbers and rotations (i.e. emulating the IDL command "rotate"). 0: no rotation, 1: 90, 2: 180, 3: 270. 4-7: same, but with transpose. 
+Specifies the rotation to be applied to each movie frame. When set to 0, no rotation is applied. [This](https://www.harrisgeospatial.com/docs/ROTATE.html) page contains the approximate logic of the mapping between numbers and rotations (i.e. emulating the IDL command "rotate"). 
+0: no rotation, 1: 90cw, 2: 180cw, 3: 270cw. 4: flip and 90ccw, 5: flip and 180ccw, 6: flip and 270ccw, 7: flip with horizontal axis symmetry (i.e. up-down). 
 
 **Default value:** 0
 
