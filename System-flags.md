@@ -3,7 +3,7 @@
 This flags indicates a choice between interactive mode and batchmode. 
 
 ### What values can it take?
-Boolean values. Valid values for True are: ("TRUE", "True", "true", "1") and valid values for False are: ("False", "FALSE", "false", "0").
+True/False. Valid values for True are: ("TRUE", "True", "true", "1") and valid values for False are: ("False", "FALSE", "false", "0").
 
 ### Are values expected to be in specific units?
 No.
