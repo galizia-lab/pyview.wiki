@@ -119,35 +119,27 @@ Yes. Pixels.
 None
 
 
-# mv_morphoThreshold
+# mv_morphoThreshold, mv_minimumBrightness
 
 ### What does it do?
-(auto-generated; needs revision)
-
+Works on the photo (morphological view): for a threshold of 0.5, all pixels with brightness below 50% enter the mask (0.2: 20%, etc.). In the movie, all pixels in the mask are replaced by the b/w image of the photo (in the case of mv_morphoThreshold), or by the background color (in the case of minimumBrightness).
 
 
 **Default value:** 0
 
 ### What values can it take?
-(auto-generated; needs revision)
-
-**TODO**
+0 to 1
 
 ### Are values expected to be in specific units?
-(auto-generated; needs revision)
-
 No
 
 ### Special Notes
-(auto-generated; needs revision)
-
-None
-
+mv_morphoThreshold is mutually exclusive to mv_minimumBrightness, and in competition with mv_withinMask. 
 
 # mv_withinMask
 
 ### What does it do?
-(auto-generated; needs revision)
+Loads an external file as .Area file. In the movie, all pixels in the mask are replaced by ---??--- the b/w image of the photo (in the case of mv_morphoThreshold), or by the background color (in the case of minimumBrightness).---??---
 
 
 
@@ -159,14 +151,10 @@ None
 **TODO**
 
 ### Are values expected to be in specific units?
-(auto-generated; needs revision)
-
 No
 
 ### Special Notes
-(auto-generated; needs revision)
-
-None
+mv_withinMask  is in competition with and related to mv_morphoThreshold and mv_minimumBrightness. 
 
 
 # mv_sdSignificanceCut
