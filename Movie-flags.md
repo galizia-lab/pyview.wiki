@@ -211,7 +211,7 @@ None
 
 
 # mv_percentileScale
-Specifies what minimum and maximum mean during movie scaling. When False, minumum means the lowest value and maximum means the highest value. When True, percentiles are used in conjunction with the flag "mv_percentileValue". If "mv_percentileValue" is 5, then minimum would mean the value at 5th percentile from the bottom and maximum would mean the value at the 5th percentile from the top.
+Specifies the meaning of the terms "minimum" and "maximum" during movie scaling. When False, minumum means the lowest value and maximum means the highest value. When True, percentiles are used in conjunction with the flag "mv_percentileValue". If "mv_percentileValue" is 5, then minimum would mean the value at 5th percentile from the bottom and maximum would mean the value at the 5th percentile from the top.
 
 **Default value:** False
 
@@ -224,33 +224,28 @@ No
 ### Special Notes
 Related flags: [mv_individualScale](#mv_individualscale), [mv_percentileValue](#mv_percentilevalue)
 
-None
-
 
 # mv_individualScale
 
 ### What does it do?
-(auto-generated; needs revision)
-
-
+Specifies how the dynamic range within which data is restricted before creating movie output, i.e., the data values corresponding to the bottom-most and top-most color of the colormap.
+- When 0 or 1: lower end is set to the value of the flag "scalemin" and the upper end to the value of the flag "scalemax"
+- When 2: lower end is set to the minimum value of the entire movie, where "minimum" is interpreted based on the the flag "mv_percentileScale". Similarly, the upper end is set to the maximum value of the entire movie.
+- When 3: Similar to when 2, but the minimum and maximum values are calculated using a central region of the movie defined by the flag "mv_indiScale2factor"
+- When 4: lower end is set to the flag "scalemin", upper end is set as when 2.
+- When 5: lower end is set to the maximum of the region defined by the mask contained in the associated ".Area" or ".tif" file in the folder "Coor". Similarly the upper end is set to the maximum of the region.
+- When 6: lower end is set to the value of the flag "scalemin", the upper end is set as in when 5.
 
 **Default value:** 0
 
 ### What values can it take?
-(auto-generated; needs revision)
-
-**TODO**
+An integer among (0, 1, 2, 3, 4, 5, 6)
 
 ### Are values expected to be in specific units?
-(auto-generated; needs revision)
-
 No
 
 ### Special Notes
-(auto-generated; needs revision)
-
-None
-
+Related flags: [mv_percentileScale](#mv_percentilescale), [mv_percentileValue](#mv_percentilevalue), [mv_indiScale3factor](#mv_indiscale3factor)
 
 # mv_indiScale3factor
 
