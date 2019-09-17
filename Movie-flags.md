@@ -270,7 +270,7 @@ Defines the central area to use when mv_individualScale=3. If it is set to 0.2, 
 **Default value:** 0.2
 
 ### What values can it take?
-Fractional values between 0 and 0.5
+Fractional values between 0 and 0.5, excluding 0 and 0.5.
 
 ### Are values expected to be in specific units?
 No
