@@ -87,7 +87,7 @@ None
 # mv_rotateImage
 
 ### What does it do?
-Specifies the rotation to be applied to each movie frame. When set to 0, no rotation is applied. [This](https://www.harrisgeospatial.com/docs/ROTATE.html) page contains specifys the mapping between numbers and rotations.
+Specifies the rotation to be applied to each movie frame. When set to 0, no rotation is applied. [This](https://www.harrisgeospatial.com/docs/ROTATE.html) page contains specifys the mapping between numbers and rotations (i.e. emulating the IDL command "rotate"). 0: no rotation, 1: 90, 2: 180, 3: 270. 4-7: same, but with transpose. 
 
 **Default value:** 0
 
@@ -109,7 +109,7 @@ Specifies the number of pixels to remove (cut) from all sides of each movie fram
 **Default value:** 0
 
 ### What values can it take?
-An integer. Must be greater than or equal to 0.
+An integer. Must be greater than or equal to 0, and smaller than half the width/height of a frame.
 
 ### Are values expected to be in specific units?
 Yes. Pixels.
@@ -211,7 +211,7 @@ None
 
 
 # mv_percentileScale
-Specifies the meaning of the terms "minimum" and "maximum" during movie scaling. When False, minumum means the lowest value and maximum means the highest value. When True, percentiles are used in conjunction with the flag "mv_percentileValue". If "mv_percentileValue" is 5, then minimum would mean the value at 5th percentile from the bottom and maximum would mean the value at the 5th percentile from the top.
+Specifies the meaning of the terms "minimum" and "maximum" during movie scaling. When False, minimum means the lowest value and maximum means the highest value. When True, percentiles are used in conjunction with the flag "mv_percentileValue". If "mv_percentileValue" is 5, then minimum would mean the value at 5th percentile from the bottom and maximum would mean the value at the 5th percentile from the top.
 
 **Default value:** False
 
@@ -243,12 +243,12 @@ Related flags: [mv_percentileScale](#mv_percentilescale)
 # mv_individualScale
 
 ### What does it do?
-Specifies how the dynamic range within which data is restricted before creating movie output. In other words, specifies the data values that are to correspond to the bottom-most and top-most color of the colormap.
+Specifies the dynamic range within which data is restricted before creating movie output. In other words, specifies the data values that are to correspond to the bottom-most and top-most color of the colormap.
 - When 0 or 1: lower end is set to the value of the flag "scalemin" and the upper end to the value of the flag "scalemax"
 - When 2: lower end is set to the minimum value of the entire movie, where "minimum" is interpreted based on the the flag "mv_percentileScale". Similarly, the upper end is set to the maximum value of the entire movie.
-- When 3: Similar to when 2, but the minimum and maximum values are calculated using a central region of the movie defined by the flag "mv_indiScale2factor"
+- When 3: Similar to when 2, but the minimum and maximum values are calculated using a central region of the movie defined by the flag "mv_indiScale3factor"
 - When 4: lower end is set to the flag "scalemin", upper end is set as when 2.
-- When 5: lower end is set to the maximum of the region defined by the mask contained in the associated ".Area" or ".tif" file in the folder "Coor". Similarly the upper end is set to the maximum of the region.
+- When 5: lower end is set to the minimum of the region defined by the mask contained in the associated ".Area" or ".tif" file in the folder "Coor". Similarly the upper end is set to the maximum of the region.
 - When 6: lower end is set to the value of the flag "scalemin", the upper end is set as in when 5.
 
 **Default value:** 0
@@ -316,7 +316,7 @@ None
 # mv_correctStimulusOnset
 
 ### What does it do?
-Specifies the time delay in milliseconds between actual stimulus onset time and that specified in the column "StimON" in the measurement list file.
+Specifies the time delay in milliseconds between actual stimulus onset time and that specified in the column "StimON" in the measurement list file. Positive values mean that the stimulus comes later, negative that it comes earlier.
 
 **Default value:** 0
 
@@ -351,7 +351,7 @@ None
 # mv_suppressMilliseconds
 
 ### What does it do?
-Specifies whether milliseconds are to excluded when printing frame time
+Specifies whether milliseconds are to be excluded when printing frame time
 
 **Default value:** False
 
@@ -415,7 +415,7 @@ Specifies the frame number of the data that is to correspond to the last frame o
 **Default value:** -1 (is interpreted as the last frame of the data)
 
 ### What values can it take?
-An integer value greater than or equal to 0.
+An integer value greater than or equal to 0. Or -1 for switching off.
 
 **TODO**
 
@@ -468,7 +468,7 @@ Specifies the bitrate of the output. Only used when "mv_exportFormat" is specifi
 **Default value:** 1024k
 
 ### What values can it take?
-A string value.
+A string value. Typically powers of 2.
 
 ### Are values expected to be in specific units?
 Yes, bits per second.
