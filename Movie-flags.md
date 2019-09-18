@@ -418,7 +418,7 @@ None
 # mv_bgColor
 
 ### What does it do?
-Specifies the color of annotation frame of the output movie. 
+Specifies the color of annotation frame of the output movie. This is only used when the flag "colortable" is a string value specifying a matplotlib colormap. When it is an integer, the color of the annotation frame is the bottom-most color of the corresponding IDL colortable.
 
 **Default value:** k
 
@@ -429,13 +429,13 @@ A string value. Valid values are those which can be interpreted as [matplotlib c
 No
 
 ### Special Notes
-None
+Related flags: [colortable](system-flags#colortable), [mv_fgColor](#mv_fgcolor)
 
 
 # mv_fgColor
 
 ### What does it do?
-Specifies the color of the text/patterns printed on the annotation frame of the output movie. 
+Specifies the color of the text/patterns printed on the annotation frame of the output movie. This is only used when the flag "colortable" is a string value specifying a matplotlib colormap. When it is an integer, the color of text/patterns is the top-most color of the corresponding IDL colortable.
 
 **Default value:** w
 
@@ -446,7 +446,7 @@ A string value. Valid values are those which can be interpreted as [matplotlib c
 No
 
 ### Special Notes
-None
+Related flags: [colortable](system-flags#colortable), [mv_bgColor](#mv_bgcolor)
 
 
 # mv_bitrate
