@@ -24,4 +24,4 @@ It can take integer or string values.
 No.
 
 ### Special Notes
-When integer, this additionally specifies foreground and background colors VIEW will use to add annotations to images and movies. They will only be used if [mv_bgColor](Movie-flags#mv_bgColor) and [mv_fgColor](Movie-flags#mv_fgColor) are not specified or are invalid.
+When integer, the top-most and bottom-most colors in the corresponding IDL colortable are used VIEW as foreground and background colors respectively, when annotations to images and movies. When colortable is an integer, these values will override values specified by [mv_bgColor](movie-flags#mv_bgcolor) and [mv_fgColor](movie-flags#mv_fgcolor).
