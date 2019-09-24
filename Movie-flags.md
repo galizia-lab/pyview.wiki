@@ -328,6 +328,7 @@ Specifies whether frame times are to be added to the annotation frame of the mov
 
 ### What values can it take?
 True/False. Valid values for True are: ("TRUE", "True", "true", "1") and valid values for False are: ("False", "FALSE", "false", "0").
+Now it can also take any number [0,1] to control size relative to ygap. Value 0.5 gives a nice size. 
 
 
 ### Are values expected to be in specific units?
