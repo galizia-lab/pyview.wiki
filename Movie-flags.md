@@ -185,12 +185,16 @@ None
 # mv_markStimulus
 
 ### What does it do?
-Specifies the kind of stimulus marking to include. Use 0 for no marking, 1 for a square, 2 for the text 'STIMULUS ON!'
+Specifies the kind of stimulus marking to include. Use:
+ * 0 for no marking
+ * 1 for a square filled with mv_bgColor
+ * 2 for the text 'STIMULUS ON!' filled with mv_bgColor 
+ * 3 for a red square.
 
 **Default value:** 0
 
 ### What values can it take?
-An integer value among (0, 1, 2)
+An integer value among (0, 1, 2, 3)
 
 ### Are values expected to be in specific units?
 No
@@ -322,13 +326,12 @@ None
 # mv_displayTime
 
 ### What does it do?
-Specifies whether frame times are to be added to the annotation frame of the movie output.
+Specifies the font size, as a fraction of mv_ygap, that is used to print frame times on the annotation frame of the movie output. Frame times are not printed when this flag is set to 0.
 
-**Default value:** True
+**Default value:** 0.8
 
 ### What values can it take?
-True/False. Valid values for True are: ("TRUE", "True", "true", "1") and valid values for False are: ("False", "FALSE", "false", "0").
-Now it can also take any number [0,1] to control size relative to ygap. Value 0.5 gives a nice size. 
+A float value in [0,1].  Value 0.5 gives a nice size. 
 
 
 ### Are values expected to be in specific units?
