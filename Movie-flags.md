@@ -468,3 +468,20 @@ Yes, bits per second.
 
 ### Special Notes
 Related flags: [mv_exportFormat](#mv_exportformat)
+
+
+# mv_fontName
+
+### What does it do?
+Specifies the name of the font to be used for all movie annotations. It can be the name of a font installed on the OS, e.g.: DejaVuSerif-Bold. When 'None', an internal default font is used.
+
+**Default value:** None
+
+### What values can it take?
+A string value
+
+### Are values expected to be in specific units?
+No.
+
+### Special Notes
+Related flags: [mv_displayTime](#mv_displaytime), [mv_markStimulus](#mv_markstimulus)
