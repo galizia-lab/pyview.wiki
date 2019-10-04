@@ -28,13 +28,20 @@ git clone git@git.uni-konstanz.de:ajayrama.kumaraswamy/iltis-pyqt5.git
 Use the command "git checkout \<tag name\>" to checkout the particular version of the code before installing / updating (see [here](https://git.uni-konstanz.de/galizia/idl_python_translate/-/tags) for a list of tags).
 
 # Updating to latest version
+VIEW is being developed together with ILTIS and tillvisionio. Hence it is highly recommended to use VIEW with contemporary versions of ILTIS and tillvisionio. Hence it is recommended that ILTIS and tillvisionio are updated before updating VIEW.
+
+## Updating ILTIS 
 1. Activate the environment created [above](#pre-installation), for example using `conda activate <environment name>` or `pipenv shell`
 2. Navigate into the folder containing the source code of iltis. `cd <into the folder containing the iltis-pyqt5 repository>`. Check that this folder contains the file `setup.py`.
 3. Update your repository to changes from remote:
-`git pull`
+`git pull`. If the output of this command is "Already up to date", no updates are available and you can skip the remaining steps.
 4. [Optional] Checkout the particular version of view that you want to install (see [below](#choosing-particular-version)). Checking out the latest tag is recommended. If no tags exist, then use master.
 5. Update the installation of ILTIS in your environment
 `pip install -U ./`
 <br> **NOTE:** you might be prompted, multiple times, for your password associated with your ssh key for git.uni-konstanz.de
-6. Repeat steps 2-5 for tillvisionio and VIEW by navigating into their respective directories.
-7. VIEW has been updated to the latest version!
+
+## Updating tillvisionio
+Repeat the same steps as for [updating ILTIS](#updating-iltis) above but by navgating into the folder "tillvisionio".
+
+## Updating VIEW
+Repeat the same steps as for [updating ILTIS](#updating-iltis) above but by navgating into the folder "idl_python_translate".
