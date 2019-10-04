@@ -29,13 +29,12 @@ Use the command "git checkout \<tag name\>" to checkout the particular version o
 
 # Updating to latest version
 1. Activate the environment created [above](#pre-installation), for example using `conda activate <environment name>` or `pipenv shell`
-2. Navigate into the folder containing the source code of iltis. Check for updates and reinstall
-```
-cd <into the folder containing the iltis-pyqt5 repository>
-git pull # if this command says "Already up to date.", then there are no updates. Skip the next command
-pip install -U ./
-```
+2. Navigate into the folder containing the source code of iltis. `cd <into the folder containing the iltis-pyqt5 repository>`. Check that this folder contains the file `setup.py`.
+3. Update your repository to changes from remote:
+`git pull`
+4. [Optional] Checkout the particular version of view that you want to install (see [below](#choosing-particular-version)). Checking out the latest tag is recommended. If no tags exist, then use master.
+5. Update the installation of ILTIS in your environment
+`pip install -U ./`
 <br> **NOTE:** you might be prompted, multiple times, for your password associated with your ssh key for git.uni-konstanz.de
-
-3. Repeat step 1 for tillvisionio and VIEW by navigating into their respective directories.
-4. VIEW has been updated to the latest version!
+6. Repeat steps 2-5 for tillvisionio and VIEW by navigating into their respective directories.
+7. VIEW has been updated to the latest version!
