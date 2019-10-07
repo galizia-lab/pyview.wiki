@@ -7,6 +7,9 @@ Please consult [this](Installation-and-updating) page.
 # Creating YML files
 [Here](YML-files-and-how-to-use-them) is some info about YML files. Create such a file with at least one flag. We recommend reading about the following flags and starting every new YML file with them: [view_loadExp](Loading-data-flags#view_loadExp), [view_CalcMethod](Signal-calculation-Flags#view_calcmethod), [MotherOfAllFolders](Paths-flags#Motherofallfolders), [STG_Datapath](Paths-flags#stg_datapath). [STG_OdorInfoPath](Paths-flags#stg_odorinfopath), [STG_OdormaskPath](Paths-flags#stg_odormaskpath), [STG_OdorReportPath](Paths-flags#stg_odorreportpath)
 
+# Creating measurement list files
+Please consult [this](Creating-measurement-lists) page.
+
 # Start VIEW-gui
 Please consult [this](Starting-view-gui) page.
 
