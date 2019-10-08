@@ -12,7 +12,7 @@ project directory (name is flexible, referred in VIEW as: MotherOfAllFolders)
 │    |   Animal 2 data file/folder
 |    |  ........................
 │   
-└─── progs 
+└─── progs (name is flexible)
 |    |   script 1
 |    |   script 2
 |    |   .......................
