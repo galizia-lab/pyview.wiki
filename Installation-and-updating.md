@@ -28,7 +28,7 @@ git clone git@git.uni-konstanz.de:ajayrama.kumaraswamy/iltis-pyqt5.git
 Use the command "git checkout \<tag name\>" to checkout the particular version of the code before installing / updating (see [here](https://git.uni-konstanz.de/galizia/idl_python_translate/-/tags) for a list of tags).
 
 # Updating to latest version
-VIEW is being developed together with ILTIS and tillvisionio. Hence it is highly recommended to use VIEW with contemporary versions of ILTIS and tillvisionio. Hence it is recommended that ILTIS and tillvisionio are updated before updating VIEW.
+VIEW is being developed together with ILTIS and tillvisionio. Hence it is highly recommended to use VIEW with contemporary versions of ILTIS and tillvisionio. Hence it is recommended to update ILTIS and tillvisionio before updating VIEW.
 
 ## Updating ILTIS 
 1. Activate the environment created [above](#pre-installation), for example using `conda activate <environment name>` or `pipenv shell`
