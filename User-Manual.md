@@ -1,3 +1,7 @@
+* [What happens during signal calculation?](What-happens-during-signal-calculation%3F)
+* [Specifying stimulus on off times](Specifying-stimulus-on-off-times)
+
+## Other resources
 * [Brief description of VIEW (old IDL version), it's features and usage](uploads/967b42bfd3b42941c6cda78d20982749/Data_analysis_with_IDL.doc)
 
 * [Link to description and usage of ILTIS (Georg version) on github](https://github.com/grg2rsr/ILTIS#general-description)
