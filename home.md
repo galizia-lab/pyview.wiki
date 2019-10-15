@@ -20,6 +20,7 @@ Dimension two - data analysis process: the user has interactive access to the da
 VIEW is based on a previous version written in IDL, mostly by Giovanni (1996-2015) with the help of many people, and is now written in Python, mostly by Ajay (2019), again with the help of many people, and including modules from various sources.
 
 # Contents
-See the links on the right
-
+- [Getting Started](Getting-Started)
+- [User Manual](User-Manual)
+- [FAQ](FAQ)
 
