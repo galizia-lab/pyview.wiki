@@ -3,9 +3,9 @@ The flag `view_CalcMethod` defines how signals are calculated from the raw data,
 * '0': `sig1 = raw1 / 1000`
 * '3': `sig1 = deltaF/F`, with background subtraction
 * '4': `sig1 = raw1/raw2`
-* '3xyy': family of methods to calculate deltaF/F, which includes a filter correcting for lateral light scattering (spatial extent of yy µm), and a bleach and/or noise correction option (x). 
-* '4xyy': family of methods to calculate ratio signals, which includes a filter correcting for lateral light scattering (spatial extent of yy µm), and a bleach and/or noise correction option (x). 
-* '5xyy': family of methods to calculate corrected raw data, which includes a filter correcting for lateral light scattering (spatial extent of yy µm), and a bleach and/or noise correction option (x). Check calcsigall3000.pro for details.
+* '3xyy': family of methods to calculate deltaF/F, which includes a filter correcting for lateral light scattering (spatial extent of yy µm), and a bleach and/or noise correction option (x). Use 36yy to enable bleach correction and 39yy to disable bleach correction.
+* '4xyy': family of methods to calculate ratio signals, which includes a filter correcting for lateral light scattering (spatial extent of yy µm), and a bleach and/or noise correction option (x). Use 46yy to enable bleach correction and 49yy to disable bleach correction.
+* '5xyy': family of methods to calculate corrected raw data, which includes a filter correcting for lateral light scattering (spatial extent of yy µm), and a bleach and/or noise correction option (x). Use 56yy to enable bleach correction and 59yy to disable bleach correction.
 
 ## Flags affecting calculation of signals
 ### LE_StartBackground
