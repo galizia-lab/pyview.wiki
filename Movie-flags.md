@@ -1,5 +1,5 @@
 # List of Flags
-[mv_exportFormat](Movie-flags#mv_exportformat), [mv_realTime](Movie-flags#mv_realtime), [mv_SpeedFactor](Movie-flags#mv_speedfactor), [mv_reverseIt](Movie-flags#mv_reverseit), [mv_rotateImage](Movie-flags#mv_rotateimage), [mv_cutborder](Movie-flags#mv_cutborder), [mv_morphoThreshold](Movie-flags#mv_morphothreshold), [mv_withinMask](Movie-flags#mv_withinmask), [mv_sdSignificanceCut](Movie-flags#mv_sdsignificancecut), [mv_markStimulus](Movie-flags#mv_markstimulus), [mv_percentileScale](Movie-flags#mv_percentilescale), [mv_individualScale](Movie-flags#mv_individualscale), [mv_indiScale3factor](Movie-flags#mv_indiscale3factor), [mv_percentileValue](Movie-flags#mv_percentilevalue), [mv_xgap](Movie-flags#mv_xgap), [mv_ygap](Movie-flags#mv_ygap), [mv_correctStimulusOnset](Movie-flags#mv_correctstimulusonset), [mv_displayTime](Movie-flags#mv_displaytime), [mv_suppressMilliseconds](Movie-flags#mv_suppressmilliseconds), [mv_minimumBrightness](Movie-flags#mv_minimumbrightness), [mv_FirstFrame](Movie-flags#mv_firstframe), [mv_LastFrame](Movie-flags#mv_lastframe), [mv_bgColor](Movie-flags#mv_bgcolor), [mv_fgColor](Movie-flags#mv_fgcolor), [mv_bitrate](Movie-flags#mv_bitrate), [mv_fontName](Movie-flags#mv_fontname)
+[mv_exportFormat](Movie-flags#mv_exportformat), [mv_realTime](Movie-flags#mv_realtime), [mv_SpeedFactor](Movie-flags#mv_speedfactor), [mv_reverseIt](Movie-flags#mv_reverseit), [mv_rotateImage](Movie-flags#mv_rotateimage), [mv_cutborder](Movie-flags#mv_cutborder), [mv_morphoThreshold](Movie-flags#mv_morphothreshold), [mv_withinMask](Movie-flags#mv_withinmask), [mv_sdSignificanceCut](Movie-flags#mv_sdsignificancecut), [mv_markStimulus](Movie-flags#mv_markstimulus), [mv_percentileScale](Movie-flags#mv_percentilescale), [mv_individualScale](Movie-flags#mv_individualscale), [mv_indiScale3factor](Movie-flags#mv_indiscale3factor), [mv_percentileValue](Movie-flags#mv_percentilevalue), [mv_xgap](Movie-flags#mv_xgap), [mv_ygap](Movie-flags#mv_ygap), [mv_correctStimulusOnset](Movie-flags#mv_correctstimulusonset), [mv_displayTime](Movie-flags#mv_displaytime), [mv_suppressMilliseconds](Movie-flags#mv_suppressmilliseconds), [mv_minimumBrightness](Movie-flags#mv_minimumbrightness), [mv_FirstFrame](Movie-flags#mv_firstframe), [mv_LastFrame](Movie-flags#mv_lastframe), [mv_bgColor](Movie-flags#mv_bgcolor), [mv_fgColor](Movie-flags#mv_fgcolor), [mv_bitrate](Movie-flags#mv_bitrate), [mv_fontName](Movie-flags#mv_fontname), [mv_thresholdOn](Movie-flags#mv_thresholdon), [mv_thresholdOnValue](Movie-flags#mv_thresholdonvalue), [mv_thresholdShowImage](Movie-flags#mv_thresholdshowimage), [mv_thresholdScale](Movie-flags#mv_thresholdscale)
 
 # mv_exportFormat
 
@@ -488,3 +488,75 @@ No.
 
 ### Special Notes
 Related flags: [mv_displayTime](#mv_displaytime), [mv_markStimulus](#mv_markstimulus)
+
+# mv_thresholdOn
+
+### What does it do?
+Specifies the variable that is thresholded to decide the region of the movie that is focussed/colorized
+
+**Default value:** 'none'
+
+### What values can it take?
+A string value. Valid values are
+ - none: all pixels will be colorized, subject to the flag 'mv_withinMask'. This is the default setting.
+ - raw1: raw data will be used
+ - sig1: signal data calculated from raw data will be used
+
+### Are values expected to be in specific units?
+No.
+
+### Special Notes
+Related flags: [mv_thresholdOnValue](Movie-flags#mv_thresholdonvalue)
+
+# mv_thresholdOnValue
+
+### What does it do?
+Specifies the threshold applied to the data indicated in 'mv_thresholdOn'.
+**Default value:** 0
+
+### What values can it take?
+A float value. Valid values are either
+ - in [0, 1]: interpreted relative to the dynamic range of the array being thresholded. E.g.: 0.6 will use a threshold 60\% away from minimum of the array towards maximum.
+ - **OR** negative: whose absolute value will be used directly for thresholding.
+
+### Are values expected to be in specific units?
+No.
+
+### Special Notes
+Related flags: [mv_thresholdOn](Movie-flags#mv_thresholdon)
+
+# mv_thresholdShowImage
+
+### What does it do?
+Specifies the the data to be shown outside the region of focus defined by 'mv_thresholdOn', 'mv_thresholdOnValue' and 'mv_withinMask'
+
+**Default value:** 'foto1'
+
+### What values can it take?
+A string value. Valid values are
+ - foto1: foto data calculated from raw data will be used. This is the default setting. Since foto data is a  frame, the region outside the region of focus will be the same for all frames
+ - raw1: raw data will be used
+
+### Are values expected to be in specific units?
+No.
+
+### Special Notes
+Related flags: [mv_thresholdScale](Movie-flags#mv_thresholdscale)
+
+# mv_thresholdScale
+
+### What does it do?
+Specifies how data outside the region of focus will scaled and mapped to gray values. 
+
+**Default value:** full
+
+### What values can it take?
+A string value. Black and white are respectively mapped onto the minimum and maximum of the movie data indicated by 'mv_thresholdShowImage' restricted to:
+ - full: no restriction. full movie data is used to calculate minimum and maximum
+ - onlyShown: restricted to the region outside the region of focus
+
+### Are values expected to be in specific units?
+No.
+
+### Special Notes
+Related flags: [mv_thresholdShowImage](Movie-flags#mv_thresholdshowimage)
