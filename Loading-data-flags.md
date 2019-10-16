@@ -1,3 +1,6 @@
+# List of Flags
+[view_loadExp](Loading-data-flags#view_loadExp)
+
 # view_loadExp
 ### What does it do?
 This flags indicates the setup and recording procedure of the measurement
