@@ -1,3 +1,6 @@
+# List of Flags
+[mv_exportFormat](Movie-flags#mv_exportformat), [mv_realTime](Movie-flags#mv_realtime), [mv_SpeedFactor](Movie-flags#mv_speedfactor), [mv_reverseIt](Movie-flags#mv_reverseit), [mv_rotateImage](Movie-flags#mv_rotateimage), [mv_cutborder](Movie-flags#mv_cutborder), [mv_morphoThreshold](Movie-flags#mv_morphothreshold), [mv_withinMask](Movie-flags#mv_withinmask), [mv_sdSignificanceCut](Movie-flags#mv_sdsignificancecut), [mv_markStimulus](Movie-flags#mv_markstimulus), [mv_percentileScale](Movie-flags#mv_percentilescale), [mv_individualScale](Movie-flags#mv_individualscale), [mv_indiScale3factor](Movie-flags#mv_indiscale3factor), [mv_percentileValue](Movie-flags#mv_percentilevalue), [mv_xgap](Movie-flags#mv_xgap), [mv_ygap](Movie-flags#mv_ygap), [mv_correctStimulusOnset](Movie-flags#mv_correctstimulusonset), [mv_displayTime](Movie-flags#mv_displaytime), [mv_suppressMilliseconds](Movie-flags#mv_suppressmilliseconds), [mv_minimumBrightness](Movie-flags#mv_minimumbrightness), [mv_FirstFrame](Movie-flags#mv_firstframe), [mv_LastFrame](Movie-flags#mv_lastframe), [mv_bgColor](Movie-flags#mv_bgcolor), [mv_fgColor](Movie-flags#mv_fgcolor), [mv_bitrate](Movie-flags#mv_bitrate), [mv_fontName](Movie-flags#mv_fontname)
+
 # mv_exportFormat
 
 ### What does it do?
