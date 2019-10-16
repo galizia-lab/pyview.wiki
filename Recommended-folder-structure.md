@@ -36,7 +36,8 @@ project directory (name is flexible, referred in VIEW as: MotherOfAllFolders)
 ```
 
 The **project directory** contains everything about a single experimental series (one scientific question). This will consist of many animals/preparations being measured. Every animal has an individual and unique tag. Ideally of the sort Person_Experiment_DateLetter, e.g. LM_GC-FID_or22a_170726c.
-Data contains everything that comes from the setups - i.e. all raw data, no processing done. Typically, all measurements of one animal are in one folder with the name animal.
+
+**Folder Data** contains everything that comes from the setups - i.e. all raw data, no processing done. Typically, all measurements of one animal are in one folder with the name animal.
 
 **Folder Lists** contains all info for metadata, i.e. what is written in the lab book, in a standardized tabular format. Typically, all info about one animal is in one file containing one line per measurement. File extensions vary with format, e.g. animal.settings or animal.lst or animal.lst.xls.
 This folder may also contain a list of all animals.
