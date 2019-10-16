@@ -3,6 +3,16 @@
 This flags indicates the procedure VIEW uses to apply corrections (bleach/shift/movement corrections) to raw data and to calculate signals (E.g.: delta F/F or FURA ratio).
 
 ### What values can it take?
+Integer values.
+
+* 0: `sig1 = raw1 / 1000`
+* 3: `sig1 = deltaF/F`, with background subtraction
+* 4: `sig1 = raw1/raw2`
+* 3xyy: family of methods to calculate deltaF/F, which includes a filter correcting for lateral light scattering (spatial extent of yy µm), and a bleach and/or noise correction option (x). Use 36yy to enable bleach correction and 39yy to disable bleach correction.
+* 4xyy: family of methods to calculate ratio signals, which includes a filter correcting for lateral light scattering (spatial extent of yy µm), and a bleach and/or noise correction option (x). Use 46yy to enable bleach correction and 49yy to disable bleach correction.
+* 5xyy: family of methods to calculate corrected raw data, which includes a filter correcting for lateral light scattering (spatial extent of yy µm), and a bleach and/or noise correction option (x). Use 56yy to enable bleach correction and 59yy to disable bleach correction.
+
+<!---
 Integer indicating the method used for calculating a biologically relevant signal from raw movie data. See calcsigmaster3000 for detailed settings. Examples are:
 
 | Setting      | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 |Comments|
@@ -16,6 +26,7 @@ Integer indicating the method used for calculating a biologically relevant signa
 Notes:
 1. family 3xyy (deltaF/f) and 4xyy (ratio) uses x for bleach correction settings, and yy for scattered light correction
 2. set to 3 for no calculation (original data) 
+-->
 
 ### Are values expected to be in specific units?
 No.
