@@ -44,8 +44,7 @@ This folder may also contain a list of all animals.
 
 **Folder Coor** contains all info about space, i.e. position of the brain tissue, position of individual somata, position of glomeruli. Formats vary for different tasks, or for different ways to define these positions. For example, animal.coor; animal.Area; animal.coor_mask.tif; animal.coor.roi; animal.roi
 
-**Folder Progs** contains the python scripts for data analysis. Typically, a script contains the instructions of:
-1) which .yml file to use (setting the flags, i.e. deciding on filter, data calculation, data output format, etc.)
+**Folder Progs** contains the python scripts for data analysis. Typically, a script contains the instructions of: 1) which .yml file to use (setting the flags, i.e. deciding on filter, data calculation, data output format, etc.)
 2) which animals to process.
 
 **Folder Output** contains all the output created by the scripts. A good script will copy itself and the .yml file into the output folder. If this is the output that you need, you would rename the folder and keep it (e.g. "Output_rawData_noFilter", "Output_filter3_bleachCorrected" ... ). Typical output formats are: overviews (single frame analysis of every measurement), movies and glodatamix files. 
