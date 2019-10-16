@@ -1,3 +1,6 @@
+# List of Flags
+[batchmode](System-flags#batchmode), [colortable](System-flags#colortable)
+
 # batchmode
 ### What does it do?
 This flags indicates a choice between interactive mode and batchmode. 
