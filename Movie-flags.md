@@ -122,9 +122,12 @@ Yes. Pixels.
 None
 
 
-# mv_morphoThreshold, mv_minimumBrightness
+# mv_morphoThreshold
 
 ### What does it do?
+**Depreceted since v0.3**. Use these flags to define the region to focus/colorize: [mv_thresholdOn](Movie-flags#mv_thresholdon), [mv_thresholdOnValue](Movie-flags#mv_thresholdonvalue), [mv_thresholdShowImage](Movie-flags#mv_thresholdshowimage), [mv_thresholdScale](Movie-flags#mv_thresholdscale)
+
+
 Works on the photo (morphological view): for a threshold of 0.5, all pixels with brightness below 50% enter the mask (0.2: 20%, etc.). In the movie, all pixels in the mask are replaced by the b/w image of the photo (in the case of mv_morphoThreshold), or by the background color (in the case of minimumBrightness).
 
 
@@ -137,27 +140,25 @@ Works on the photo (morphological view): for a threshold of 0.5, all pixels with
 No
 
 ### Special Notes
-mv_morphoThreshold is mutually exclusive to mv_minimumBrightness, and in competition with mv_withinMask. 
+
 
 # mv_withinMask
 
 ### What does it do?
-Loads an external file as .Area file. In the movie, all pixels in the mask are replaced by ---??--- the b/w image of the photo (in the case of mv_morphoThreshold), or by the background color (in the case of minimumBrightness).---??---
-
+Loads a mask from an external .Area/.area.tif file. All pixels outside the mask are defocussed/colored in gray scale according to [mv_thresholdShowImage](Movie-flags#mv_thresholdshowimage), [mv_thresholdScale](Movie-flags#mv_thresholdscale). Pixels inside the mask are focussed/defocussed depending on [mv_thresholdOn](Movie-flags#mv_thresholdon), [mv_thresholdOnValue](Movie-flags#mv_thresholdonvalue).
 
 
 **Default value:** 0
 
 ### What values can it take?
-(auto-generated; needs revision)
-
-**TODO**
+A boolean value.
 
 ### Are values expected to be in specific units?
 No
 
 ### Special Notes
-mv_withinMask  is in competition with and related to mv_morphoThreshold and mv_minimumBrightness. 
+Related flags: [mv_thresholdOn](Movie-flags#mv_thresholdon), [mv_thresholdOnValue](Movie-flags#mv_thresholdonvalue), [mv_thresholdShowImage](Movie-flags#mv_thresholdshowimage), [mv_thresholdScale](Movie-flags#mv_thresholdscale)
+
 
 
 # mv_sdSignificanceCut
@@ -364,25 +365,17 @@ Related flags: [mv_displaytime](#mv_displaytime)
 # mv_minimumBrightness
 
 ### What does it do?
-(auto-generated; needs revision)
-
-
+**Deprecated since v0.3** Use these flags to define the region to focus/colorize: [mv_thresholdOn](Movie-flags#mv_thresholdon), [mv_thresholdOnValue](Movie-flags#mv_thresholdonvalue), [mv_thresholdShowImage](Movie-flags#mv_thresholdshowimage), [mv_thresholdScale](Movie-flags#mv_thresholdscale)
 
 **Default value:** 0
 
 ### What values can it take?
-(auto-generated; needs revision)
-
-0 <= {flag} <= 1
+**Deprecated since v0.3**
 
 ### Are values expected to be in specific units?
-(auto-generated; needs revision)
-
 No
 
 ### Special Notes
-(auto-generated; needs revision)
-
 None
 
 
@@ -394,7 +387,7 @@ Specifies the frame number of the data that is to correspond to the first frame 
 **Default value:** 0
 
 ### What values can it take?
-An integer value greater than or equal to 0.
+An integer value greater than or equal to 0. 0 is interpreted as 1 (frame number 1)
 
 ### Are values expected to be in specific units?
 Yes. Frame number.
@@ -501,6 +494,7 @@ A string value. Valid values are
  - none: all pixels will be colorized, subject to the flag 'mv_withinMask'. This is the default setting.
  - raw1: raw data will be used
  - sig1: signal data calculated from raw data will be used
+ - foto1: foto data calculated from raw data will be used
 
 ### Are values expected to be in specific units?
 No.
