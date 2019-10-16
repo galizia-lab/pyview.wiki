@@ -1,3 +1,6 @@
+# List of Flags
+[view_CalcMethod](Signal-calculation-Flags#view_calcmethod)
+
 # view_CalcMethod
 ### What does it do?
 This flags indicates the procedure VIEW uses to apply corrections (bleach/shift/movement corrections) to raw data and to calculate signals (E.g.: delta F/F or FURA ratio).
