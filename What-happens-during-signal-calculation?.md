@@ -14,4 +14,7 @@ This flag specifies the frame number at the beginning of the interval used for c
 ### LE_PrestimEndBackground
 This flag specifies the number of frames between the end of the interval for calculating baseline Fluorescence and the onset of the first stimulus application.
 
+### VIEW_ScatterLightFactor
+This flag specifies the strength of the filter used to compensate for light scattering. Default value is 1. Value of 0 turns off light scattering compensation irrespective of values of `yy` specified in the view_CalcMethod.
+
 **NOTE:** For correct calculation of baseline Fluorescence, the onset of the first stimulus application has to be correctly set in the measurement list file ([guide](Specifying-stimulus-on-off-times)) in addition to setting these two flags correctly.
