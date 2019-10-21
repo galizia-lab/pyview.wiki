@@ -6,23 +6,28 @@
 2. Create a folder for organizing the source code of VIEW and projects on which it depends.
 3. Open a terminal/Powershell and navigate into the newly created folder and clone source code for VIEW, iltis and pyqt5 from this server:
 
-```
-git clone git@git.uni-konstanz.de:galizia/idl_python_translate.git
-git clone git@git.uni-konstanz.de:ajayrama.kumaraswamy/tillvisionio.git
-git clone git@git.uni-konstanz.de:ajayrama.kumaraswamy/iltis-pyqt5.git
-```
+* VIEW: `git clone git@git.uni-konstanz.de:galizia/idl_python_translate.git`
+* Tillvision: `git clone git@git.uni-konstanz.de:ajayrama.kumaraswamy/tillvisionio.git`
+* ILTIS: `git clone git@git.uni-konstanz.de:ajayrama.kumaraswamy/iltis-pyqt5.git`
+
 7. Now you are ready to install VIEW!
 
-
 # Installation
+Installing VIEW consists of installing tillvisionio, ILTIS and VIEW, necessarily in that order.
+
+## Installing tillvisionio
 1. Open a terminal/Powershell.
 2. Activate the environment created [above](#pre-installation), for example using `conda activate <environment name>` or `pipenv shell`
-3. [Optional] Checkout the particular version of view that you want to install (see [below](#choosing-particular-version)). Checking out the latest tag is recommended. If no tags exist, then use master.
-4. Navigate into the folder containing the source code of VIEW and projects it depends on (created [above](#pre-installation), Step 2)
-5. Install tillvisionio: `pip install ./tillvisionio` (**Note:** The "./" before "tillvisionio")<br> (**NOTE:** you might be prompted, multiple times, for your password associated with your ssh key for git.uni-konstanz.de)
-6. Install iltis: `pip install ./iltis-pyqt5`
-7. Install "view": `pip install ./idl_python_translate` 
-8. Installation is complete!
+3. Navigate into the folder containing the source code of tillvisionio and projects it depends on (created [above](#pre-installation), Step 2)
+4. [Optional] Checkout the particular version of tillvisionio that you want to install (see [below](#choosing-particular-version)). Checking out the latest tag is recommended. If no tags exist, then use master.
+5. Install tillvisionio: `pip install .` (Note the "." at the end")<br> (**NOTE:** you might be prompted, multiple times, for your password associated with your ssh key for git.uni-konstanz.de)
+
+## Installing ILTIS
+Do the same procedure as above, instead this time navigating into the folder containing the source code of ILTIS (iltis-pyqt5)
+
+## Installing VIEW
+Do the same procedure as above, instead this time navigating into the folder containing the source code of VIEW (idl_python_translate)
+
 
 # Choosing particular version
 Use the command "git checkout \<tag name\>" to checkout the particular version of the code before installing / updating (see [here](https://git.uni-konstanz.de/galizia/idl_python_translate/-/tags) for a list of tags).
