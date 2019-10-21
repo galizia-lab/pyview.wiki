@@ -245,7 +245,7 @@ Specifies the dynamic range within which data is restricted before creating movi
 - When 2: lower end is set to the minimum value of the entire movie, where "minimum" is interpreted based on the the flag "mv_percentileScale". Similarly, the upper end is set to the maximum value of the entire movie.
 - When 3: Similar to when 2, but the minimum and maximum values are calculated using a central region of the movie defined by the flag "mv_indiScale3factor"
 - When 4: lower end is set to the flag "scalemin", upper end is set as when 2.
-- When 5: lower end is set to the minimum of the region defined by the mask contained in the associated ".Area" or ".tif" file in the folder "Coor". Similarly the upper end is set to the maximum of the region.
+- When 5: lower end is set to the minimum of the region defined by the mask contained in the associated ".Area" or ".area.tif" file in the folder "Coor". Similarly the upper end is set to the maximum of the region.
 - When 6: lower end is set to the value of the flag "scalemin", the upper end is set as in when 5.
 
 **Default value:** 0
