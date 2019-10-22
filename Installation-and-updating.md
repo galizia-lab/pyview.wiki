@@ -2,7 +2,7 @@
 1. Check if git is installed on your system by opening a terminal/Powershell and typing in "git --version". Otherwise, install it from [here](https://git-scm.com/downloads) (**Note On Windows**: When install Git for windows, in the dialog "Adjusting your PATH environment", choose "Git from command line and also from 3rd-party software)
 2. Make sure ssh is installed by opening a terminal/Powershell and typing in "ssh --version". Else install it. [Windows How-to](https://www.howtogeek.com/336775/how-to-enable-and-use-windows-10s-built-in-ssh-commands/), [Linux How-to](https://www.tecmint.com/install-openssh-server-in-linux/). Should be preinstalled on MAC.
 3. Create an ssh-key pair and add it to your account on this git server (git.uni-konstanz.de) ([How-to](https://docs.gitlab.com/ee/gitlab-basics/create-your-ssh-keys.html)).
-1. Create a new **Python 3.7** environment for analysis using conda ([guide](https://docs.conda.io/projects/conda/en/latest/user-guide/tasks/manage-environments.html)), pipenv ([guide](https://pipenv.readthedocs.io/en/latest/basics/#example-pipenv-workflow)), venv or any other python environment manager. (**Please specify that a Python 3.7 environment is required when typing in the create command**)
+1. Create a new **Python 3.7** environment for analysis using conda ([guide](https://docs.conda.io/projects/conda/en/latest/user-guide/tasks/manage-environments.html), **necessarily specify `python=3.7` at the end of the command**), pipenv ([guide](https://pipenv.readthedocs.io/en/latest/basics/#example-pipenv-workflow)), venv or any other python environment manager. (**Please specify that a Python 3.7 environment is required when typing in the create command**)
 2. Create a folder for organizing the source code of VIEW and projects on which it depends.
 3. Open a terminal/Powershell and navigate into the newly created folder and clone source code for VIEW, iltis and pyqt5 from this server:
 
@@ -20,7 +20,8 @@ Installing VIEW consists of installing tillvisionio, ILTIS and VIEW, necessarily
 2. Activate the environment created [above](#pre-installation), for example using `conda activate <environment name>` or `pipenv shell`
 3. Navigate into the folder containing the source code of tillvisionio and projects it depends on (created [above](#pre-installation), Step 2)
 4. [Optional] Checkout the particular version of tillvisionio that you want to install (see [below](#choosing-particular-version)). Checking out the latest tag is recommended. If no tags exist, then use master.
-5. Install tillvisionio: `pip install .` (Note the "." at the end")<br> (**NOTE:** you might be prompted, multiple times, for your password associated with your ssh key for git.uni-konstanz.de)
+5. Install tillvisionio: `pip install .` (Note the "." at the end)<br> (**NOTES:** (1) you might be prompted, multiple times, for your password associated with your ssh key for git.uni-konstanz.de (2) If you get an error at this stage saying **"failed to verify SSL certificate"**, try to do `pip install setuptools-scm` first and then `pip install .`)<br>
+6. Installation of tillvisionio done! You can install ILTIS next.
 
 ## Installing ILTIS
 Do the same procedure as above, instead this time navigating into the folder containing the source code of ILTIS (iltis-pyqt5)
