@@ -19,7 +19,7 @@ Integer indicating the method used for calculating a biologically relevant signa
 
 | Setting      | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 |Comments|
 |---           |---|---|---|---|---|---|---|---|---|---|---     |
-| alPerimeter  | + | + | + | - | - | - | - | - | C | - |with 8 bleaching is in coordinates only (variable: CoorPerimeter)|
+| alPerimeter  | + | + | + | + | - | - | - | - | C | - |with 8 bleaching is in coordinates only (variable: CoorPerimeter)|
 | excludeStim  | - | + | - | + | - | + | - | + | - | - |exclude stimulus is obsolete - controled by LE_BleachStartFrame group|
 | AddNoise     | - | - | + | + | - | - | + | + | - | - | |
 | No Bleach    | - | - | - | - | - | - | - | - | - | + | |
