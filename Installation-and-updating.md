@@ -41,7 +41,7 @@ VIEW is being developed together with ILTIS and tillvisionio. Hence it is highly
 2. Navigate into the folder containing the source code of iltis. `cd <into the folder containing the iltis-pyqt5 repository>`. Check that this folder contains the file `setup.py`.
 3. Checkout your master branch. `git checkout master`. This is required for the next step.
 4. Update your repository to changes from remote:
-`git pull`. If the output of this command is "Already up to date", no updates are available and you can skip the remaining steps.
+`git pull origin master`. If the output of this command is "Already up to date", no updates are available and you can skip the remaining steps.
 5. [Optional] Checkout the particular version of view that you want to install (see [below](#choosing-particular-version)). Checking out the latest tag is recommended. If no tags exist, then use master.
 6. Update the installation of ILTIS in your environment
 `pip install -U ./`
