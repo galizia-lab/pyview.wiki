@@ -46,7 +46,7 @@ Note: frame time is printed by default
 ## Scale data between maximum and minimum of all data
 |![with_colorbar](uploads/9a874c064bac5c595ea423d7c6828769/with_colorbar.png)|![indiscale2](uploads/6fd40a75d4bb7af8f4d69564cb5b9a4a/indiscale2.png)|
 |----------|-------|
-|[mv_xgap](Movie-flags#mv_xgap)=30, [mv_ygap](Movie-flags#mv_ygap)=30, [mv_individualScale](Movie-flags#mv_individualscale)=0, [CTV_scalebar](Report-generation-flags#ctv_scalebar)=1|[mv_xgap](Movie-flags#mv_xgap)=30, [mv_ygap](Movie-flags#mv_ygap)=30, [mv_individualScale](Movie-flags#mv_individualscale)=2, [CTV_scalebar](Report-generation-flags#ctv_scalebar)=1|
+|[mv_xgap](Movie-flags#mv_xgap)=30, [mv_ygap](Movie-flags#mv_ygap)=30, [mv_individualScale](Movie-flags#mv_individualscale)=0, [CTV_scalebar](Report-generation-flags#ctv_scalebar)=1, [scalemin](Report-generation-flags#scalemin)=0, [scalemax](Report-generation-flags#scalemax)=1|[mv_xgap](Movie-flags#mv_xgap)=30, [mv_ygap](Movie-flags#mv_ygap)=30, [mv_individualScale](Movie-flags#mv_individualscale)=2, [CTV_scalebar](Report-generation-flags#ctv_scalebar)=1,[scalemin](Report-generation-flags#scalemin)=0, [scalemax](Report-generation-flags#scalemax)=1|
 
 ## Scale data between 20th percentile and 80th percentile of all data
 |![with_colorbar](uploads/9a874c064bac5c595ea423d7c6828769/with_colorbar.png)|![indiscale2pc20](uploads/3581f0f5ee2ee2f93200c560ff524cb0/indiscale2pc20.png)|
@@ -58,6 +58,12 @@ Note: frame time is printed by default
 |----------|-------|
 |[mv_xgap](Movie-flags#mv_xgap)=30, [mv_ygap](Movie-flags#mv_ygap)=30, [mv_individualScale](Movie-flags#mv_individualscale)=0, [CTV_scalebar](Report-generation-flags#ctv_scalebar)=1, [mv_indiScale3factor](Movie-flags#mv_indiscale3factor)=0 |[mv_xgap](Movie-flags#mv_xgap)=30, [mv_ygap](Movie-flags#mv_ygap)=30, [mv_individualScale](Movie-flags#mv_individualscale)=3, [CTV_scalebar](Report-generation-flags#ctv_scalebar)=1, [mv_indiScale3factor](Movie-flags#mv_indiscale3factor)=0.2|
 
+**NOTE:** Here as well, data can be scaled to be within a range of percentile values instead of being with minimum and maximum values as above. To do this, specify the flags [mv_percentileScale](Movie-flags#mv_percentilescale) and [mv_percentileValue](Movie-flags#mv_percentilevalue).
+
+## Scale data between user-specified lower limit and data dependent upper limit
+|![with_colorbar](uploads/9a874c064bac5c595ea423d7c6828769/with_colorbar.png)|![indiscale4](uploads/b6800d8b8ab8152c5717f3f6058d7570/indiscale4.png)|
+|----------|-------|
+|[mv_xgap](Movie-flags#mv_xgap)=30, [mv_ygap](Movie-flags#mv_ygap)=30, [mv_individualScale](Movie-flags#mv_individualscale)=0, [CTV_scalebar](Report-generation-flags#ctv_scalebar)=1,[scalemin](Report-generation-flags#scalemin)=0|[mv_xgap](Movie-flags#mv_xgap)=30, [mv_ygap](Movie-flags#mv_ygap)=30, [mv_individualScale](Movie-flags#mv_individualscale)=4, [CTV_scalebar](Report-generation-flags#ctv_scalebar)=1,[scalemin](Report-generation-flags#scalemin)=-0.1|
 
 # Filter Flags
 ## Apply spatial filter
