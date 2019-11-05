@@ -8,8 +8,8 @@ movies)
 - [Flags for marking ROI/Area](#flags-for-marking-roi-area)
    - [Mark ROI from `.roi` file](#mark-roi-from-roi-file)
    - [Mark ROI from `.coor` file](#mark-roi-from-coor-file)
-   - [Remove overview and show ROIs in different colors](remove-overview-and-show-rois-in-different-colors)
-   - [Mark Area from `.area/.area.tif` file](#mark-area-from-area-area-tif-file)
+   - [Remove overview and show ROIs in different colors](#remove-overview-and-show-rois-in-different-colors)
+   - [Mark Area from `.area/.area.tif` file](#mark-area-from-areaareatif-file)
 
 # Flags with behavior similar to that for exporting movies
 The behavior of many functions are exactly the same as that for exporting movies: [adding a colorbar](Guide-to-exporting-movies#adding-a-scalebar), [scaling data](Guide-to-exporting-movies#contents), [applying spatial filter](Guide-to-exporting-movies#apply-spatial-filter), [excluding pixels](Guide-to-exporting-movies#exclude-pixel-from-all-sides-of-the-movie-frame), [rotating the frame](Guide-to-exporting-movies#contents) and [focusing of specific regions based on thresholding](Guide-to-exporting-movies#contents) . Please click on each on the name of a function in the previous sentence to be redirected to the illustration of the corresponding function for exporting movies.
