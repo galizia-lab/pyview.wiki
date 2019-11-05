@@ -12,7 +12,7 @@ movies)
    - [Mark Area from `.area/.area.tif` file](#mark-area-from-areaareatif-file)
 
 # Flags with behavior similar to that for exporting movies
-The behavior of many functions are exactly the same as that for exporting movies: [adding a colorbar](Guide-to-exporting-movies#adding-a-scalebar), [scaling data](Guide-to-exporting-movies#contents), [applying spatial filter](Guide-to-exporting-movies#apply-spatial-filter), [excluding pixels](Guide-to-exporting-movies#exclude-pixel-from-all-sides-of-the-movie-frame), [rotating the frame](Guide-to-exporting-movies#contents) and [focusing of specific regions based on thresholding](Guide-to-exporting-movies#contents) . Please click on each on the name of a function in the previous sentence to be redirected to the illustration of the corresponding function for exporting movies.
+The behavior of many functions are exactly the same as that for exporting movies: [adding a colorbar](Guide-to-exporting-movies#adding-a-scalebar), [scaling data](Guide-to-exporting-movies#contents), [applying spatial filter](Guide-to-exporting-movies#apply-spatial-filter), [excluding pixels](Guide-to-exporting-movies#exclude-pixel-from-all-sides-of-the-movie-frame), [rotating the frame](Guide-to-exporting-movies#contents), [focusing of specific regions based on thresholding](Guide-to-exporting-movies#contents) and [changing annotation colors](Guide-to-exporting-movies#annotation-color-flags) . Please click on each on the name of a function in the previous sentence to be redirected to the illustration of the corresponding function for exporting movies.
 
 # Flags for marking ROI/Area
 ## Mark ROI from `.roi` file
