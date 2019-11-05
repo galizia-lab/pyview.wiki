@@ -1,5 +1,7 @@
 This guide will briefly introduce the effect of different [movie flags](Movie-flags) on movie output using synthetic data.
 
+**TIP:** Click on flag names in blue color to read further usage information about the flag.
+
 # Contents
 1. [Colorbar Flags](#colorbar-flags)
 2. [Frame time Flags](#frame-time-flags)
@@ -65,18 +67,62 @@ Note: frame time is printed by default
 |----------|-------|
 |[mv_xgap](Movie-flags#mv_xgap)=30, [mv_ygap](Movie-flags#mv_ygap)=30, [mv_individualScale](Movie-flags#mv_individualscale)=0, [CTV_scalebar](Report-generation-flags#ctv_scalebar)=1,[scalemin](Report-generation-flags#scalemin)=0|[mv_xgap](Movie-flags#mv_xgap)=30, [mv_ygap](Movie-flags#mv_ygap)=30, [mv_individualScale](Movie-flags#mv_individualscale)=4, [CTV_scalebar](Report-generation-flags#ctv_scalebar)=1,[scalemin](Report-generation-flags#scalemin)=-0.1|
 
+## Others
+Lower and upper limits for data scaling can be restricted to be with an area specified by a `.area` or `.area.tif` file by setting the flag [mv_individualScale](Movie-flags#mv_individualscale) to 5 and 6. Please click on the flag name in the previous sentence for more info. 
+
 # Filter Flags
 ## Apply spatial filter
 |![indiscale3factor20](uploads/e12077185f455284de655d0370cbf0ee/indiscale3factor20.png)|![spaceFilter3](uploads/2d903e6bf4702554df016684c3772613/spaceFilter3.png)|
 |----------|-------|
 |[mv_xgap](Movie-flags#mv_xgap)=30, [mv_ygap](Movie-flags#mv_ygap)=30, [mv_individualScale](Movie-flags#mv_individualscale)=3, [CTV_scalebar](Report-generation-flags#ctv_scalebar)=1, [mv_indiScale3factor](Movie-flags#mv_indiscale3factor)=0.2, [FilterSpaceFlag](Report-generation-flags#filterspaceflag)=0, [FilterSpaceSize](Report-generation-flags#filterspacesize)=3|[mv_xgap](Movie-flags#mv_xgap)=30, [mv_ygap](Movie-flags#mv_ygap)=30, [mv_individualScale](Movie-flags#mv_individualscale)=3, [CTV_scalebar](Report-generation-flags#ctv_scalebar)=1, [mv_indiScale3factor](Movie-flags#mv_indiscale3factor)=0.2, [FilterSpaceFlag](Report-generation-flags#filterspaceflag)=1, [FilterSpaceSize](Report-generation-flags#filterspacesize)=3|
 
+## Apply temporal filter
+A temporal filter can be applied to sig1 data before exporting movie using the flags [FilterTimeFlag](Report-generation-flags#filtertimeflag), [FilterTimeSize](Report-generation-flags#filtertimesize). Please click on the flag names in the previous sentence for more info.
+
 # Exclusion Flags
+## Exclude pixel from all sides of the movie frame
+|![indiscale3factor20](uploads/e12077185f455284de655d0370cbf0ee/indiscale3factor20.png)|![cutborder15](uploads/fa0e11929c96b594cdc9545e280986e9/cutborder15.png)|
+|----------|-------|
+|[mv_xgap](Movie-flags#mv_xgap)=30, [mv_ygap](Movie-flags#mv_ygap)=30, [mv_individualScale](Movie-flags#mv_individualscale)=3, [CTV_scalebar](Report-generation-flags#ctv_scalebar)=1, [mv_indiScale3factor](Movie-flags#mv_indiscale3factor)=0.2, [mv_cutborder](Movie-flags#mv_cutborder)=0|[mv_xgap](Movie-flags#mv_xgap)=30, [mv_ygap](Movie-flags#mv_ygap)=30, [mv_individualScale](Movie-flags#mv_individualscale)=3, [CTV_scalebar](Report-generation-flags#ctv_scalebar)=1, [mv_indiScale3factor](Movie-flags#mv_indiscale3factor)=0.2, [mv_cutborder](Movie-flags#mv_cutborder)=15|
 
 # Rotation Flags
+## Rotate Clockwise 90 degrees
+|![indiscale3factor20](uploads/e12077185f455284de655d0370cbf0ee/indiscale3factor20.png)|![rotate1](uploads/fa877c364ce6f98cb9a77bad595abc8c/rotate1.png)|
+|----------|-------|
+|[mv_xgap](Movie-flags#mv_xgap)=30, [mv_ygap](Movie-flags#mv_ygap)=30, [mv_individualScale](Movie-flags#mv_individualscale)=3, [CTV_scalebar](Report-generation-flags#ctv_scalebar)=1, [mv_indiScale3factor](Movie-flags#mv_indiscale3factor)=0.2, [mv_rotateImage](Movie-flags#mv_rotateImage)=0|[mv_xgap](Movie-flags#mv_xgap)=30, [mv_ygap](Movie-flags#mv_ygap)=30, [mv_individualScale](Movie-flags#mv_individualscale)=3, [CTV_scalebar](Report-generation-flags#ctv_scalebar)=1, [mv_indiScale3factor](Movie-flags#mv_indiscale3factor)=0.2, [mv_rotateImage](Movie-flags#mv_rotateImage)=1|
+
+## Rotate Clockwise 180 degrees
+|![indiscale3factor20](uploads/e12077185f455284de655d0370cbf0ee/indiscale3factor20.png)|![rotate2](uploads/c6dbea7148a9da805ac019613dd3559f/rotate2.png)|
+|----------|-------|
+|[mv_xgap](Movie-flags#mv_xgap)=30, [mv_ygap](Movie-flags#mv_ygap)=30, [mv_individualScale](Movie-flags#mv_individualscale)=3, [CTV_scalebar](Report-generation-flags#ctv_scalebar)=1, [mv_indiScale3factor](Movie-flags#mv_indiscale3factor)=0.2, [mv_rotateImage](Movie-flags#mv_rotateImage)=0|[mv_xgap](Movie-flags#mv_xgap)=30, [mv_ygap](Movie-flags#mv_ygap)=30, [mv_individualScale](Movie-flags#mv_individualscale)=3, [CTV_scalebar](Report-generation-flags#ctv_scalebar)=1, [mv_indiScale3factor](Movie-flags#mv_indiscale3factor)=0.2, [mv_rotateImage](Movie-flags#mv_rotateImage)=2|
+
+## Rotate Clockwise 270 degrees
+|![indiscale3factor20](uploads/e12077185f455284de655d0370cbf0ee/indiscale3factor20.png)|![rotate3](uploads/a886be888199139beafa20cbf5adbcaf/rotate3.png)|
+|----------|-------|
+|[mv_xgap](Movie-flags#mv_xgap)=30, [mv_ygap](Movie-flags#mv_ygap)=30, [mv_individualScale](Movie-flags#mv_individualscale)=3, [CTV_scalebar](Report-generation-flags#ctv_scalebar)=1, [mv_indiScale3factor](Movie-flags#mv_indiscale3factor)=0.2, [mv_rotateImage](Movie-flags#mv_rotateImage)=0|[mv_xgap](Movie-flags#mv_xgap)=30, [mv_ygap](Movie-flags#mv_ygap)=30, [mv_individualScale](Movie-flags#mv_individualscale)=3, [CTV_scalebar](Report-generation-flags#ctv_scalebar)=1, [mv_indiScale3factor](Movie-flags#mv_indiscale3factor)=0.2, [mv_rotateImage](Movie-flags#mv_rotateImage)=3|
+
+## Flip horizontally and rotate Clockwise 90 degrees
+|![indiscale3factor20](uploads/e12077185f455284de655d0370cbf0ee/indiscale3factor20.png)|![rotate4](uploads/73d9d5c9b64088c0d37730bafccfa0dd/rotate4.png)|
+|----------|-------|
+|[mv_xgap](Movie-flags#mv_xgap)=30, [mv_ygap](Movie-flags#mv_ygap)=30, [mv_individualScale](Movie-flags#mv_individualscale)=3, [CTV_scalebar](Report-generation-flags#ctv_scalebar)=1, [mv_indiScale3factor](Movie-flags#mv_indiscale3factor)=0.2, [mv_rotateImage](Movie-flags#mv_rotateImage)=0|[mv_xgap](Movie-flags#mv_xgap)=30, [mv_ygap](Movie-flags#mv_ygap)=30, [mv_individualScale](Movie-flags#mv_individualscale)=3, [CTV_scalebar](Report-generation-flags#ctv_scalebar)=1, [mv_indiScale3factor](Movie-flags#mv_indiscale3factor)=0.2, [mv_rotateImage](Movie-flags#mv_rotateImage)=4|
+
+## Flip horizontally
+|![indiscale3factor20](uploads/e12077185f455284de655d0370cbf0ee/indiscale3factor20.png)|![rotate5](uploads/ed1a86a0ce578b0e973d6b820302fb8f/rotate5.png)|
+|----------|-------|
+|[mv_xgap](Movie-flags#mv_xgap)=30, [mv_ygap](Movie-flags#mv_ygap)=30, [mv_individualScale](Movie-flags#mv_individualscale)=3, [CTV_scalebar](Report-generation-flags#ctv_scalebar)=1, [mv_indiScale3factor](Movie-flags#mv_indiscale3factor)=0.2, [mv_rotateImage](Movie-flags#mv_rotateImage)=0|[mv_xgap](Movie-flags#mv_xgap)=30, [mv_ygap](Movie-flags#mv_ygap)=30, [mv_individualScale](Movie-flags#mv_individualscale)=3, [CTV_scalebar](Report-generation-flags#ctv_scalebar)=1, [mv_indiScale3factor](Movie-flags#mv_indiscale3factor)=0.2, [mv_rotateImage](Movie-flags#mv_rotateImage)=5|
+
+## Flip vertically and rotate Clockwise 90 degrees
+|![indiscale3factor20](uploads/e12077185f455284de655d0370cbf0ee/indiscale3factor20.png)|![rotate6](uploads/563e05809e27498e708cf46947dc800b/rotate6.png)|
+|----------|-------|
+|[mv_xgap](Movie-flags#mv_xgap)=30, [mv_ygap](Movie-flags#mv_ygap)=30, [mv_individualScale](Movie-flags#mv_individualscale)=3, [CTV_scalebar](Report-generation-flags#ctv_scalebar)=1, [mv_indiScale3factor](Movie-flags#mv_indiscale3factor)=0.2, [mv_rotateImage](Movie-flags#mv_rotateImage)=0|[mv_xgap](Movie-flags#mv_xgap)=30, [mv_ygap](Movie-flags#mv_ygap)=30, [mv_individualScale](Movie-flags#mv_individualscale)=3, [CTV_scalebar](Report-generation-flags#ctv_scalebar)=1, [mv_indiScale3factor](Movie-flags#mv_indiscale3factor)=0.2, [mv_rotateImage](Movie-flags#mv_rotateImage)=6|
+
+## Flip vertically
+|![indiscale3factor20](uploads/e12077185f455284de655d0370cbf0ee/indiscale3factor20.png)|![rotate7](uploads/7e245858192871d2a4a1076df1082b2a/rotate7.png)|
+|----------|-------|
+|[mv_xgap](Movie-flags#mv_xgap)=30, [mv_ygap](Movie-flags#mv_ygap)=30, [mv_individualScale](Movie-flags#mv_individualscale)=3, [CTV_scalebar](Report-generation-flags#ctv_scalebar)=1, [mv_indiScale3factor](Movie-flags#mv_indiscale3factor)=0.2, [mv_rotateImage](Movie-flags#mv_rotateImage)=0|[mv_xgap](Movie-flags#mv_xgap)=30, [mv_ygap](Movie-flags#mv_ygap)=30, [mv_individualScale](Movie-flags#mv_individualscale)=3, [CTV_scalebar](Report-generation-flags#ctv_scalebar)=1, [mv_indiScale3factor](Movie-flags#mv_indiscale3factor)=0.2, [mv_rotateImage](Movie-flags#mv_rotateImage)=7|
 
 # Thresholding Flags
-
+TODO
 
 
 
