@@ -4,12 +4,33 @@ This guide will briefly introduce the effect of different [movie flags](Movie-fl
 
 # Contents
 1. [Colorbar Flags](#colorbar-flags)
+   - [Adding a scalebar](#adding-a-scalebar)
 2. [Frame time Flags](#frame-time-flags)
+   - [Remove frame time](#remove-frame-time)
 3. [Stimulus marking Flags](#stimulus-marking-flags)
+   - [Adding a white square](#adding-a-white-square)
+   - [Adding text](#adding-text)
+   - [Adding a red square](#adding-a-red-square)
 4. [Scaling Flags](#scaling-flags)
+   - [Scale data between maximum and minimum of all data](#scale-data-between-maximum-and-minimum-of-all-data)
+   - [Scale data between 20th percentile and 80th percentile of all data](#scale-data-between-20th-percentile-and-80th-percentile-of-all-data)
+   - [Scale data between minimum and maximum of a central rectangular region](#scale-data-between-minimum-and-maximum-of-a-central-rectangular-region)
+   - [Scale data between user-specified lower limit and data dependent upper limit](#scale-data-between-user-specified-lower-limit-and-data-dependent-upper-limit)
+   - [Others](#others)
 5. [Filter Flags](#filter-flags)
+   - [Apply spatial filter](#apply-spatial-filter)
+   - [Apply temporal filter](#apply-temporal-filter) 
 6. [Exclusion Flags](#exclusion-flags)
+   - [Exclude pixel from all sides of the movie frame](#exclude-pixel-from-all-sides-of-the-movie-frame)
+   - [Exclude frames at start and end of movie](#exclude-frames-at-start-and-end-of-movie)
 7. [Rotating Flags](#rotation-flags)
+   - [Rotate Clockwise 90 degrees](#rotate-clockwise-90-degrees)
+   - [Rotate Clockwise 180 degrees](#rotate-clockwise-180-degrees)
+   - [Rotate Clockwise 270 degrees](#rotate-clockwise-270-degrees)
+   - [Flip horizontally and rotate Clockwise 90 degrees](#flip-horizontally-and-rotate-clockwise-90-degrees)
+   - [Flip horizontally](#flip horizontally) 
+   - [Flip vertically and rotate Clockwise 90 degrees](#flip-vertically-and-rotate-clockwise-90-degrees)
+   - [Flip vertically](#flip-vertically)
 8. [Thresholding Flags](#thresholding-flags)
 
 
@@ -34,7 +55,6 @@ Note: frame time is printed by default
 |[mv_xgap](Movie-flags#mv_xgap)=0, [mv_ygap](Movie-flags#mv_ygap)=0, [mv_markStimulus](Movie-flags#mv_markstimulus)=0|[mv_xgap](Movie-flags#mv_xgap)=30, [mv_ygap](Movie-flags#mv_ygap)=30, [mv_markStimulus](Movie-flags#mv_markstimulus)=1|
 
 ## Adding text
-
 |![internal_defaults](uploads/58d4adf85c6d417898e11c1a8d56a63a/internal_defaults.png)|![stimulus_2](uploads/3a9c4156bca48850bdc1324250877f5d/stimulus_2.png)|
 |----------|-------|
 |[mv_xgap](Movie-flags#mv_xgap)=0, [mv_ygap](Movie-flags#mv_ygap)=0, [mv_markStimulus](Movie-flags#mv_markstimulus)=0|[mv_xgap](Movie-flags#mv_xgap)=30, [mv_ygap](Movie-flags#mv_ygap)=30, [mv_markStimulus](Movie-flags#mv_markstimulus)=2|
@@ -84,6 +104,9 @@ A temporal filter can be applied to sig1 data before exporting movie using the f
 |![indiscale3factor20](uploads/e12077185f455284de655d0370cbf0ee/indiscale3factor20.png)|![cutborder15](uploads/fa0e11929c96b594cdc9545e280986e9/cutborder15.png)|
 |----------|-------|
 |[mv_xgap](Movie-flags#mv_xgap)=30, [mv_ygap](Movie-flags#mv_ygap)=30, [mv_individualScale](Movie-flags#mv_individualscale)=3, [CTV_scalebar](Report-generation-flags#ctv_scalebar)=1, [mv_indiScale3factor](Movie-flags#mv_indiscale3factor)=0.2, [mv_cutborder](Movie-flags#mv_cutborder)=0|[mv_xgap](Movie-flags#mv_xgap)=30, [mv_ygap](Movie-flags#mv_ygap)=30, [mv_individualScale](Movie-flags#mv_individualscale)=3, [CTV_scalebar](Report-generation-flags#ctv_scalebar)=1, [mv_indiScale3factor](Movie-flags#mv_indiscale3factor)=0.2, [mv_cutborder](Movie-flags#mv_cutborder)=15|
+
+## Exclude frames at start and end of movie
+Frames can be excluded from start and end of movie using the flags [mv_FirstFrame](Movie-flags#mv_firstframe), [mv_LastFrame](Movie-flags#mv_lastframe). Please click on the flag names in the previous sentence for more info.
 
 # Rotation Flags
 ## Rotate Clockwise 90 degrees
