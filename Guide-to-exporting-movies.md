@@ -32,7 +32,7 @@ This guide will briefly introduce the effect of different [movie flags](Movie-fl
    - [Flip vertically and rotate Clockwise 90 degrees](#flip-vertically-and-rotate-clockwise-90-degrees)
    - [Flip vertically](#flip-vertically)
 8. [Thresholding Flags](#thresholding-flags)
-
+9. [Annotation Color Flags](#annotation-color-flags)
 
 # Colorbar Flags
 ## Adding a scalebar
@@ -147,6 +147,9 @@ Frames can be excluded from start and end of movie using the flags [mv_FirstFram
 # Thresholding Flags
 TODO
 
+# Annotation Color Flags
+|![with_colorbar](uploads/9a874c064bac5c595ea423d7c6828769/with_colorbar.png)|![fgColorRedbgColorYellow](uploads/29ff82d6f9b11d74f41e07c5cf419284/fgColorRedbgColorYellow.png)|
+|----------|-------|
+|[mv_xgap](Movie-flags#mv_xgap)=30, [mv_ygap](Movie-flags#mv_ygap)=30, [CTV_scalebar](Report-generation-flags#ctv_scalebar)=1, [mv_fgColor](Movie-flags#mv_fgcolor)=w, [mv_bgColor](Movie-flags#mv_bgcolor)=k|[mv_xgap](Movie-flags#mv_xgap)=30, [mv_ygap](Movie-flags#mv_ygap)=30, [CTV_scalebar](Report-generation-flags#ctv_scalebar)=1, [mv_fgColor](Movie-flags#mv_fgcolor)=r, [mv_bgColor](Movie-flags#mv_bgcolor)=y|
 
-
-
+**Note:** See [here](https://matplotlib.org/3.1.0/tutorials/colors/colors.html) for valid values for colors.
