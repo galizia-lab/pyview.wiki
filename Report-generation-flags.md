@@ -1,5 +1,5 @@
 # List of Flags
-[CTV_scalebar](Report-generation-flags#ctv-scalebar),[FilterSpaceFlag](Report-generation-flags#filterspaceflag), [FilterSpaceSize](Report-generation-flags#filterspacesize),[FilterTimeFlag](Report-generation-flags#filtertimeflag),[FilterTimeSize](Report-generation-flags#filtertimesize)
+[CTV_scalebar](Report-generation-flags#ctv-scalebar),[FilterSpaceFlag](Report-generation-flags#filterspaceflag), [FilterSpaceSize](Report-generation-flags#filterspacesize),[FilterTimeFlag](Report-generation-flags#filtertimeflag),[FilterTimeSize](Report-generation-flags#filtertimesize), [scalemin](Report-generation-flags#scalemin), [scalemax](Report-generation-flags#scalemax)
 
 # CTV_scalebar
 
@@ -90,3 +90,40 @@ No
 
 ### Special Notes
 None
+
+# scalemin
+
+### What does it do?
+Specifies the lower limit for the data range used when generating overviews or exporting movies
+
+**Default value:** 0
+
+### What values can it take?
+
+Any number
+
+
+### Are values expected to be in specific units?
+No
+
+### Special Notes
+Related flags: [scalemax](Report-generation-flags#scalemax), [mv_individualScale](Movie-flags#mv_individualscale), [SO_indivdualScale](Overview-flags#so_individualscale)
+
+
+# scalemax
+
+### What does it do?
+Specifies the upper limit for the data range used when generating overviews or exporting movies
+
+**Default value:** 1
+
+### What values can it take?
+
+Any number
+
+
+### Are values expected to be in specific units?
+No
+
+### Special Notes
+Related flags: [scalemin](Report-generation-flags#scalemin), [mv_individualScale](Movie-flags#mv_individualscale), [SO_indivdualScale](Overview-flags#so_individualscale)
