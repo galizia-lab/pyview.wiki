@@ -1,5 +1,5 @@
 # List of Flags
-[CTV_scalebar](Report-generation-flags#ctv-scalebar),[FilterSpaceFlag](Report-generation-flags#filterspaceflag), [FilterSpaceSize](Report-generation-flags#filterspacesize),[FilterTimeFlag](Report-generation-flags#filtertimeflag),[FilterTimeSize](Report-generation-flags#filtertimesize), [scalemin](Report-generation-flags#scalemin), [scalemax](Report-generation-flags#scalemax)
+[CTV_scalebar](Report-generation-flags#ctv-scalebar),[FilterSpaceFlag](Report-generation-flags#filterspaceflag), [FilterSpaceSize](Report-generation-flags#filterspacesize),[FilterTimeFlag](Report-generation-flags#filtertimeflag),[FilterTimeSize](Report-generation-flags#filtertimesize), [scalemin](Report-generation-flags#scalemin), [scalemax](Report-generation-flags#scalemax), [RM_Radius](Report-generation-flags#rm_radius)
 
 # CTV_scalebar
 
@@ -127,3 +127,21 @@ No
 
 ### Special Notes
 Related flags: [scalemin](Report-generation-flags#scalemin), [mv_individualScale](Movie-flags#mv_individualscale), [SO_indivdualScale](Overview-flags#so_individualscale)
+
+# RM_Radius
+
+### What does it do?
+Specifies the size of glomeruli read from .coor file, used when marking ROIs on overviews and exporting glodatamixes
+
+**Default value:** 5
+
+### What values can it take?
+
+Integer values greater than 0
+
+
+### Are values expected to be in specific units?
+Number of pixels
+
+### Special Notes
+Related flags: [SO_showROIs](Overview-flags#so_showrois)
