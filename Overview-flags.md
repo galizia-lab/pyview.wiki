@@ -1,10 +1,10 @@
 # List of flags
 [SO_reverseIt](Overview-flags#so_reverseit), [SO_rotateImage](Overview-flags#so_rotateimage), [SO_cutborder](Overview-flags#so_cutborder), [SO_withinmask](Overview-flags#so_withinmask), [SO_percentileScale](Overview-flags#so_percentilescale), [SO_individualScale](Overview-flags#so_individualscale), [SO_indiScale3factor](Overview-flags#so_indiscale3factor), [SO_percentileValue](Overview-flags#so_percentilevalue), [SO_xgap](Overview-flags#so_xgap), [SO_bgColor](Overview-flags#so_bgcolor), [SO_fgColor](Overview-flags#so_fgcolor), [SO_fontName](Overview-flags#so_fontname), [SO_thresholdOn](Overview-flags#so_thresholdon), [SO_thresholdOnValue](Overview-flags#so_thresholdonvalue), [SO_thresholdShowImage](Overview-flags#so_thresholdshowimage), [SO_thresholdScale](Overview-flags#so_thresholdscale)
 
-# mv_exportFormat
+# SO_reverseIt
 
 ### What does it do?
-Specifies the type of movie output 
+Specifies whether to flip vertically (i.e. left-right) the overview frame. Is identical to SO_rotateImage eq 7.
 
 **Default value:** libx264
 
