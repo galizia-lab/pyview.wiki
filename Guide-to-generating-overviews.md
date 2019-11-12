@@ -11,7 +11,8 @@ This guide will briefly introduce the effect of different [Overview flags](Overv
    - [Scale data between minimum and maximum of a central rectangular region](#scale-data-between-minimum-and-maximum-of-a-central-rectangular-region)
    - [Scale data between user-specified lower limit and data dependent upper limit](#scale-data-between-user-specified-lower-limit-and-data-dependent-upper-limit)
    - [Others](#others)
-   - [Place 0 at center, scale top and bottom half differently](#place-center-at-0-scale-top-and-bottom-half-differently) 
+   - [Place 0 at center, scale postive and negative values differently](#place-0-at-center-scale-positive-and-negative-values-differently)
+   - [Place 0 at center, scale positive and negative values equally, changing data limits](#place-0-at-center-scale-positive-and-negative-values-equally-changing-data-limits) 
 - [Filter Flags](#filter-flags)
    - [Apply spatial filter](#apply-spatial-filter) 
 - [Exclusion Flags](#exclusion-flags)
@@ -25,6 +26,7 @@ This guide will briefly introduce the effect of different [Overview flags](Overv
    - [Flip vertically and rotate Clockwise 90 degrees](#flip-vertically-and-rotate-clockwise-90-degrees)
    - [Flip vertically](#flip-vertically)
 - [Thresholding Flags](#thresholding-flags)
+   
 - [Annotation Color Flags](#annotation-color-flags)
 - [Flags for marking ROI/Area](#flags-for-marking-roi-area)
    - [Mark ROI from `.roi` file](#mark-roi-from-roi-file)
@@ -131,7 +133,30 @@ have the same effect relative to [SO_individualScale](Overview-flags#SO_individu
 |[SO_xgap](Overview-flags#SO_xgap)=30, [SO_individualScale](Overview-flags#SO_individualscale)=3, [CTV_scalebar](Report-generation-flags#ctv_scalebar)=1, [SO_indiScale3factor](Overview-flags#SO_indiscale3factor)=0.25, [SO_rotateImage](Overview-flags#SO_rotateImage)=0|[SO_xgap](Overview-flags#SO_xgap)=30, [SO_individualScale](Overview-flags#SO_individualscale)=3, [CTV_scalebar](Report-generation-flags#ctv_scalebar)=1, [SO_indiScale3factor](Overview-flags#SO_indiscale3factor)=0.25, [SO_rotateImage](Overview-flags#SO_rotateImage)=7|
 
 # Thresholding Flags
-TODO
+## Threshold on foto1, focussing on pixels in foto1 higher than 1000 and lower than 400
+|![FakeData_raw666_00SO_individualScale3_factor0p25](uploads/11673dad7984f1b5e44c4f4ef8cd9a84/FakeData_raw666_00SO_individualScale3_factor0p25.png)|![FakeData_raw666_00SO_thresholdOn_foto1_vals_a1000a400_withinArea_False](uploads/ea1f93d47ff724e2aa8dcbe4684c89ec/FakeData_raw666_00SO_thresholdOn_foto1_vals_a1000a400_withinArea_False.png)|
+|----------|-------|
+|[SO_xgap](Overview-flags#SO_xgap)=30, [SO_individualScale](Overview-flags#SO_individualscale)=3, [CTV_scalebar](Report-generation-flags#ctv_scalebar)=1, [SO_indiScale3factor](Overview-flags#SO_indiscale3factor)=0.25, [SO_thresholdOn](Overview-flags#SO_thresholdon)=none, [SO_lowerThreshPositiveResps](Overview-flags#so_lowerthreshpositiveresps)=a0, [SO_upperThreshNegativeResps](Overview-flags#so_upperthreshnegativeresps)=a0|[SO_xgap](Overview-flags#SO_xgap)=30, [SO_individualScale](Overview-flags#SO_individualscale)=3, [CTV_scalebar](Report-generation-flags#ctv_scalebar)=1, [SO_indiScale3factor](Overview-flags#SO_indiscale3factor)=0.25, [SO_thresholdOn](Overview-flags#SO_thresholdon)=foto1, [SO_lowerThreshPositiveResps](Overview-flags#so_lowerthreshpositiveresps)=a1000, [SO_upperThreshNegativeResps](Overview-flags#so_upperthreshnegativeresps)=a400|
+
+## Threshold on foto1, focussing on pixels in foto1 with values in top 50% and bottom 30% 
+|![FakeData_raw666_00SO_individualScale3_factor0p25](uploads/11673dad7984f1b5e44c4f4ef8cd9a84/FakeData_raw666_00SO_individualScale3_factor0p25.png)|![FakeData_raw666_00SO_thresholdOn_foto1_vals_r50r30_withinArea_False](uploads/68b78a95a3366e9e1d7af225b4c622c1/FakeData_raw666_00SO_thresholdOn_foto1_vals_r50r30_withinArea_False.png)|
+|----------|-------|
+|[SO_xgap](Overview-flags#SO_xgap)=30, [SO_individualScale](Overview-flags#SO_individualscale)=3, [CTV_scalebar](Report-generation-flags#ctv_scalebar)=1, [SO_indiScale3factor](Overview-flags#SO_indiscale3factor)=0.25, [SO_thresholdOn](Overview-flags#SO_thresholdon)=none, [SO_lowerThreshPositiveResps](Overview-flags#so_lowerthreshpositiveresps)=a0, [SO_upperThreshNegativeResps](Overview-flags#so_upperthreshnegativeresps)=a0|[SO_xgap](Overview-flags#SO_xgap)=30, [SO_individualScale](Overview-flags#SO_individualscale)=3, [CTV_scalebar](Report-generation-flags#ctv_scalebar)=1, [SO_indiScale3factor](Overview-flags#SO_indiscale3factor)=0.25, [SO_thresholdOn](Overview-flags#SO_thresholdon)=foto1, [SO_lowerThreshPositiveResps](Overview-flags#so_lowerthreshpositiveresps)=r50, [SO_upperThreshNegativeResps](Overview-flags#so_upperthreshnegativeresps)=r30|
+
+## Threshold on overview frame, focussing on pixels in overview frame higher than 0.05 and lower than -0.05
+|![FakeData_raw666_00SO_individualScale3_factor0p25](uploads/11673dad7984f1b5e44c4f4ef8cd9a84/FakeData_raw666_00SO_individualScale3_factor0p25.png)|![FakeData_raw666_00SO_thresholdOn_overview_vals_a0.05a-0.05_withinArea_False](uploads/c01f3c9997dfb160bc8abfed96088c6c/FakeData_raw666_00SO_thresholdOn_overview_vals_a0.05a-0.05_withinArea_False.png)|
+|----------|-------|
+|[SO_xgap](Overview-flags#SO_xgap)=30, [SO_individualScale](Overview-flags#SO_individualscale)=3, [CTV_scalebar](Report-generation-flags#ctv_scalebar)=1, [SO_indiScale3factor](Overview-flags#SO_indiscale3factor)=0.25, [SO_thresholdOn](Overview-flags#SO_thresholdon)=none, [SO_lowerThreshPositiveResps](Overview-flags#so_lowerthreshpositiveresps)=a0, [SO_upperThreshNegativeResps](Overview-flags#so_upperthreshnegativeresps)=a0|[SO_xgap](Overview-flags#SO_xgap)=30, [SO_individualScale](Overview-flags#SO_individualscale)=3, [CTV_scalebar](Report-generation-flags#ctv_scalebar)=1, [SO_indiScale3factor](Overview-flags#SO_indiscale3factor)=0.25, [SO_thresholdOn](Overview-flags#SO_thresholdon)=overview, [SO_lowerThreshPositiveResps](Overview-flags#so_lowerthreshpositiveresps)=a0.05, [SO_upperThreshNegativeResps](Overview-flags#so_upperthreshnegativeresps)=a-0.05|
+
+## Threshold on foto1, focussing on pixels in overview frame in top 50% and bottom 30%
+|![FakeData_raw666_00SO_individualScale3_factor0p25](uploads/11673dad7984f1b5e44c4f4ef8cd9a84/FakeData_raw666_00SO_individualScale3_factor0p25.png)|![FakeData_raw666_00SO_thresholdOn_overview_vals_r50r30_withinArea_False](uploads/369ff020631dbf421ae4fc8eabfa1770/FakeData_raw666_00SO_thresholdOn_overview_vals_r50r30_withinArea_False.png)|
+|----------|-------|
+|[SO_xgap](Overview-flags#SO_xgap)=30, [SO_individualScale](Overview-flags#SO_individualscale)=3, [CTV_scalebar](Report-generation-flags#ctv_scalebar)=1, [SO_indiScale3factor](Overview-flags#SO_indiscale3factor)=0.25, [SO_thresholdOn](Overview-flags#SO_thresholdon)=none, [SO_lowerThreshPositiveResps](Overview-flags#so_lowerthreshpositiveresps)=a0, [SO_upperThreshNegativeResps](Overview-flags#so_upperthreshnegativeresps)=a0|[SO_xgap](Overview-flags#SO_xgap)=30, [SO_individualScale](Overview-flags#SO_individualscale)=3, [CTV_scalebar](Report-generation-flags#ctv_scalebar)=1, [SO_indiScale3factor](Overview-flags#SO_indiscale3factor)=0.25, [SO_thresholdOn](Overview-flags#SO_thresholdon)=overview, [SO_lowerThreshPositiveResps](Overview-flags#so_lowerthreshpositiveresps)=r50, [SO_upperThreshNegativeResps](Overview-flags#so_upperthreshnegativeresps)=r30|
+
+## Threshold on foto1, focussing on pixels in overview frame in top 50% and bottom 30%, additionally restricting focus to area in `.area/.area.tif` file
+|![FakeData_raw666_00SO_individualScale3_factor0p25](uploads/11673dad7984f1b5e44c4f4ef8cd9a84/FakeData_raw666_00SO_individualScale3_factor0p25.png)|!![FakeData_raw666_00SO_thresholdOn_overview_vals_r50r30_withinArea_True](uploads/004afa98ba112a3326abf3971c43c07f/FakeData_raw666_00SO_thresholdOn_overview_vals_r50r30_withinArea_True.png)|
+|----------|-------|
+|[SO_xgap](Overview-flags#SO_xgap)=30, [SO_individualScale](Overview-flags#SO_individualscale)=3, [CTV_scalebar](Report-generation-flags#ctv_scalebar)=1, [SO_indiScale3factor](Overview-flags#SO_indiscale3factor)=0.25, [SO_thresholdOn](Overview-flags#SO_thresholdon)=none, [SO_lowerThreshPositiveResps](Overview-flags#so_lowerthreshpositiveresps)=a0, [SO_upperThreshNegativeResps](Overview-flags#so_upperthreshnegativeresps)=a0, [SO_withinArea](Overview-flags#SO_withinArea)=False|[SO_xgap](Overview-flags#SO_xgap)=30, [SO_individualScale](Overview-flags#SO_individualscale)=3, [CTV_scalebar](Report-generation-flags#ctv_scalebar)=1, [SO_indiScale3factor](Overview-flags#SO_indiscale3factor)=0.25, [SO_thresholdOn](Overview-flags#SO_thresholdon)=overview, [SO_lowerThreshPositiveResps](Overview-flags#so_lowerthreshpositiveresps)=r50, [SO_upperThreshNegativeResps](Overview-flags#so_upperthreshnegativeresps)=r30, [SO_withinArea](Overview-flags#SO_withinArea)=True|
 
 # Annotation Color Flags
 |![FakeData_raw666_00_defaults](uploads/16797ea899e20b2894201f50f9de78ef/FakeData_raw666_00_defaults.png)|![FakeData_raw666_00_bgColor_yellow_fg_color_red](uploads/dd188f3467155f7b4a19c91541239b3b/FakeData_raw666_00_bgColor_yellow_fg_color_red.png)|
