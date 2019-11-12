@@ -11,6 +11,7 @@ This guide will briefly introduce the effect of different [Overview flags](Overv
    - [Scale data between minimum and maximum of a central rectangular region](#scale-data-between-minimum-and-maximum-of-a-central-rectangular-region)
    - [Scale data between user-specified lower limit and data dependent upper limit](#scale-data-between-user-specified-lower-limit-and-data-dependent-upper-limit)
    - [Others](#others)
+   - [Place 0 at center, scale top and bottom half differently](#place-center-at-0-scale-top-and-bottom-half-differently) 
 - [Filter Flags](#filter-flags)
    - [Apply spatial filter](#apply-spatial-filter) 
 - [Exclusion Flags](#exclusion-flags)
@@ -64,7 +65,23 @@ This guide will briefly introduce the effect of different [Overview flags](Overv
 ## Others
 Lower and upper limits for data scaling can be restricted to be with an area specified by a `.area` or `.area.tif` file by setting the flag [SO_individualScale](Overview-flags#SO_individualscale) to 5 and 6. Please click on the flag name in the previous sentence for more info. 
 
+## Place 0 at center, scale positive and negative values differently
+|![FakeData_raw666_00SO_individualScale2](uploads/b828521572b57767abd7d889255a387b/FakeData_raw666_00SO_individualScale2.png)|![FakeData_raw666_00SO_individualScale12](uploads/e3f7a693507a67a85863eafec351fe15/FakeData_raw666_00SO_individualScale12.png)|
+|----------|-------|
+|[SO_xgap](Overview-flags#SO_xgap)=30, [SO_individualScale](Overview-flags#SO_individualscale)=2, [CTV_scalebar](Report-generation-flags#ctv_scalebar)=1, |[SO_xgap](Overview-flags#SO_xgap)=30, [SO_individualScale](Overview-flags#SO_individualscale)=12, [CTV_scalebar](Report-generation-flags#ctv_scalebar)=1|
+
+**NOTE:** [SO_individualScale](Overview-flags#SO_individualscale) = 13, 14, 15 and 16
+have the same effect relative to [SO_individualScale](Overview-flags#SO_individualscale) = 3, 4, 5 and 6
+
+## Place 0 at center, scale positive and negative values equally, changing data limits
+|![FakeData_raw666_00SO_individualScale2](uploads/b828521572b57767abd7d889255a387b/FakeData_raw666_00SO_individualScale2.png)|![FakeData_raw666_00SO_individualScale22](uploads/6a5460fef1728ce00876b913e0a578cb/FakeData_raw666_00SO_individualScale22.png)|
+|----------|-------|
+|[SO_xgap](Overview-flags#SO_xgap)=30, [SO_individualScale](Overview-flags#SO_individualscale)=2, [CTV_scalebar](Report-generation-flags#ctv_scalebar)=1, |[SO_xgap](Overview-flags#SO_xgap)=30, [SO_individualScale](Overview-flags#SO_individualscale)=22, [CTV_scalebar](Report-generation-flags#ctv_scalebar)=1|
+
+**NOTE:** [SO_individualScale](Overview-flags#SO_individualscale) = 23, 24, 25 and 26
+have the same effect relative to [SO_individualScale](Overview-flags#SO_individualscale) = 3, 4, 5 and 6
 # Filter Flags
+
 ## Apply spatial filter
 |![FakeData_raw666_00SO_individualScale3_factor0p25](uploads/11673dad7984f1b5e44c4f4ef8cd9a84/FakeData_raw666_00SO_individualScale3_factor0p25.png)|![FakeData_raw666_00space_filter_3](uploads/e578854b509db49b354adb23cc902ff9/FakeData_raw666_00space_filter_3.png)|
 |----------|-------|
