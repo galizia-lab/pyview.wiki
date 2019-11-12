@@ -26,7 +26,11 @@ This guide will briefly introduce the effect of different [Overview flags](Overv
    - [Flip vertically and rotate Clockwise 90 degrees](#flip-vertically-and-rotate-clockwise-90-degrees)
    - [Flip vertically](#flip-vertically)
 - [Thresholding Flags](#thresholding-flags)
-   
+   - [Threshold on foto1, focussing on pixels in foto1 higher than 1000 and lower than 400](#threshold-on-foto1-focussing-on-pixels-in-foto1-higher-than-1000-and-lower-than-400)
+   - [Threshold on foto1, focussing on pixels in overview frame in top 50% and bottom 30%](#threshold-on-foto1-focussing-on-pixels-in-foto1-with-values-in-top-50-and-bottom-30)
+   - [Threshold on overview frame, focussing on pixels in overview frame higher than 0.05 and lower than -0.05](#threshold-on-overview-frame-focussing-on-pixels-in-overview-frame-higher-than-005-and-lower-than-005)
+   - [Threshold on overview frame, focussing on pixels in overview frame in top 50% and bottom 30%, additionally restricting focus to area in .area/.area.tif file](#threshold-on-overview-frame-focussing-on-pixels-in-overview-frame-in-top-50-and-bottom-30)
+   - [Threshold on overview-frame, focussing on pixels in overview frame in top 50% and bottom 30%, additionally restricting focus to area in .area/.area.tif file](#threshold-on-overview-frame-focussing-on-pixels-in-overview-frame-in-top-50-and-bottom-30-additionally-restricting-focus-to-area-in-areaareatif-file)
 - [Annotation Color Flags](#annotation-color-flags)
 - [Flags for marking ROI/Area](#flags-for-marking-roi-area)
    - [Mark ROI from `.roi` file](#mark-roi-from-roi-file)
@@ -157,6 +161,8 @@ have the same effect relative to [SO_individualScale](Overview-flags#SO_individu
 |![FakeData_raw666_00SO_individualScale3_factor0p25](uploads/11673dad7984f1b5e44c4f4ef8cd9a84/FakeData_raw666_00SO_individualScale3_factor0p25.png)|!![FakeData_raw666_00SO_thresholdOn_overview_vals_r50r30_withinArea_True](uploads/004afa98ba112a3326abf3971c43c07f/FakeData_raw666_00SO_thresholdOn_overview_vals_r50r30_withinArea_True.png)|
 |----------|-------|
 |[SO_xgap](Overview-flags#SO_xgap)=30, [SO_individualScale](Overview-flags#SO_individualscale)=3, [CTV_scalebar](Report-generation-flags#ctv_scalebar)=1, [SO_indiScale3factor](Overview-flags#SO_indiscale3factor)=0.25, [SO_thresholdOn](Overview-flags#SO_thresholdon)=none, [SO_lowerThreshPositiveResps](Overview-flags#so_lowerthreshpositiveresps)=a0, [SO_upperThreshNegativeResps](Overview-flags#so_upperthreshnegativeresps)=a0, [SO_withinArea](Overview-flags#SO_withinArea)=False|[SO_xgap](Overview-flags#SO_xgap)=30, [SO_individualScale](Overview-flags#SO_individualscale)=3, [CTV_scalebar](Report-generation-flags#ctv_scalebar)=1, [SO_indiScale3factor](Overview-flags#SO_indiscale3factor)=0.25, [SO_thresholdOn](Overview-flags#SO_thresholdon)=overview, [SO_lowerThreshPositiveResps](Overview-flags#so_lowerthreshpositiveresps)=r50, [SO_upperThreshNegativeResps](Overview-flags#so_upperthreshnegativeresps)=r30, [SO_withinArea](Overview-flags#SO_withinArea)=True|
+
+**NOTE:** [SO_withinArea](Overview-flags#SO_withinArea)=True can also be used together with other thresholding above to restrict similarly the area of focus.
 
 # Annotation Color Flags
 |![FakeData_raw666_00_defaults](uploads/16797ea899e20b2894201f50f9de78ef/FakeData_raw666_00_defaults.png)|![FakeData_raw666_00_bgColor_yellow_fg_color_red](uploads/dd188f3467155f7b4a19c91541239b3b/FakeData_raw666_00_bgColor_yellow_fg_color_red.png)|
