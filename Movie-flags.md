@@ -155,15 +155,20 @@ None
 # mv_fontName
 
 ### What does it do?
-Specifies the name of the font to be used for all movie annotations. It can be the name of a font installed on the OS, e.g.: DejaVuSerif-Bold. When 'None', an internal default font is used.
+Indicates the name of the system font to use when adding colorbar to overviews. E.g.: 'DejeVuSans'. Use 'None' for a default internal font
 
 **Default value:** None
 
 ### What values can it take?
-A string value
+
+A string value. VIEW tries to find a font file with the specified name and either `.ttf` or `.otf` extension.
+
+- On Linux, you can open a terminal and issue the command `fc-list` to get a list of system font files. 
+- On Windows, you can open `Fonts Settings` (Control Panel->Personalization->Fonts) and click on a font to see its font file name.
+- On Mac, you can find font file names using `Font Book` (not tested)
 
 ### Are values expected to be in specific units?
-No.
+No
 
 ### Special Notes
 Related flags: [mv_displayTime](#mv_displaytime), [mv_markStimulus](#mv_markstimulus)
