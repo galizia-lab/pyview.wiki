@@ -131,12 +131,18 @@ Specifies the method for choosing the upper and lower limit of values of the ove
 
 ### What values can it take?
 
-Valid values are:
+An integer value. Valid values are:
+
 0 or 1: lower end is set to the value of the flag 'scalemin' and the upper end to the value of the flag 'scalemax'
+
 2: lower end is set to the minimum value of the entire overview frame, where 'minimum' is interpreted based on the the flag 'SO_percentileScale'. Similarly, the upper end is set to the maximum value of the entire movie.
+
 3: Similar to when 2, but the minimum and maximum values are calculated using a central region of the overview frame defined by the flag 'SO_indiScale3factor'
+
 4: lower end is set to the flag 'scalemin', upper end is set as when 2.
+
 5: lower end is set to the minimum of the region defined by the mask contained in the associated '.Area' or '.area.tif' file in the folder 'Coor'. Similarly the upper end is set to the maximum of the region.
+
 6: lower end is set to the value of the flag 'scalemin', the upper end is set as in when 5
 
 
@@ -149,16 +155,18 @@ Related flags: [SO_indiScale3factor](Overview-flags#so_indiscale3factor), [SO_pe
 # SO_lowerThreshPositiveResps
 
 ### What does it do?
-Indicates a lower threshold, which is applied to the data indicated in [SO_thresholdOn](Overview-flags#so_thresholdon). Pixels with values higher than this threshold will be colorized.
+Indicates a lower threshold, which is applied to the data indicated in [SO_thresholdOn](Overview-flags#so_thresholdon). Pixels with values higher than this threshold will be colorized. Ignored if [SO_thresholdOn](Overview-flags#so_thresholdon) is 'none'
 
 **Default value:** a0
 
 ### What values can it take?
 
-A string value. Absolute and relative thresholds can be specified for this flag.
+A string value. Absolute and relative thresholds can be specified for this flag. 
+
 For absolute thresholds use the format 'axxxx'. E.g.: 'a956.56', in which case all pixels with value higher than 956.56 will be colorized.
+
 For relative threholds use the format 'ryyyy'. E.g.: 'r34.56', in which case all pixels with values in the range 34.56%-100% of the data range will be colorized.
-Ignored if 'SO_thresholdOn' is 'none'
+
 
 ### Are values expected to be in specific units?
 No
