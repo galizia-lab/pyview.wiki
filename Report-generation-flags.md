@@ -1,5 +1,9 @@
 # List of Flags
-[CTV_scalebar](Report-generation-flags#ctv-scalebar),[FilterSpaceFlag](Report-generation-flags#filterspaceflag), [FilterSpaceSize](Report-generation-flags#filterspacesize),[FilterTimeFlag](Report-generation-flags#filtertimeflag),[FilterTimeSize](Report-generation-flags#filtertimesize), [scalemin](Report-generation-flags#scalemin), [scalemax](Report-generation-flags#scalemax), [RM_Radius](Report-generation-flags#rm_radius)
+| | | | |
+| --- | --- | --- | --- |
+|[CTV_scalebar](Report-generation-flags#ctv-scalebar) | [FilterSpaceFlag](Report-generation-flags#filterspaceflag)|[FilterSpaceSize](Report-generation-flags#filterspacesize) | [FilterTimeFlag](Report-generation-flags#filtertimeflag)|
+|[FilterTimeSize](Report-generation-flags#filtertimesize) |[scalemin](Report-generation-flags#scalemin) | [scalemax](Report-generation-flags#scalemax)|[RM_Radius](Report-generation-flags#rm_radius) |
+
 
 # CTV_scalebar
 
