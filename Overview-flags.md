@@ -6,7 +6,7 @@
 | [SO_Method](Overview-flags#so_method)|[SO_percentileScale](Overview-flags#so_percentilescale) |[SO_percentileValue](Overview-flags#so_percentilevalue) | [SO_reverseIt](Overview-flags#so_reverseit)|
 | [SO_rotateImage](Overview-flags#so_rotateimage)|[SO_scaleLegendFactor](Overview-flags#so_scalelegendfactor) |[SO_showROIs](Overview-flags#so_showrois) |[SO_thresholdOn](Overview-flags#so_thresholdon)|
 | [SO_thresholdOnValue](Overview-flags#so_thresholdonvalue)| [SO_thresholdScale](Overview-flags#so_thresholdscale)|[SO_thresholdShowImage](Overview-flags#so_thresholdshowimage) | [SO_upperThreshNegativeResps](Overview-flags#so_upperthreshnegativeresps)|
-|[SO_withinArea](Overview-flags#so_withinArea)|[SO_withinMask](Overview-flags#so_withinMask)|[SO_xgap](Overview-flags#so_xgap) | |
+|[SO_withinArea](Overview-flags#so_withinarea)|[SO_withinMask](Overview-flags#so_withinmask)|[SO_xgap](Overview-flags#so_xgap) | |
 
 
 # SO_bgColor
@@ -456,4 +456,4 @@ Integers
 Yes, pixels (double this value = width of padding pixels)
 
 ### Special Notes
-None
+Related flag: [CTV_scalebar](Report-generation-flags#ctv_scalebar)
