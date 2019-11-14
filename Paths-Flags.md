@@ -1,5 +1,9 @@
 # List of Flags
-[MotherOfAllFolders](Paths-flags#Motherofallfolders), [STG_Datapath](Paths-flags#stg_datapath). [STG_OdorInfoPath](Paths-flags#stg_odorinfopath), [STG_OdormaskPath](Paths-flags#stg_odormaskpath), [STG_OdorReportPath](Paths-flags#stg_odorreportpath)
+| | | | |
+| --- | --- | --- | --- |
+|[MotherOfAllFolders](Paths-flags#Motherofallfolders)|[STG_Datapath](Paths-flags#stg_datapath)|[STG_OdorInfoPath](Paths-flags#stg_odorinfopath)|[STG_OdormaskPath](Paths-flags#stg_odormaskpath)|
+|[STG_OdorReportPath](Paths-flags#stg_odorreportpath) | | | |
+
 
 # MotherOfAllFolders
 ### What does it do?
