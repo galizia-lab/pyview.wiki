@@ -234,6 +234,27 @@ Yes. Frame numbers.
 
 ### Special Notes
 None
+
+# mv_lowerThreshPositiveResps
+
+### What does it do?
+Indicates a lower threshold, which is applied to the data indicated in [mv_thresholdOn](Movie-flags#mv_thresholdon). Pixels with values higher than this threshold will be colorized. Ignored if [mv_thresholdOn](Movie-flags#mv_thresholdon) is 'none'
+
+**Default value:** a0
+
+### What values can it take?
+
+A string value. Absolute and relative thresholds can be specified for this flag. 
+- For absolute thresholds use the format 'axxxx'. E.g.: 'a956.56', in which case all pixels with value higher than 956.56 will be colorized.
+- For relative threholds use the format 'ryyyy'. E.g.: 'r34.56', in which case all pixels with values in the range 34.56%-100% of the data range will be colorized.
+
+
+### Are values expected to be in specific units?
+No
+
+### Special Notes
+Related flags: [mv_thresholdOn](Movie-flags#mv_thresholdon), [mv_upperThreshNegativeResps](Movie-flags#mv_upperthreshnegativeresps)
+
 # mv_markStimulus
 
 ### What does it do?
