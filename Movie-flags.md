@@ -199,15 +199,16 @@ Specifies the upper and lower limits of movie data. In other words, specifies th
 ### What values can it take?
 An integer value in either `x` or `yx` format (0-6, 10-16, 20-26). Valid values for `x` are:
 - 0 or 1: lower end is set to the value of the flag "scalemin" and the upper end to the value of the flag "scalemax"
-- 2: lower end is set to the minimum value of the entire movie, where "minimum" is interpreted based on the the flag "mv_percentileScale". Similarly, the upper end is set to the maximum value of the entire movie.
-- 3: Similar to when 2, but the minimum and maximum values are calculated using a central region of the movie defined by the flag "mv_indiScale3factor"
-- 4: lower end is set to the flag "scalemin", upper end is set as when 2.
+- 2: lower end is set to the minimum value of the entire movie, where "minimum" is interpreted based on the the flag [mv_percentileScale](Movie-flags#mv_percentilescale). Similarly, the upper end is set to the maximum value of the entire movie.
+- 3: Similar to when 2, but the minimum and maximum values are calculated using a central region of the movie defined by the flag [mv_indiScale3factor](Movie-flags#mv_indiscale3factor)
+- 4: lower end is set to the flag [scalemin](Report-generation-flags#scalemin), upper end is set as when 2.
 - 5: lower end is set to the minimum of the region defined by the mask contained in the associated ".Area" or ".area.tif" file in the folder "Coor". Similarly the upper end is set to the maximum of the region.
-- 6: lower end is set to the value of the flag "scalemin", the upper end is set as in when 5.
+- 6: lower end is set to the value of the flag [scalemin](Report-generation-flags#scalemin), the upper end is set as in when 5.
 
 Valid values for `y` are:
 1:scale minimum to 0 and 0 to maximum separatedly into lower and upper half range
 2:center scaling at 0, adapt minimum or maximum accordingly
+
 
 
 ### Are values expected to be in specific units?
