@@ -369,6 +369,24 @@ No
 ### Special Notes
 None
 
+# mv_scaleLegendFactor
+
+### What does it do?
+Specifies the factor by which the upper and lower limits of the data are multiplied before being printed above and below the colorbar
+
+**Default value:** 1
+
+### What values can it take?
+
+A number
+
+
+### Are values expected to be in specific units?
+No
+
+### Special Notes
+Related flags: [CTV_scalebar](Report-generation-flags#ctv-scalebar)
+
 # mv_SpeedFactor
 
 ### What does it do?
