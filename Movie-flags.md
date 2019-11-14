@@ -490,6 +490,29 @@ No.
 
 ### Special Notes
 
+# mv_upperThreshNegativeResps
+
+### What does it do?
+Indicates an upper threshold, which is applied to the data indicated in [mv_thresholdOn](Movie-flags#mv_thresholdon).
+Pixels with values lower than this threshold will be colorized.
+Ignored if [mv_thresholdOn](Movie-flags#mv_thresholdon) is 'none'
+
+**Default value:** a0
+
+### What values can it take?
+
+A string value.
+Absolute and relative thresholds can be specified for this flag.
+- For absolute thresholds use the format 'axxxx'. E.g.: 'a956.56', in which case all pixels with value lower than 956.56 will be colorized.
+- For relative threholds use the format 'ryyyy'. E.g.: 'r34.56', in which case all pixels with values in the range 0%-34.56% of the data range will be colorized.
+
+
+### Are values expected to be in specific units?
+No
+
+### Special Notes
+Related flags: [mv_thresholdOn](Movie-flags#mv_thresholdon), [mv_upperThreshNegativeResps](Movie-flags#mv_upperthreshnegativeresps)
+
 
 # mv_withinMask
 
