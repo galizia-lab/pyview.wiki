@@ -5,7 +5,7 @@
 | [SO_indiScale](Overview-flags#so_indiscale)| [SO_indiScale3factor](Overview-flags#so_indiscale3factor)| [SO_individualScale](Overview-flags#so_individualscale)| [SO_lowerThreshPositiveResps](Overview-flags#so_lowerthreshpositiveresps)|
 | [SO_Method](Overview-flags#so_method)|[SO_percentileScale](Overview-flags#so_percentilescale) |[SO_percentileValue](Overview-flags#so_percentilevalue) | [SO_reverseIt](Overview-flags#so_reverseit)|
 | [SO_rotateImage](Overview-flags#so_rotateimage)|[SO_scaleLegendFactor](Overview-flags#so_scalelegendfactor) |[SO_showROIs](Overview-flags#so_showrois) |[SO_thresholdOn](Overview-flags#so_thresholdon)|
-| | | | [SO_upperThreshNegativeResps](Overview-flags#so_upperthreshnegativeresps)|
+| [SO_thresholdOnValue](Overview-flags#so_thresholdonvalue)| [SO_thresholdScale](Overview-flags#so_thresholdscale)|[SO_thresholdShowImage](Overview-flags#so_thresholdshowimage) | [SO_upperThreshNegativeResps](Overview-flags#so_upperthreshnegativeresps)|
 | | | | |
 
 
@@ -322,3 +322,84 @@ No
 
 ### Special Notes
 Related flags: [SO_lowerThreshPositiveResps](Overview-flags#so_lowerthreshpositiveresps), [SO_upperThreshNegativeResps](Overview-flags#so_upperthreshnegativeresps)
+
+# SO_thresholdOnValue
+
+### What does it do?
+deprecated since v0.4.1, please use the flags [SO_upperThreshNegativeResps](Overview-flags#so_upperthreshnegativeresps) and [SO_lowerThreshPositiveResps](Overview-flags#so_lowerthreshpositiveresps) instead
+
+**Default value:** 
+
+### What values can it take?
+
+deprecated since v0.4.1, please use the flags [SO_upperThreshNegativeResps](Overview-flags#so_upperthreshnegativeresps) and [SO_lowerThreshPositiveResps](Overview-flags#so_lowerthreshpositiveresps) instead
+
+
+### Are values expected to be in specific units?
+No
+
+### Special Notes
+None
+
+# SO_thresholdScale
+
+### What does it do?
+Indicates how data outside the region of focus is to be scaled and mapped to gray values. Ignored if [SO_thresholdShowImage](Overview-flags#so_thresholdshowimage) is 'bgColor'. 
+
+**Default value:** full
+
+### What values can it take?
+
+A string value. For example, when [SO_thresholdShowImage](Overview-flags#so_thresholdshowimage) is 'foto1', black and white are respectively mapped onto the minimum and maximum of foto data restricted to:
+- full: no restriction. all foto data is used to calculate minimum and maximum
+- onlyShown: restricted to the region outside the region of focus
+
+
+### Are values expected to be in specific units?
+No
+
+### Special Notes
+Related flag: [SO_thresholdShowImage](Overview-flags#so_thresholdshowimage)
+
+# SO_thresholdShowImage
+
+### What does it do?
+Indicates the data to be shown outside the region of focus defined by [SO_thresholdOn](Overview-flags#so_thresholdon), [SO_lowerThreshPositiveResps](Overview-flags#so_lowerthreshpositiveresps), [SO_upperThreshNegativeResps](Overview-flags#so_upperthreshnegativeresps) and [SO_withinArea](Overview-flags#so_withinarea). 
+
+**Default value:** foto1
+
+### What values can it take?
+
+A string value. Valid values are:
+- foto1: foto data calculated from raw data will be used. This is the default setting. Since foto data is a frame, the region outside the region of focus will be the same for all frames
+- bgColor: no data is shown. All pixels outside the region of focus are set to the SO_bgColor
+
+
+### Are values expected to be in specific units?
+No
+
+### Special Notes
+Related flag: [SO_thresholdScale](Overview-flags#so_thresholdscale)
+
+# SO_upperThreshNegativeResps
+
+### What does it do?
+Indicates an upper threshold, which is applied to the data indicated in [SO_thresholdOn](Overview-flags#so_thresholdon).
+Pixels with values lower than this threshold will be colorized.
+Ignored if 'mv_thresholdOn' is 'none'
+
+**Default value:** a0
+
+### What values can it take?
+
+A string value.
+Absolute and relative thresholds can be specified for this flag.
+- For absolute thresholds use the format 'axxxx'. E.g.: 'a956.56', in which case all pixels with value lower than 956.56 will be colorized.
+- For relative threholds use the format 'ryyyy'. E.g.: 'r34.56', in which case all pixels with values in the range 0%-34.56% of the data range will be colorized.
+
+
+### Are values expected to be in specific units?
+No
+
+### Special Notes
+Related flags: [SO_thresholdOn](Overview-flags#so_thresholdon), [SO_lowerThreshPositiveResps](Overview-flags#so_lowerthreshpositiveresps)
