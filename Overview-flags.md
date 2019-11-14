@@ -6,7 +6,7 @@
 | [SO_Method](Overview-flags#so_method)|[SO_percentileScale](Overview-flags#so_percentilescale) |[SO_percentileValue](Overview-flags#so_percentilevalue) | [SO_reverseIt](Overview-flags#so_reverseit)|
 | [SO_rotateImage](Overview-flags#so_rotateimage)|[SO_scaleLegendFactor](Overview-flags#so_scalelegendfactor) |[SO_showROIs](Overview-flags#so_showrois) |[SO_thresholdOn](Overview-flags#so_thresholdon)|
 | [SO_thresholdOnValue](Overview-flags#so_thresholdonvalue)| [SO_thresholdScale](Overview-flags#so_thresholdscale)|[SO_thresholdShowImage](Overview-flags#so_thresholdshowimage) | [SO_upperThreshNegativeResps](Overview-flags#so_upperthreshnegativeresps)|
-| | | | |
+|[SO_withinArea](Overview-flags#so_withinArea)|[SO_withinMask](Overview-flags#so_withinMask)|[SO_xgap](Overview-flags#so_xgap) | |
 
 
 # SO_bgColor
@@ -403,3 +403,57 @@ No
 
 ### Special Notes
 Related flags: [SO_thresholdOn](Overview-flags#so_thresholdon), [SO_lowerThreshPositiveResps](Overview-flags#so_lowerthreshpositiveresps)
+
+# SO_withinArea
+
+### What does it do?
+indicates whether data colorization in movies focuses in an area indicated by the `.area/.area.tif` file for this measurement/animal
+
+**Default value:** False
+
+### What values can it take?
+
+A boolean value (True/False)
+
+
+### Are values expected to be in specific units?
+No
+
+### Special Notes
+None
+
+# SO_withMask
+
+### What does it do?
+deprecated since v0.4, use SO_withinArea instead
+
+**Default value:** 
+
+### What values can it take?
+
+deprecated since v0.4, use SO_withinArea instead
+
+
+### Are values expected to be in specific units?
+No
+
+### Special Notes
+None
+
+# SO_xgap
+
+### What does it do?
+Specifies the width of the padding added to the right of the overview frame, which is double this value in pixels. Only used when [CTV_scalebar](Report-generation-flags#ctv_scalebar) is True. 
+
+**Default value:** 0
+
+### What values can it take?
+
+Integers
+
+
+### Are values expected to be in specific units?
+Yes, pixels (double this value = width of padding pixels)
+
+### Special Notes
+None
