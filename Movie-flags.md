@@ -52,6 +52,26 @@ No
 ### Special Notes
 None
 
+# mv_markStimulus
+
+### What does it do?
+Specifies the kind of stimulus marking to include. Use:
+ * 0 for no marking
+ * 1 for a square filled with mv_bgColor
+ * 2 for the text 'STIMULUS ON!' filled with mv_bgColor 
+ * 3 for a red square.
+
+**Default value:** 0
+
+### What values can it take?
+An integer value among (0, 1, 2, 3)
+
+### Are values expected to be in specific units?
+No
+
+### Special Notes
+None
+
 # mv_morphoThreshold
 
 ### What does it do?
@@ -67,6 +87,35 @@ No
 
 ### Special Notes
 
+# mv_percentileScale
+Specifies the meaning of the terms "minimum" and "maximum" during movie scaling. When False, minimum means the lowest value and maximum means the highest value. When True, percentiles are used in conjunction with the flag "mv_percentileValue". If "mv_percentileValue" is 5, then minimum would mean the value at 5th percentile from the bottom and maximum would mean the value at the 5th percentile from the top.
+
+**Default value:** False
+
+### What values can it take?
+True/False. Valid values for True are: ("TRUE", "True", "true", "1") and valid values for False are: ("False", "FALSE", "false", "0").
+
+### Are values expected to be in specific units?
+No
+
+### Special Notes
+Related flags: [mv_individualScale](#mv_individualscale), [mv_percentileValue](#mv_percentilevalue)
+
+# mv_percentileValue
+
+### What does it do?
+Specifies the percentile values, when mv_percentileScale is True.
+
+**Default value:** 0
+
+### What values can it take?
+A float value between 0 and 100.
+
+### Are values expected to be in specific units?
+No
+
+### Special Notes
+Related flags: [mv_percentileScale](#mv_percentilescale)
 
 # mv_reverseIt
 
@@ -138,81 +187,10 @@ Related flags: [mv_thresholdOn](Movie-flags#mv_thresholdon), [mv_thresholdOnValu
 
 
 
-# mv_sdSignificanceCut
-
-### What does it do?
-(auto-generated; needs revision)
 
 
 
-**Default value:** 0
 
-### What values can it take?
-(auto-generated; needs revision)
-
-**TODO**
-
-### Are values expected to be in specific units?
-(auto-generated; needs revision)
-
-No
-
-### Special Notes
-(auto-generated; needs revision)
-
-None
-
-
-# mv_markStimulus
-
-### What does it do?
-Specifies the kind of stimulus marking to include. Use:
- * 0 for no marking
- * 1 for a square filled with mv_bgColor
- * 2 for the text 'STIMULUS ON!' filled with mv_bgColor 
- * 3 for a red square.
-
-**Default value:** 0
-
-### What values can it take?
-An integer value among (0, 1, 2, 3)
-
-### Are values expected to be in specific units?
-No
-
-### Special Notes
-None
-
-
-# mv_percentileScale
-Specifies the meaning of the terms "minimum" and "maximum" during movie scaling. When False, minimum means the lowest value and maximum means the highest value. When True, percentiles are used in conjunction with the flag "mv_percentileValue". If "mv_percentileValue" is 5, then minimum would mean the value at 5th percentile from the bottom and maximum would mean the value at the 5th percentile from the top.
-
-**Default value:** False
-
-### What values can it take?
-True/False. Valid values for True are: ("TRUE", "True", "true", "1") and valid values for False are: ("False", "FALSE", "false", "0").
-
-### Are values expected to be in specific units?
-No
-
-### Special Notes
-Related flags: [mv_individualScale](#mv_individualscale), [mv_percentileValue](#mv_percentilevalue)
-
-# mv_percentileValue
-
-### What does it do?
-Specifies the percentile values, when mv_percentileScale is True.
-
-**Default value:** 0
-
-### What values can it take?
-A float value between 0 and 100.
-
-### Are values expected to be in specific units?
-No
-
-### Special Notes
-Related flags: [mv_percentileScale](#mv_percentilescale)
 
 # mv_individualScale
 
