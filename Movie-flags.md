@@ -514,7 +514,7 @@ No
 Related flags: [mv_thresholdOn](Movie-flags#mv_thresholdon), [mv_upperThreshNegativeResps](Movie-flags#mv_upperthreshnegativeresps)
 
 
-# mv_withinMask
+# mv_withinArea
 
 ### What does it do?
 Loads a mask from an external .Area/.area.tif file. All pixels outside the mask are defocussed/colored in gray scale according to [mv_thresholdShowImage](Movie-flags#mv_thresholdshowimage), [mv_thresholdScale](Movie-flags#mv_thresholdscale). Pixels inside the mask are focussed/defocussed depending on [mv_thresholdOn](Movie-flags#mv_thresholdon), [mv_thresholdOnValue](Movie-flags#mv_thresholdonvalue).
@@ -530,6 +530,22 @@ No
 
 ### Special Notes
 Related flags: [mv_thresholdOn](Movie-flags#mv_thresholdon), [mv_thresholdOnValue](Movie-flags#mv_thresholdonvalue), [mv_thresholdShowImage](Movie-flags#mv_thresholdshowimage), [mv_thresholdScale](Movie-flags#mv_thresholdscale)
+
+# mv_withinMask
+
+### What does it do?
+deprecated since v0.3.3. Use [mv_withinArea](#mv_withinarea) instead
+
+**Default value:** 0
+
+### What values can it take?
+deprecated since v0.3.3. Use [mv_withinArea](#mv_withinarea) instead
+
+### Are values expected to be in specific units?
+No
+
+### Special Notes
+None
 
 # mv_xgap
 
