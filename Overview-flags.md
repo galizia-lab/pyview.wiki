@@ -1,7 +1,7 @@
 # List of flags
 | | | | |
 | --- | --- | --- | --- |
-| [SO_bgColor](Overview-flags#so_bgcolor)| [SO_cutborder](Overview-flags#so_cutborder)| [SO_fgColor](Overview-flags#so_fgcolor)| |
+| [SO_bgColor](Overview-flags#so_bgcolor)| [SO_cutborder](Overview-flags#so_cutborder)| [SO_fgColor](Overview-flags#so_fgcolor)| [SO_fontName](Overview-flags#so_fontname)|
 | | | | |
 | | | | |
 | | | | |
@@ -62,3 +62,27 @@ No
 
 ### Special Notes
 None
+
+# SO_fontName
+
+### What does it do?
+Indicates the name of the system font to use when adding colorbar to overviews. E.g.: 'DejeVuSans'. Use 'None' for default font
+
+**Default value:** None
+
+### What values can it take?
+
+A string value. VIEW tries to find a font file with the specified name and either `.ttf` or `.otf` extension.
+
+On Linux, you can open a terminal and issue the command `fc-list` to get a list of system font files.
+
+On Windows, you can open `Fonts Settings` (Control Panel->Personalization->Fonts) and click on a font to see its font file name.
+
+On Mac, you can find font file names using `Font Book` (not tested)
+
+### Are values expected to be in specific units?
+No
+
+### Special Notes
+None
+
