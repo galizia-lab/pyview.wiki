@@ -7,9 +7,13 @@ Developmental versions might have minor changes in what the flags do. Please con
 | --- | --- | --- | --- |
 | [batchmode](System-flags#batchmode)| [colortable](System-flags#colortable)|||
 ## Loading Data
-[view_loadExp](Loading-data-flags#view_loadExp)
+| | | | |
+| --- | --- | --- | --- |
+| [view_loadExp](Loading-data-flags#view_loadExp)||||
 ## Calculating Signals: 
-[view_CalcMethod](Signal-calculation-Flags#view_calcmethod)
+| | | | |
+| --- | --- | --- | --- |
+|[view_CalcMethod](Signal-calculation-Flags#view_calcmethod)||||
 ## Paths
 [MotherOfAllFolders](Paths-flags#Motherofallfolders), [STG_Datapath](Paths-flags#stg_datapath). [STG_OdorInfoPath](Paths-flags#stg_odorinfopath), [STG_OdormaskPath](Paths-flags#stg_odormaskpath), [STG_OdorReportPath](Paths-flags#stg_odorreportpath)
 ## Report Generation Flags
