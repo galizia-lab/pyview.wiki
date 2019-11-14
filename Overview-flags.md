@@ -4,8 +4,8 @@
 | [SO_bgColor](Overview-flags#so_bgcolor)| [SO_cutborder](Overview-flags#so_cutborder)| [SO_fgColor](Overview-flags#so_fgcolor)| [SO_fontName](Overview-flags#so_fontname)|
 | [SO_indiScale](Overview-flags#so_indiscale)| [SO_indiScale3factor](Overview-flags#so_indiscale3factor)| [SO_individualScale](Overview-flags#so_individualscale)| [SO_lowerThreshPositiveResps](Overview-flags#so_lowerthreshpositiveresps)|
 | [SO_Method](Overview-flags#so_method)|[SO_percentileScale](Overview-flags#so_percentilescale) |[SO_percentileValue](Overview-flags#so_percentilevalue) | [SO_reverseIt](Overview-flags#so_reverseit)|
-| | | | |
-| | | | |
+| [SO_rotateImage](Overview-flags#so_rotateimage)|[SO_scaleLegendFactor](Overview-flags#so_scalelegendfactor) |[SO_showROIs](Overview-flags#so_showrois) |[SO_thresholdOn](Overview-flags#so_thresholdon)|
+| | | | [SO_upperThreshNegativeResps](Overview-flags#so_upperthreshnegativeresps)|
 | | | | |
 
 
@@ -163,7 +163,7 @@ A string value. Absolute and relative thresholds can be specified for this flag.
 No
 
 ### Special Notes
-Related flags: [SO_thresholdOn](Overview-flags#so_thresholdon)
+Related flags: [SO_thresholdOn](Overview-flags#so_thresholdon), [SO_upperThreshNegativeResps](Overview-flags#so_upperthreshnegativeresps)
 
 # SO_Method
 
@@ -205,7 +205,7 @@ Related flags: [SO_percentileValue](Overview-flags#so_percentilevalue)
 # SO_percentileValue
 
 ### What does it do?
-Indicates a percentile value. Only used if [SO_percentileScale](Overview-flags#so_percentilescale) is True. Data will be scaled to map the value at 'SO_percentileScale'th percentile to 0 and '100-SO_percentileScale'th percentile to 1
+Indicates a percentile value. Only used if [SO_percentileScale](Overview-flags#so_percentilescale) is True. Data will be scaled to map the value at 'SO_percentileScale'th percentile to the bottom-most color and '100-SO_percentileScale'th percentile to the top-most color.
 
 **Default value:** 0
 
@@ -236,3 +236,89 @@ No
 
 ### Special Notes
 None
+
+# SO_rotateImage
+
+### What does it do?
+Specifies the rotation to be applied to the overview frame. When set to 0, no rotation is applied. This flag emulates the IDL command 'rotate'.
+
+**Default value:** 0
+
+### What values can it take?
+
+An integer value. 
+- 0: no rotation, 
+- 1: 90cw 
+- 2: 180cw 
+- 3: 270cw 
+- 4: flip horizontally (left-right) and 90cw
+- 5: flip horizontally (left-right)
+- 6: flip vertically (up-down) and 90cw
+- 7: flip vertically (up-down)
+
+
+### Are values expected to be in specific units?
+No
+
+### Special Notes
+None
+
+# SO_scaleLegendFactor
+
+### What does it do?
+Specifies the factor by which the upper and lower limits of the data are multiplied before being printed above and below the colorbar
+
+**Default value:** 1
+
+### What values can it take?
+
+A number
+
+
+### Are values expected to be in specific units?
+No
+
+### Special Notes
+Related flags: [CTV_scalebar](Report-generation-flags#ctv-scalebar)
+
+# SO_showROIs
+
+### What does it do?
+Overlay other information to overview output. 
+
+**Default value:** 0
+
+### What values can it take?
+
+Integer values. Valid values are:
+- 0: do nothing
+- 1: puts unfilled squares/circles/polygons in the coordinate positions from `.coor/.roi` file. If both files are present, only the `.roi` file is used. Border color will be that which is specified in [SO_fgColor](Overview-flags#so_fgcolor).
+- 4: same as 1, but the squares/circles/polygons have different colors and the overview frame underneath is replaced by all black pixels.
+- 5: shows the perimeter of the `.area/.area.tif` file
+
+
+### Are values expected to be in specific units?
+No
+
+### Special Notes
+None
+
+# SO_thresholdOn
+
+### What does it do?
+Indicates the variable that is thresholded to decide the region of the overview frame that is colorized.
+
+**Default value:** none
+
+### What values can it take?
+A string value. Valid values are
+- none: all pixels will be colorized, subject to the flag [SO_withinArea](Overview-flags#so_withinarea). This is the default setting.
+- foto1: foto data calculated from raw data will be used
+- overview: overview data calculated from sig1 will be used
+
+
+### Are values expected to be in specific units?
+No
+
+### Special Notes
+Related flags: [SO_lowerThreshPositiveResps](Overview-flags#so_lowerthreshpositiveresps), [SO_upperThreshNegativeResps](Overview-flags#so_upperthreshnegativeresps)
