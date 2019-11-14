@@ -6,9 +6,76 @@
 |[mv_fontName](Movie-flags#mv_fontname) | [mv_indiScale3factor](Movie-flags#mv_indiscale3factor)|[mv_individualScale](Movie-flags#mv_individualscale) |[mv_LastFrame](Movie-flags#mv_lastframe) |
 |[mv_lowerThreshPositiveResps](Movie-flags#mv_lowerthreshpositiveresps) | [mv_markStimulus](Movie-flags#mv_markstimulus)| [mv_minimumBrightness](Movie-flags#mv_minimumbrightness)| [mv_morphoThreshold](Movie-flags#mv_morphothreshold)|
 |[mv_percentileScale](Movie-flags#mv_percentilescale)|[mv_percentileValue](Movie-flags#mv_percentilevalue)| [mv_reverseIt](Movie-flags#mv_reverseit)| [mv_rotateImage](Movie-flags#mv_rotateimage)|
-|[mv_scaleLegendFactor)(Movie-flags#mv_scalelegendfactor)|[mv_SpeedFactor](Movie-flags#mv_speedfactor) |[mv_suppressMilliseconds](Movie-flags#mv_suppressmilliseconds) | [mv_thresholdOn](Movie-flags#mv_thresholdon)|
+|[mv_scaleLegendFactor](Movie-flags#mv_scalelegendfactor)|[mv_SpeedFactor](Movie-flags#mv_speedfactor) |[mv_suppressMilliseconds](Movie-flags#mv_suppressmilliseconds) | [mv_thresholdOn](Movie-flags#mv_thresholdon)|
 |[mv_thresholdOnValue](Movie-flags#mv_thresholdonvalue) | [mv_thresholdScale](Movie-flags#mv_thresholdscale)|[mv_thresholdShowImage](Movie-flags#mv_thresholdshowimage) | [mv_upperThreshNegativeResps](Movie-flags#mv_upperthreshnegativeresps)|
 |[mv_withinArea](Movie-flags#mv_withinarea) |[mv_withinMask](Movie-flags#mv_withinmask) | [mv_xgap](Movie-flags#mv_xgap)|[mv_ygap](Movie-flags#mv_ygap) |
+
+# mv_bgColor
+
+### What does it do?
+Specifies the color of annotation frame of the output movie. This is only used when the flag "colortable" is a string value specifying a matplotlib colormap. When it is an integer, the color of the annotation frame is the bottom-most color of the corresponding IDL colortable.
+
+**Default value:** k
+
+### What values can it take?
+A string value. Valid values are those which can be interpreted as [matplotlib colors](https://matplotlib.org/3.1.0/api/colors_api.html)
+
+### Are values expected to be in specific units?
+No
+
+### Special Notes
+Related flags: [colortable](system-flags#colortable), [mv_fgColor](#mv_fgcolor)
+
+# mv_bitrate
+
+### What does it do?
+Specifies the bitrate of the output. Only used when "mv_exportFormat" is specified to be a video codec. E.g.: 100k is 100 kilobits/s, 1M is 1 megabits/s
+
+**Default value:** 1024k
+
+### What values can it take?
+A string value. Typically powers of 2.
+
+### Are values expected to be in specific units?
+Yes, bits per second.
+
+### Special Notes
+Related flags: [mv_exportFormat](#mv_exportformat)
+
+# mv_fgColor
+
+### What does it do?
+Specifies the color of the text/patterns printed on the annotation frame of the output movie. This is only used when the flag "colortable" is a string value specifying a matplotlib colormap. When it is an integer, the color of text/patterns is the top-most color of the corresponding IDL colortable.
+
+**Default value:** w
+
+### What values can it take?
+A string value. Valid values are those which can be interpreted as [matplotlib colors](https://matplotlib.org/3.1.0/api/colors_api.html)
+
+### Are values expected to be in specific units?
+No
+
+### Special Notes
+Related flags: [colortable](system-flags#colortable), [mv_bgColor](#mv_bgcolor)
+
+
+
+# mv_correctStimulusOnset
+
+### What does it do?
+Specifies the time delay in milliseconds between actual stimulus onset time and that specified in the column "StimON" in the measurement list file. Positive values mean that the stimulus comes later, negative that it comes earlier.
+
+**Default value:** 0
+
+### What values can it take?
+a float value.
+
+### Are values expected to be in specific units?
+Yes. Milliseconds.
+
+### Special Notes
+None
+
 
 # mv_cutborder
 
@@ -22,6 +89,23 @@ An integer. Must be greater than or equal to 0, and smaller than half the width/
 
 ### Are values expected to be in specific units?
 Yes. Pixels.
+
+### Special Notes
+None
+
+# mv_displayTime
+
+### What does it do?
+Specifies the font size, as a fraction of mv_ygap, that is used to print frame times on the annotation frame of the movie output. Frame times are not printed when this flag is set to 0.
+
+**Default value:** 0.8
+
+### What values can it take?
+A float value in [0,1].  Value 0.5 gives a nice size. 
+
+
+### Are values expected to be in specific units?
+No
 
 ### Special Notes
 None
@@ -52,6 +136,93 @@ No
 ### Special Notes
 None
 
+# mv_FirstFrame
+
+### What does it do?
+Specifies the frame number of the data that is to correspond to the first frame of the output.
+
+**Default value:** 0
+
+### What values can it take?
+An integer value greater than or equal to 0. 0 is interpreted as 1 (frame number 1)
+
+### Are values expected to be in specific units?
+Yes. Frame number.
+
+### Special Notes
+None
+
+# mv_fontName
+
+### What does it do?
+Specifies the name of the font to be used for all movie annotations. It can be the name of a font installed on the OS, e.g.: DejaVuSerif-Bold. When 'None', an internal default font is used.
+
+**Default value:** None
+
+### What values can it take?
+A string value
+
+### Are values expected to be in specific units?
+No.
+
+### Special Notes
+Related flags: [mv_displayTime](#mv_displaytime), [mv_markStimulus](#mv_markstimulus)
+
+# mv_indiScale3factor
+
+### What does it do?
+Defines the central area to use when mv_individualScale=3. If it is set to 0.2, the central area is the part of the frame that remains after excluding 20% of frame width on left and right; and 20% of frame height on the top and bottom.
+
+**Default value:** 0.2
+
+### What values can it take?
+Fractional values between 0 and 0.5, excluding 0 and 0.5.
+
+### Are values expected to be in specific units?
+No
+
+### Special Notes
+Related flags: [mv_individualScale](#mv_individualscale)
+
+# mv_individualScale
+
+### What does it do?
+Specifies the dynamic range within which data is restricted before creating movie output. In other words, specifies the data values that are to correspond to the bottom-most and top-most color of the colormap.
+- When 0 or 1: lower end is set to the value of the flag "scalemin" and the upper end to the value of the flag "scalemax"
+- When 2: lower end is set to the minimum value of the entire movie, where "minimum" is interpreted based on the the flag "mv_percentileScale". Similarly, the upper end is set to the maximum value of the entire movie.
+- When 3: Similar to when 2, but the minimum and maximum values are calculated using a central region of the movie defined by the flag "mv_indiScale3factor"
+- When 4: lower end is set to the flag "scalemin", upper end is set as when 2.
+- When 5: lower end is set to the minimum of the region defined by the mask contained in the associated ".Area" or ".area.tif" file in the folder "Coor". Similarly the upper end is set to the maximum of the region.
+- When 6: lower end is set to the value of the flag "scalemin", the upper end is set as in when 5.
+
+**Default value:** 0
+
+### What values can it take?
+An integer among (0, 1, 2, 3, 4, 5, 6)
+
+### Are values expected to be in specific units?
+No
+
+### Special Notes
+Related flags: [mv_percentileScale](#mv_percentilescale), [mv_percentileValue](#mv_percentilevalue), [mv_indiScale3factor](#mv_indiscale3factor)
+
+# mv_LastFrame
+
+### What does it do?
+Specifies the frame number of the data that is to correspond to the last frame of the output.
+
+**Default value:** -1 (is interpreted as the last frame of the data)
+
+### What values can it take?
+An integer value greater than or equal to 0. Or -1 for switching off.
+
+**TODO**
+
+### Are values expected to be in specific units?
+Yes. Frame numbers.
+
+### Special Notes
+None
 # mv_markStimulus
 
 ### What does it do?
@@ -65,6 +236,22 @@ Specifies the kind of stimulus marking to include. Use:
 
 ### What values can it take?
 An integer value among (0, 1, 2, 3)
+
+### Are values expected to be in specific units?
+No
+
+### Special Notes
+None
+
+# mv_minimumBrightness
+
+### What does it do?
+**Deprecated since v0.3** Use these flags to define the region to focus/colorize: [mv_thresholdOn](Movie-flags#mv_thresholdon), [mv_lowerThreshPositiveResps](Movie-flags#mv_lowerthreshpositiveresps), [mv_upperThreshNegativeResps](Movie-flags#mv_upperthreshnegativeresps), [mv_thresholdShowImage](Movie-flags#mv_thresholdshowimage), [mv_thresholdScale](Movie-flags#mv_thresholdscale)
+
+**Default value:** 0
+
+### What values can it take?
+**Deprecated since v0.3**
 
 ### Are values expected to be in specific units?
 No
@@ -166,6 +353,92 @@ No
 ### Special Notes
 None
 
+# mv_suppressMilliseconds
+
+### What does it do?
+Specifies whether milliseconds are to be excluded when printing frame time
+
+**Default value:** False
+
+### What values can it take?
+True/False. Valid values for True are: ("TRUE", "True", "true", "1") and valid values for False are: ("False", "FALSE", "false", "0").
+
+### Are values expected to be in specific units?
+No
+
+### Special Notes
+Related flags: [mv_displaytime](#mv_displaytime)
+
+# mv_thresholdScale
+
+### What does it do?
+Specifies how data outside the region of focus will scaled and mapped to gray values. 
+
+**Default value:** full
+
+### What values can it take?
+A string value. Black and white are respectively mapped onto the minimum and maximum of the movie data indicated by 'mv_thresholdShowImage' restricted to:
+ - full: no restriction. full movie data is used to calculate minimum and maximum
+ - onlyShown: restricted to the region outside the region of focus
+
+### Are values expected to be in specific units?
+No.
+
+### Special Notes
+Related flags: [mv_thresholdShowImage](Movie-flags#mv_thresholdshowimage)
+
+# mv_thresholdShowImage
+
+### What does it do?
+Specifies the the data to be shown outside the region of focus defined by 'mv_thresholdOn', 'mv_thresholdOnValue' and 'mv_withinMask'
+
+**Default value:** 'foto1'
+
+### What values can it take?
+A string value. Valid values are
+ - foto1: foto data calculated from raw data will be used. This is the default setting. Since foto data is a  frame, the region outside the region of focus will be the same for all frames
+ - raw1: raw data will be used
+
+### Are values expected to be in specific units?
+No.
+
+### Special Notes
+Related flags: [mv_thresholdScale](Movie-flags#mv_thresholdscale)
+
+
+# mv_thresholdOn
+
+### What does it do?
+Specifies the variable that is thresholded to decide the region of the movie that is focussed/colorized
+
+**Default value:** 'none'
+
+### What values can it take?
+A string value. Valid values are
+ - none: all pixels will be colorized, subject to the flag 'mv_withinMask'. This is the default setting.
+ - raw1: raw data will be used
+ - sig1: signal data calculated from raw data will be used
+ - foto1: foto data calculated from raw data will be used
+
+### Are values expected to be in specific units?
+No.
+
+### Special Notes
+Related flags: [mv_thresholdOnValue](Movie-flags#mv_thresholdonvalue)
+
+# mv_thresholdOnValue
+
+### What does it do?
+deprecated since 0.4.1, please use [mv_lowerThreshPositiveResps](Movie-flags#mv_lowerthreshpositiveresps), [mv_upperThreshNegativeResps](Movie-flags#mv_upperthreshnegativeresps) instead.
+**Default value:** 
+
+### What values can it take?
+deprecated since 0.4.1, please use [mv_lowerThreshPositiveResps](Movie-flags#mv_lowerthreshpositiveresps), [mv_upperThreshNegativeResps](Movie-flags#mv_upperthreshnegativeresps) instead.
+
+### Are values expected to be in specific units?
+No.
+
+### Special Notes
 
 
 # mv_withinMask
@@ -184,52 +457,6 @@ No
 
 ### Special Notes
 Related flags: [mv_thresholdOn](Movie-flags#mv_thresholdon), [mv_thresholdOnValue](Movie-flags#mv_thresholdonvalue), [mv_thresholdShowImage](Movie-flags#mv_thresholdshowimage), [mv_thresholdScale](Movie-flags#mv_thresholdscale)
-
-
-
-
-
-
-
-
-# mv_individualScale
-
-### What does it do?
-Specifies the dynamic range within which data is restricted before creating movie output. In other words, specifies the data values that are to correspond to the bottom-most and top-most color of the colormap.
-- When 0 or 1: lower end is set to the value of the flag "scalemin" and the upper end to the value of the flag "scalemax"
-- When 2: lower end is set to the minimum value of the entire movie, where "minimum" is interpreted based on the the flag "mv_percentileScale". Similarly, the upper end is set to the maximum value of the entire movie.
-- When 3: Similar to when 2, but the minimum and maximum values are calculated using a central region of the movie defined by the flag "mv_indiScale3factor"
-- When 4: lower end is set to the flag "scalemin", upper end is set as when 2.
-- When 5: lower end is set to the minimum of the region defined by the mask contained in the associated ".Area" or ".area.tif" file in the folder "Coor". Similarly the upper end is set to the maximum of the region.
-- When 6: lower end is set to the value of the flag "scalemin", the upper end is set as in when 5.
-
-**Default value:** 0
-
-### What values can it take?
-An integer among (0, 1, 2, 3, 4, 5, 6)
-
-### Are values expected to be in specific units?
-No
-
-### Special Notes
-Related flags: [mv_percentileScale](#mv_percentilescale), [mv_percentileValue](#mv_percentilevalue), [mv_indiScale3factor](#mv_indiscale3factor)
-
-# mv_indiScale3factor
-
-### What does it do?
-Defines the central area to use when mv_individualScale=3. If it is set to 0.2, the central area is the part of the frame that remains after excluding 20% of frame width on left and right; and 20% of frame height on the top and bottom.
-
-**Default value:** 0.2
-
-### What values can it take?
-Fractional values between 0 and 0.5, excluding 0 and 0.5.
-
-### Are values expected to be in specific units?
-No
-
-### Special Notes
-Related flags: [mv_individualScale](#mv_individualscale)
-
 
 # mv_xgap
 
@@ -265,247 +492,8 @@ Yes, Pixels.
 None
 
 
-# mv_correctStimulusOnset
 
-### What does it do?
-Specifies the time delay in milliseconds between actual stimulus onset time and that specified in the column "StimON" in the measurement list file. Positive values mean that the stimulus comes later, negative that it comes earlier.
 
-**Default value:** 0
 
-### What values can it take?
-a float value.
 
-### Are values expected to be in specific units?
-Yes. Milliseconds.
 
-### Special Notes
-None
-
-
-# mv_displayTime
-
-### What does it do?
-Specifies the font size, as a fraction of mv_ygap, that is used to print frame times on the annotation frame of the movie output. Frame times are not printed when this flag is set to 0.
-
-**Default value:** 0.8
-
-### What values can it take?
-A float value in [0,1].  Value 0.5 gives a nice size. 
-
-
-### Are values expected to be in specific units?
-No
-
-### Special Notes
-None
-
-
-# mv_suppressMilliseconds
-
-### What does it do?
-Specifies whether milliseconds are to be excluded when printing frame time
-
-**Default value:** False
-
-### What values can it take?
-True/False. Valid values for True are: ("TRUE", "True", "true", "1") and valid values for False are: ("False", "FALSE", "false", "0").
-
-### Are values expected to be in specific units?
-No
-
-### Special Notes
-Related flags: [mv_displaytime](#mv_displaytime)
-
-
-# mv_minimumBrightness
-
-### What does it do?
-**Deprecated since v0.3** Use these flags to define the region to focus/colorize: [mv_thresholdOn](Movie-flags#mv_thresholdon), [mv_thresholdOnValue](Movie-flags#mv_thresholdonvalue), [mv_thresholdShowImage](Movie-flags#mv_thresholdshowimage), [mv_thresholdScale](Movie-flags#mv_thresholdscale)
-
-**Default value:** 0
-
-### What values can it take?
-**Deprecated since v0.3**
-
-### Are values expected to be in specific units?
-No
-
-### Special Notes
-None
-
-
-# mv_FirstFrame
-
-### What does it do?
-Specifies the frame number of the data that is to correspond to the first frame of the output.
-
-**Default value:** 0
-
-### What values can it take?
-An integer value greater than or equal to 0. 0 is interpreted as 1 (frame number 1)
-
-### Are values expected to be in specific units?
-Yes. Frame number.
-
-### Special Notes
-None
-
-
-# mv_LastFrame
-
-### What does it do?
-Specifies the frame number of the data that is to correspond to the last frame of the output.
-
-**Default value:** -1 (is interpreted as the last frame of the data)
-
-### What values can it take?
-An integer value greater than or equal to 0. Or -1 for switching off.
-
-**TODO**
-
-### Are values expected to be in specific units?
-Yes. Frame numbers.
-
-### Special Notes
-None
-
-
-# mv_bgColor
-
-### What does it do?
-Specifies the color of annotation frame of the output movie. This is only used when the flag "colortable" is a string value specifying a matplotlib colormap. When it is an integer, the color of the annotation frame is the bottom-most color of the corresponding IDL colortable.
-
-**Default value:** k
-
-### What values can it take?
-A string value. Valid values are those which can be interpreted as [matplotlib colors](https://matplotlib.org/3.1.0/api/colors_api.html)
-
-### Are values expected to be in specific units?
-No
-
-### Special Notes
-Related flags: [colortable](system-flags#colortable), [mv_fgColor](#mv_fgcolor)
-
-
-# mv_fgColor
-
-### What does it do?
-Specifies the color of the text/patterns printed on the annotation frame of the output movie. This is only used when the flag "colortable" is a string value specifying a matplotlib colormap. When it is an integer, the color of text/patterns is the top-most color of the corresponding IDL colortable.
-
-**Default value:** w
-
-### What values can it take?
-A string value. Valid values are those which can be interpreted as [matplotlib colors](https://matplotlib.org/3.1.0/api/colors_api.html)
-
-### Are values expected to be in specific units?
-No
-
-### Special Notes
-Related flags: [colortable](system-flags#colortable), [mv_bgColor](#mv_bgcolor)
-
-
-# mv_bitrate
-
-### What does it do?
-Specifies the bitrate of the output. Only used when "mv_exportFormat" is specified to be a video codec. E.g.: 100k is 100 kilobits/s, 1M is 1 megabits/s
-
-**Default value:** 1024k
-
-### What values can it take?
-A string value. Typically powers of 2.
-
-### Are values expected to be in specific units?
-Yes, bits per second.
-
-### Special Notes
-Related flags: [mv_exportFormat](#mv_exportformat)
-
-
-# mv_fontName
-
-### What does it do?
-Specifies the name of the font to be used for all movie annotations. It can be the name of a font installed on the OS, e.g.: DejaVuSerif-Bold. When 'None', an internal default font is used.
-
-**Default value:** None
-
-### What values can it take?
-A string value
-
-### Are values expected to be in specific units?
-No.
-
-### Special Notes
-Related flags: [mv_displayTime](#mv_displaytime), [mv_markStimulus](#mv_markstimulus)
-
-# mv_thresholdOn
-
-### What does it do?
-Specifies the variable that is thresholded to decide the region of the movie that is focussed/colorized
-
-**Default value:** 'none'
-
-### What values can it take?
-A string value. Valid values are
- - none: all pixels will be colorized, subject to the flag 'mv_withinMask'. This is the default setting.
- - raw1: raw data will be used
- - sig1: signal data calculated from raw data will be used
- - foto1: foto data calculated from raw data will be used
-
-### Are values expected to be in specific units?
-No.
-
-### Special Notes
-Related flags: [mv_thresholdOnValue](Movie-flags#mv_thresholdonvalue)
-
-# mv_thresholdOnValue
-
-### What does it do?
-Specifies the threshold applied to the data indicated in 'mv_thresholdOn'.
-**Default value:** 0
-
-### What values can it take?
-A float value. Valid values are either
- - in [0, 1]: interpreted relative to the dynamic range of the array being thresholded. E.g.: 0.6 will use a threshold 60\% away from minimum of the array towards maximum.
- - **OR** negative: whose absolute value will be used directly for thresholding.
-
-### Are values expected to be in specific units?
-No.
-
-### Special Notes
-Related flags: [mv_thresholdOn](Movie-flags#mv_thresholdon)
-
-# mv_thresholdShowImage
-
-### What does it do?
-Specifies the the data to be shown outside the region of focus defined by 'mv_thresholdOn', 'mv_thresholdOnValue' and 'mv_withinMask'
-
-**Default value:** 'foto1'
-
-### What values can it take?
-A string value. Valid values are
- - foto1: foto data calculated from raw data will be used. This is the default setting. Since foto data is a  frame, the region outside the region of focus will be the same for all frames
- - raw1: raw data will be used
-
-### Are values expected to be in specific units?
-No.
-
-### Special Notes
-Related flags: [mv_thresholdScale](Movie-flags#mv_thresholdscale)
-
-# mv_thresholdScale
-
-### What does it do?
-Specifies how data outside the region of focus will scaled and mapped to gray values. 
-
-**Default value:** full
-
-### What values can it take?
-A string value. Black and white are respectively mapped onto the minimum and maximum of the movie data indicated by 'mv_thresholdShowImage' restricted to:
- - full: no restriction. full movie data is used to calculate minimum and maximum
- - onlyShown: restricted to the region outside the region of focus
-
-### Are values expected to be in specific units?
-No.
-
-### Special Notes
-Related flags: [mv_thresholdShowImage](Movie-flags#mv_thresholdshowimage)
