@@ -1,5 +1,7 @@
 # List of Flags
-[batchmode](System-flags#batchmode), [colortable](System-flags#colortable)
+| | | | |
+| --- | --- | --- | --- |
+| [batchmode](System-flags#batchmode)| [colortable](System-flags#colortable)|||
 
 # batchmode
 ### What does it do?
