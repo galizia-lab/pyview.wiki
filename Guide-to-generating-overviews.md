@@ -188,7 +188,7 @@ The behavior of many functions are exactly the same as that for exporting movies
 ## Mark ROI from `.coor` file
 |![FakeData_raw666_00_defaults](uploads/16797ea899e20b2894201f50f9de78ef/FakeData_raw666_00_defaults.png)|![FakeData_raw666_00animal_coor_showROIs1](uploads/765722cf0187da7cbd6f9fe6bbaac0af/FakeData_raw666_00animal_coor_showROIs1.png)|
 |----------|-------|
-|[CTV_scalebar](Report-generation-flags#ctv_scalebar)=1, [SO_showROIs](Overview-flags#so_showrois)=0, [RM_Radius](Report-generation-flags#rm-radius)=5|[CTV_scalebar](Report-generation-flags#ctv_scalebar)=1, [SO_showROIs](Overview-flags#so_showrois)=1, [RM_Radius](Report-generation-flags#rm-radius)=5|
+|[CTV_scalebar](Report-generation-flags#ctv_scalebar)=1, [SO_showROIs](Overview-flags#so_showrois)=0, [RM_Radius](Report-generation-flags#rm_radius)=5|[CTV_scalebar](Report-generation-flags#ctv_scalebar)=1, [SO_showROIs](Overview-flags#so_showrois)=1, [RM_Radius](Report-generation-flags#rm_radius)=5|
 
 **Notes:** 
 1. An appropriately named `.coor` file should be present in the "Coor" folder.
