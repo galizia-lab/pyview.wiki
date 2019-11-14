@@ -3,7 +3,7 @@
 | --- | --- | --- | --- |
 | [SO_bgColor](Overview-flags#so_bgcolor)| [SO_cutborder](Overview-flags#so_cutborder)| [SO_fgColor](Overview-flags#so_fgcolor)| [SO_fontName](Overview-flags#so_fontname)|
 | [SO_indiScale](Overview-flags#so_indiscale)| [SO_indiScale3factor](Overview-flags#so_indiscale3factor)| [SO_individualScale](Overview-flags#so_individualscale)| [SO_lowerThreshPositiveResps](Overview-flags#so_lowerthreshpositiveresps)|
-| | | | |
+| [SO_Method](Overview-flags#so_method)|[SO_percentileScale](Overview-flags#so_percentilescale) |[SO_percentileValue](Overview-flags#so_percentilevalue) | [SO_reverseIt](Overview-flags#so_reverseit)|
 | | | | |
 | | | | |
 | | | | |
@@ -164,3 +164,75 @@ No
 
 ### Special Notes
 Related flags: [SO_thresholdOn](Overview-flags#so_thresholdon)
+
+# SO_Method
+
+### What does it do?
+Indicates whether CTVs are calculated pixel-wise or frame-wise. 
+
+**Default value:** 10
+
+### What values can it take?
+Integer values. Valid ones are:
+- ﻿0 for calculations pixel by pixel (i.e. on the time-course in each pixel). 
+- ﻿10 for calculations frame by frame (much faster, but not all functions are possible).
+
+
+### Are values expected to be in specific units?
+No
+
+### Special Notes
+Related flags: [CTV_Method](Report-generation-flags#ctv-method)
+
+# SO_percentileScale
+
+### What does it do?
+Indicates if percentile values specified in [SO_percentileValue](Overview-flags#so_percentilevalue) should be used instead on minimum and maximum while scaling data for generating overviews
+
+**Default value:** False
+
+### What values can it take?
+
+A boolean value (True/False)
+
+
+### Are values expected to be in specific units?
+No
+
+### Special Notes
+Related flags: [SO_percentileValue](Overview-flags#so_percentilevalue)
+
+# SO_percentileValue
+
+### What does it do?
+Indicates a percentile value. Only used if [SO_percentileScale](Overview-flags#so_percentilescale) is True. Data will be scaled to map the value at 'SO_percentileScale'th percentile to 0 and '100-SO_percentileScale'th percentile to 1
+
+**Default value:** 0
+
+### What values can it take?
+
+Number between 0 and 100
+
+
+### Are values expected to be in specific units?
+No
+
+### Special Notes
+Related flags: [SO_percentileScale](Overview-flags#so_percentilescale)
+
+# SO_reverseIt
+
+### What does it do?
+Specifies whether to flip horizontally (i.e. left-right) the overview frame. Is identical to [SO_rotateImage](Overview-flags#so_rotateimage) eq 7.
+**Default value:** False
+
+### What values can it take?
+
+A boolean value (True/False)
+
+
+### Are values expected to be in specific units?
+No
+
+### Special Notes
+None
