@@ -6,9 +6,25 @@
 |[mv_fontName](Movie-flags#mv_fontname) | [mv_indiScale3factor](Movie-flags#mv_indiscale3factor)|[mv_individualScale](Movie-flags#mv_individualscale) |[mv_LastFrame](Movie-flags#mv_lastframe) |
 |[mv_lowerThreshPositiveResps](Movie-flags#mv_lowerthreshpositiveresps) | [mv_markStimulus](Movie-flags#mv_markstimulus)| [mv_minimumBrightness](Movie-flags#mv_minimumbrightness)| [mv_morphoThreshold](Movie-flags#mv_morphothreshold)|
 |[mv_percentileScale](Movie-flags#mv_percentilescale)|[mv_percentileValue](Movie-flags#mv_percentilevalue)| [mv_reverseIt](Movie-flags#mv_reverseit)| [mv_rotateImage](Movie-flags#mv_rotateimage)|
-|[mv_scaleLegendFactor)[Movie-flags#mv_scalelegendfactor]|[mv_SpeedFactor](Movie-flags#mv_speedfactor) |[mv_suppressMilliseconds](Movie-flags#mv_suppressmilliseconds) | [mv_thresholdOn](Movie-flags#mv_thresholdon)|
+|[mv_scaleLegendFactor)(Movie-flags#mv_scalelegendfactor)|[mv_SpeedFactor](Movie-flags#mv_speedfactor) |[mv_suppressMilliseconds](Movie-flags#mv_suppressmilliseconds) | [mv_thresholdOn](Movie-flags#mv_thresholdon)|
 |[mv_thresholdOnValue](Movie-flags#mv_thresholdonvalue) | [mv_thresholdScale](Movie-flags#mv_thresholdscale)|[mv_thresholdShowImage](Movie-flags#mv_thresholdshowimage) | [mv_upperThreshNegativeResps](Movie-flags#mv_upperthreshnegativeresps)|
 |[mv_withinArea](Movie-flags#mv_withinarea) |[mv_withinMask](Movie-flags#mv_withinmask) | [mv_xgap](Movie-flags#mv_xgap)|[mv_ygap](Movie-flags#mv_ygap) |
+
+# mv_cutborder
+
+### What does it do?
+Specifies the number of pixels to remove (cut) from all sides of each movie frame. When set to 0, no pixels are removed.
+
+**Default value:** 0
+
+### What values can it take?
+An integer. Must be greater than or equal to 0, and smaller than half the width/height of a frame.
+
+### Are values expected to be in specific units?
+Yes. Pixels.
+
+### Special Notes
+None
 
 # mv_exportFormat
 
@@ -36,47 +52,20 @@ No
 ### Special Notes
 None
 
-
-# mv_realTime
-
-### What does it do?
-(auto-generated; needs revision)
-
-
-
-**Default value:** 0
-
-### What values can it take?
-(auto-generated; needs revision)
-
-**TODO**
-
-### Are values expected to be in specific units?
-(auto-generated; needs revision)
-
-No
-
-### Special Notes
-(auto-generated; needs revision)
-
-None
-
-
-# mv_SpeedFactor
+# mv_morphoThreshold
 
 ### What does it do?
-Specifies the factor by which the output movie is to be spedup. When set to 1, the frame rate of the output movie will be the same as during camera acquisition. When set to 2, twice as fast and when set to 0.5, half as fast. 
+**Deprecated since v0.3**. Similar effects can be achieved by using [mv_thresholdOn](Movie-flags#mv_thresholdon), [mv_lowerThreshPositiveResps](Movie-flags#mv_lowerthreshpositiveresps), [mv_upperThreshNegativeResps](Movie-flags#mv_upperthreshnegativeresps), [mv_thresholdShowImage](Movie-flags#mv_thresholdshowimage), [mv_thresholdScale](Movie-flags#mv_thresholdscale).
 
-**Default value:** 1
+**Default value:** 
 
 ### What values can it take?
-A float. Must be greater than 0.
+**Deprecated since v0.3**. Similar effects can be achieved by using [mv_thresholdOn](Movie-flags#mv_thresholdon), [mv_lowerThreshPositiveResps](Movie-flags#mv_lowerthreshpositiveresps), [mv_upperThreshNegativeResps](Movie-flags#mv_upperthreshnegativeresps), [mv_thresholdShowImage](Movie-flags#mv_thresholdshowimage), [mv_thresholdScale](Movie-flags#mv_thresholdscale).
 
 ### Are values expected to be in specific units?
 No
 
 ### Special Notes
-None
 
 
 # mv_reverseIt
@@ -95,7 +84,6 @@ No
 ### Special Notes
 None
 
-
 # mv_rotateImage
 
 ### What does it do?
@@ -113,42 +101,22 @@ No
 ### Special Notes
 None
 
-
-# mv_cutborder
-
-### What does it do?
-Specifies the number of pixels to remove (cut) from all sides of each movie frame. When set to 0, no pixels are removed.
-
-**Default value:** 0
-
-### What values can it take?
-An integer. Must be greater than or equal to 0, and smaller than half the width/height of a frame.
-
-### Are values expected to be in specific units?
-Yes. Pixels.
-
-### Special Notes
-None
-
-
-# mv_morphoThreshold
+# mv_SpeedFactor
 
 ### What does it do?
-**Depreceted since v0.3**. Use these flags to define the region to focus/colorize: [mv_thresholdOn](Movie-flags#mv_thresholdon), [mv_thresholdOnValue](Movie-flags#mv_thresholdonvalue), [mv_thresholdShowImage](Movie-flags#mv_thresholdshowimage), [mv_thresholdScale](Movie-flags#mv_thresholdscale)
+Specifies the factor by which the output movie is to be spedup. When set to 1, the frame rate of the output movie will be the same as during camera acquisition. When set to 2, twice as fast and when set to 0.5, half as fast. 
 
-
-Works on the photo (morphological view): for a threshold of 0.5, all pixels with brightness below 50% enter the mask (0.2: 20%, etc.). In the movie, all pixels in the mask are replaced by the b/w image of the photo (in the case of mv_morphoThreshold), or by the background color (in the case of minimumBrightness).
-
-
-**Default value:** 0
+**Default value:** 1
 
 ### What values can it take?
-0 to 1
+A float. Must be greater than 0.
 
 ### Are values expected to be in specific units?
 No
 
 ### Special Notes
+None
+
 
 
 # mv_withinMask
