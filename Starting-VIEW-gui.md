@@ -1,2 +1,0 @@
-1. Open a terminal/Powershell and activate the environment created for VIEW during [Pre-Installation](Installation-and-updating#pre-installation), for example using `conda activate <environment name>` or `pipenv shell`
-2. Try launching VIEW with the command "view". If this fails, run the script "start_view_gui.py" in the source code of VIEW, created during steps 5 and 6 of [Pre-Installation](Installation-and-updating#pre-installation). `python <path to the script start_view_gui.py>`
