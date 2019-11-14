@@ -192,18 +192,23 @@ Related flags: [mv_individualScale](#mv_individualscale)
 # mv_individualScale
 
 ### What does it do?
-Specifies the dynamic range within which data is restricted before creating movie output. In other words, specifies the data values that are to correspond to the bottom-most and top-most color of the colormap.
-- When 0 or 1: lower end is set to the value of the flag "scalemin" and the upper end to the value of the flag "scalemax"
-- When 2: lower end is set to the minimum value of the entire movie, where "minimum" is interpreted based on the the flag "mv_percentileScale". Similarly, the upper end is set to the maximum value of the entire movie.
-- When 3: Similar to when 2, but the minimum and maximum values are calculated using a central region of the movie defined by the flag "mv_indiScale3factor"
-- When 4: lower end is set to the flag "scalemin", upper end is set as when 2.
-- When 5: lower end is set to the minimum of the region defined by the mask contained in the associated ".Area" or ".area.tif" file in the folder "Coor". Similarly the upper end is set to the maximum of the region.
-- When 6: lower end is set to the value of the flag "scalemin", the upper end is set as in when 5.
+Specifies the upper and lower limits of movie data. In other words, specifies the data values that are to correspond to the bottom-most and top-most color of the colormap.
 
 **Default value:** 0
 
 ### What values can it take?
-An integer among (0, 1, 2, 3, 4, 5, 6)
+An integer value in either `x` or `yx` format (0-6, 10-16, 20-26). Valid values for `x` are:
+- 0 or 1: lower end is set to the value of the flag "scalemin" and the upper end to the value of the flag "scalemax"
+- 2: lower end is set to the minimum value of the entire movie, where "minimum" is interpreted based on the the flag "mv_percentileScale". Similarly, the upper end is set to the maximum value of the entire movie.
+- 3: Similar to when 2, but the minimum and maximum values are calculated using a central region of the movie defined by the flag "mv_indiScale3factor"
+- 4: lower end is set to the flag "scalemin", upper end is set as when 2.
+- 5: lower end is set to the minimum of the region defined by the mask contained in the associated ".Area" or ".area.tif" file in the folder "Coor". Similarly the upper end is set to the maximum of the region.
+- 6: lower end is set to the value of the flag "scalemin", the upper end is set as in when 5.
+
+Valid values for `y` are:
+1:scale minimum to 0 and 0 to maximum separatedly into lower and upper half range
+2:center scaling at 0, adapt minimum or maximum accordingly
+
 
 ### Are values expected to be in specific units?
 No
