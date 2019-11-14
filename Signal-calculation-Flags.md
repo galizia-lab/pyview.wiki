@@ -1,5 +1,8 @@
 # List of Flags
-[view_CalcMethod](Signal-calculation-Flags#view_calcmethod)
+| | | | |
+| --- | --- | --- | --- |
+|[view_CalcMethod](Signal-calculation-Flags#view_calcmethod)||||
+
 
 # view_CalcMethod
 ### What does it do?
