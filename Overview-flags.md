@@ -74,11 +74,9 @@ Indicates the name of the system font to use when adding colorbar to overviews. 
 
 A string value. VIEW tries to find a font file with the specified name and either `.ttf` or `.otf` extension.
 
-On Linux, you can open a terminal and issue the command `fc-list` to get a list of system font files.
-
-On Windows, you can open `Fonts Settings` (Control Panel->Personalization->Fonts) and click on a font to see its font file name.
-
-On Mac, you can find font file names using `Font Book` (not tested)
+- On Linux, you can open a terminal and issue the command `fc-list` to get a list of system font files. 
+- On Windows, you can open `Fonts Settings` (Control Panel->Personalization->Fonts) and click on a font to see its font file name.
+- On Mac, you can find font file names using `Font Book` (not tested)
 
 ### Are values expected to be in specific units?
 No
@@ -133,17 +131,12 @@ Specifies the method for choosing the upper and lower limit of values of the ove
 
 An integer value. Valid values are:
 
-0 or 1: lower end is set to the value of the flag 'scalemin' and the upper end to the value of the flag 'scalemax'
-
-2: lower end is set to the minimum value of the entire overview frame, where 'minimum' is interpreted based on the the flag 'SO_percentileScale'. Similarly, the upper end is set to the maximum value of the entire movie.
-
-3: Similar to when 2, but the minimum and maximum values are calculated using a central region of the overview frame defined by the flag 'SO_indiScale3factor'
-
-4: lower end is set to the flag 'scalemin', upper end is set as when 2.
-
-5: lower end is set to the minimum of the region defined by the mask contained in the associated '.Area' or '.area.tif' file in the folder 'Coor'. Similarly the upper end is set to the maximum of the region.
-
-6: lower end is set to the value of the flag 'scalemin', the upper end is set as in when 5
+- 0 or 1: lower end is set to the value of the flag 'scalemin' and the upper end to the value of the flag 'scalemax'
+- 2: lower end is set to the minimum value of the entire overview frame, where 'minimum' is interpreted based on the the flag 'SO_percentileScale'. Similarly, the upper end is set to the maximum value of the entire movie.
+- 3: Similar to when 2, but the minimum and maximum values are calculated using a central region of the overview frame defined by the flag 'SO_indiScale3factor'
+- 4: lower end is set to the flag 'scalemin', upper end is set as when 2.
+- 5: lower end is set to the minimum of the region defined by the mask contained in the associated '.Area' or '.area.tif' file in the folder 'Coor'. Similarly the upper end is set to the maximum of the region.
+- 6: lower end is set to the value of the flag 'scalemin', the upper end is set as in when 5
 
 
 ### Are values expected to be in specific units?
@@ -162,10 +155,8 @@ Indicates a lower threshold, which is applied to the data indicated in [SO_thres
 ### What values can it take?
 
 A string value. Absolute and relative thresholds can be specified for this flag. 
-
-For absolute thresholds use the format 'axxxx'. E.g.: 'a956.56', in which case all pixels with value higher than 956.56 will be colorized.
-
-For relative threholds use the format 'ryyyy'. E.g.: 'r34.56', in which case all pixels with values in the range 34.56%-100% of the data range will be colorized.
+- For absolute thresholds use the format 'axxxx'. E.g.: 'a956.56', in which case all pixels with value higher than 956.56 will be colorized.
+- For relative threholds use the format 'ryyyy'. E.g.: 'r34.56', in which case all pixels with values in the range 34.56%-100% of the data range will be colorized.
 
 
 ### Are values expected to be in specific units?
