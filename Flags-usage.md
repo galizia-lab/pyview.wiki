@@ -15,7 +15,10 @@ Developmental versions might have minor changes in what the flags do. Please con
 | --- | --- | --- | --- |
 |[view_CalcMethod](Signal-calculation-Flags#view_calcmethod)||||
 ## Paths
-[MotherOfAllFolders](Paths-flags#Motherofallfolders), [STG_Datapath](Paths-flags#stg_datapath). [STG_OdorInfoPath](Paths-flags#stg_odorinfopath), [STG_OdormaskPath](Paths-flags#stg_odormaskpath), [STG_OdorReportPath](Paths-flags#stg_odorreportpath)
+| | | | |
+| --- | --- | --- | --- |
+|[MotherOfAllFolders](Paths-flags#Motherofallfolders)|[STG_Datapath](Paths-flags#stg_datapath)|[STG_OdorInfoPath](Paths-flags#stg_odorinfopath)|[STG_OdormaskPath](Paths-flags#stg_odormaskpath)|
+|[STG_OdorReportPath](Paths-flags#stg_odorreportpath) | | | |
 ## Report Generation Flags
 [CTV_scalebar](Report-generation-flags#ctv-scalebar), [FilterSpaceFlag](Report-generation-flags#filterspaceflag), [FilterSpaceSize](Report-generation-flags#filterspacesize),[FilterTimeFlag](Report-generation-flags#filtertimeflag),[FilterTimeSize](Report-generation-flags#filtertimesize),[scalemin](Report-generation-flags#scalemin), [scalemax](Report-generation-flags#scalemax)
 ## Overview
