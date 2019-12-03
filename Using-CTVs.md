@@ -1,3 +1,12 @@
+# Contents
+- [What are CTVs](#what-are-ctvs)
+- [For what are CTVs used in VIEW?](#for-what-are-ctvs-used-in-view)
+- [How do I specify the CTV that VIEW should use?]
+- [Which CTVs are currently available?]
+  - [22]
+  - [35]
+
+
 # What are CTVs?
 
 CTV stands for "Curve to Value". It essentially is a function that converts a time trace ("Curve") to a scalar ("Value") and is used to convert a calcium imaging recording, which is essentially a collection of pixel-wise time trace data into a an overview frame, in which each pixel is represented by a scalar value.
@@ -22,4 +31,6 @@ A - B, where<br>A=average of three frames around the frame specified by [CTV_las
 ## [CTV_Method](Report-generation-flags#ctv_method) = 35
 ### Definition
 A - B, where<br>A=three-frame-average around the maximum response in an interval of 3 seconds after the onset of the first stimulus<br>B=mean of 3 frames before the onset of the first stimulus
-![ctv22](uploads/c1873a421968e11d914c8e04bc665755/ctv22.png)
+### Illustration
+![ctv35_1](uploads/1b2019952e3222757e77d24c34385a38/ctv35_1.png)
+![ctv35_2](uploads/321458459530efb9289507447de604ae/ctv35_2.png)
