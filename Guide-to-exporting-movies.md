@@ -5,7 +5,7 @@ Copy/download [this](https://git.uni-konstanz.de/galizia/idl_python_translate/bl
 
 ### Step 2:
 Open the file in a text editor and edit it as indicated:
-![movie](uploads/0b639d4c62f9bc6bc76410e629ffa1ad/movie.png)
+![movie](uploads/85755eedef00f7eba104b64768de81f0/movie.png)
 
 ### Step 3:
 Open a terminal/Powershell.
