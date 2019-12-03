@@ -1,4 +1,4 @@
-This guide will briefly introduce the effect of different [Overview flags](Overview-flags) on the overview generated
+This page will illustrate the effect of different [Overview flags](Overview-flags) on the overview generated, using synthetic data.
 
 **TIP:** Click on flag names in blue color to read further usage information about the flag.
 
