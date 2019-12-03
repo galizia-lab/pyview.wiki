@@ -1,10 +1,10 @@
 # Contents
 - [What are CTVs](#what-are-ctvs)
 - [For what are CTVs used in VIEW?](#for-what-are-ctvs-used-in-view)
-- [How do I specify the CTV that VIEW should use?]
-- [Which CTVs are currently available?]
-  - [22]
-  - [35]
+- [How do I specify the CTV that VIEW should use?](#how-do-i-specify-the-ctv-that-view-should-use)
+- [Which CTVs are currently available?](#which-ctvs-are-currently-available)
+  - [CTV_Method=22](#ctv_method-22)
+  - [CTV_Method=35](#ctv_method-35)
 
 
 # What are CTVs?
