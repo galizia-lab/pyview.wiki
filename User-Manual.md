@@ -3,9 +3,10 @@
 * [Guide to exporting movies](Guide-to-exporting-movies)
 * [Guide to exporting traces](Guide-to-exporting-traces)
 * [Guide to creating tapestries](Guide-to-creating-tapestries)
-* [Guide to generating overviews](Guide-to-generating-overviews)
 * [Output directory structure](Output-structure)
 * [Using CTVs](Using-ctvs)
+* [Overview gallery](Overview-gallery)
+* [Movie gallery](Movie-gallery)
 
 ## Other resources
 * [Brief description of VIEW (old IDL version), it's features and usage](uploads/967b42bfd3b42941c6cda78d20982749/Data_analysis_with_IDL.doc)
