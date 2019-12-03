@@ -23,7 +23,8 @@ This flags indicates the colormap VIEW will use to colorize images or movies.
 ### What values can it take?
 It can take integer or string values.
  - **When integer**: indicates an IDL_style color table to use. Valid values are: 11-14. Values are 12-14 self-programmed rainbows.
- - **When string**: must be the name of a [matplotlib colormap](https://matplotlib.org/tutorials/colors/colormaps.html)
+ - **When string**: must be the name of a [matplotlib colormap](https://matplotlib.org/tutorials/colors/colormaps.html).
+
 Please have a look at the tutorial in matplotlib to understand the difference between sequential, divergent, qualitative and cyclic colormaps.
 
 ### Are values expected to be in specific units?
