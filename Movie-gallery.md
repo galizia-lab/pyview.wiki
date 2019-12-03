@@ -1,4 +1,4 @@
-This guide will briefly introduce the effect of different [movie flags](Movie-flags) on movie output using synthetic data.
+This page illustrates the effect of different [movie flags](Movie-flags) on movie output using synthetic data.
 
 **TIP:** Click on flag names in blue color to read further usage information about the flag.
 
