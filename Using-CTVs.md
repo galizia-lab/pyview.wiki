@@ -5,7 +5,8 @@
 - [Which CTVs are currently available?](#which-ctvs-are-currently-available)
   - [CTV_Method=22](#ctv_method-22)
   - [CTV_Method=35](#ctv_method-35)
-- (Can I specify a custom CTV method?)(#can-i-specify-a-custom-ctv-method)
+  - [CTV_Method=0](#ctv_method-0)
+- [Can I specify a custom CTV method?](#can-i-specify-a-custom-ctv-method)
 
 
 # What are CTVs?
@@ -35,6 +36,12 @@ A - B, where<br>A=three-frame-average around the maximum response in an interval
 ### Illustration
 ![ctv35_1](uploads/1b2019952e3222757e77d24c34385a38/ctv35_1.png)
 ![ctv35_2](uploads/321458459530efb9289507447de604ae/ctv35_2.png)
+
+## [CTV_Method](Report-generation-flags#ctv_method) = 0
+### Definition
+Average of the values from the third frame to the onset of the first stimulus. Can be useful to visualize and compare baseline values of signals.
+### Illustration
+![ctv0](uploads/7d994b562e32f158369d7b6ec9c60277/ctv0.png)
 
 # Can I specify a custom CTV method?
 Yes! Coming soon!
