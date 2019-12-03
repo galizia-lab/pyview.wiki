@@ -1,8 +1,9 @@
 # List of Flags
 | | | | |
 | --- | --- | --- | --- |
-|[CTV_scalebar](Report-generation-flags#ctv-scalebar) | [FilterSpaceFlag](Report-generation-flags#filterspaceflag)|[FilterSpaceSize](Report-generation-flags#filterspacesize) | [FilterTimeFlag](Report-generation-flags#filtertimeflag)|
-|[FilterTimeSize](Report-generation-flags#filtertimesize) |[scalemin](Report-generation-flags#scalemin) | [scalemax](Report-generation-flags#scalemax)|[RM_Radius](Report-generation-flags#rm_radius) |
+|[CTV_scalebar](Report-generation-flags#ctv-scalebar) | [CTV_firstframe](Report-generation-flags#ctv-firstframe)| [CTV_lastframe](Report-generation-flags#ctv-lastframe)| [CTV_Method](Report-generation-flags#ctv-method)| 
+|[FilterSpaceFlag](Report-generation-flags#filterspaceflag)|[FilterSpaceSize](Report-generation-flags#filterspacesize) | [FilterTimeFlag](Report-generation-flags#filtertimeflag)|[FilterTimeSize](Report-generation-flags#filtertimesize)|
+ |[scalemin](Report-generation-flags#scalemin) | [scalemax](Report-generation-flags#scalemax)|[RM_Radius](Report-generation-flags#rm_radius) |
 
 
 # CTV_scalebar
@@ -15,6 +16,60 @@ Specifies whether a scalebar is drawn next to an overview/movie frame
 ### What values can it take?
 
 A boolean value (True/False).
+
+
+### Are values expected to be in specific units?
+No
+
+### Special Notes
+None
+
+# CTV_firstframe
+
+### What does it do?
+Specifies a frame number, which is used as a parameter in CTV calculation.
+
+**Default value:** 22
+
+### What values can it take?
+
+A positive integer value, i.e., a value in {1, 2, 3, ..}
+
+
+### Are values expected to be in specific units?
+No
+
+### Special Notes
+None
+
+# CTV_lastframe
+
+### What does it do?
+Specifies a frame number, which is used as a parameter in CTV calculation.
+
+**Default value:** 36
+
+### What values can it take?
+
+A positive integer value, i.e., a value in {1, 2, 3, ..}
+
+
+### Are values expected to be in specific units?
+No
+
+### Special Notes
+None
+
+# CTV_Method
+
+### What does it do?
+Specifies the method for curve-to-value conversion. See [here](Using-ctvs) for more info.
+
+**Default value:** 22
+
+### What values can it take?
+
+A positive integer value, i.e., a value in {1, 2, 3, ..}
 
 
 ### Are values expected to be in specific units?
