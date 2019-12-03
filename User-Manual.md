@@ -2,6 +2,7 @@
 * [Specifying stimulus on off times](Specifying-stimulus-on-off-times)
 * [Guide to exporting movies](Guide-to-exporting-movies)
 * [Guide to exporting traces](Guide-to-exporting-traces)
+* [Guide to creating tapestries](Guide-to-creating-tapestries)
 * [Guide to generating overviews](Guide-to-generating-overviews)
 * [Output directory structure](Output-structure)
 * [Using CTVs](Using-ctvs)
