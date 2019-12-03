@@ -1,4 +1,4 @@
-This page provides a step by step procedure for exporting movies for a list of animals.
+This page provides a step by step procedure for exporting movies for a list of animals. To see how different flags affect the movies created, please consult [this](Movie-gallery) page
 
 ### Step 1:
 Copy/download [this](https://git.uni-konstanz.de/galizia/idl_python_translate/blob/master/VIEWtemplates/export_movies_template.py) template to your "Progs" folder (see [here](Recommended-folder-structure) for more info) and rename it to remove the "template" part of it's filename. Note that the template file is available as part of the source code you have downloaded while [installing/updating](Installation-and-updating).
