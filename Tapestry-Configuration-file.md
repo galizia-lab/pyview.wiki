@@ -20,3 +20,4 @@ Notes:
  - For all other rows, one or more of "animal", "measus" and "flags" can be specified. If one of these is not specified, the values from the previous row is used.
  - Essentially, for each row, a different animal, a different set of measus and a different set of flags can be specified. Although, it is not necessary to specify all three. Atleast one is required.
 - All overviews of a tapestry are saved as PNG files. The entry "extra_formats: [tif]" specifies that overviews must be additionally saved as uncompressed TIF files.
+- **Important**: Specify the "extra_format" entry only when needed. Each tiff file can be a few hundreds of kB, but when generating many tapestries, it can add up and lead to a lot of waste of disk space. 
