@@ -23,8 +23,8 @@ Developmental versions might have minor changes in what the flags do. Please con
 | | | | |
 | --- | --- | --- | --- |
 |[CTV_scalebar](Report-generation-flags#ctv_scalebar) | [CTV_firstframe](Report-generation-flags#ctv_firstframe)| [CTV_lastframe](Report-generation-flags#ctv_lastframe)| [CTV_Method](Report-generation-flags#ctv_method)| 
-|[FilterSpaceFlag](Report-generation-flags#filterspaceflag)|[FilterSpaceSize](Report-generation-flags#filterspacesize) | [FilterTimeFlag](Report-generation-flags#filtertimeflag)|[FilterTimeSize](Report-generation-flags#filtertimesize)|
- |[scalemin](Report-generation-flags#scalemin) | [scalemax](Report-generation-flags#scalemax)|[RM_Radius](Report-generation-flags#rm_radius) |
+|[CTV_MethodFile](Report-generation-flags#ctv_methodfile)|[FilterSpaceFlag](Report-generation-flags#filterspaceflag)|[FilterSpaceSize](Report-generation-flags#filterspacesize) | [FilterTimeFlag](Report-generation-flags#filtertimeflag)|
+|[FilterTimeSize](Report-generation-flags#filtertimesize)|[scalemin](Report-generation-flags#scalemin) | [scalemax](Report-generation-flags#scalemax)|[RM_Radius](Report-generation-flags#rm_radius) |
 ## Overview
 | | | | |
 | --- | --- | --- | --- |
