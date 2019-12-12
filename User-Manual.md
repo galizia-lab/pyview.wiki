@@ -5,6 +5,7 @@
 * [Guide to creating tapestries](Guide-to-creating-tapestries)
 * [Output directory structure](Output-structure)
 * [Using CTVs](Using-ctvs)
+* [Creating a custom CTV](Creating-a-custom-ctv)
 * [Overview gallery](Overview-gallery)
 * [Movie gallery](Movie-gallery)
 
