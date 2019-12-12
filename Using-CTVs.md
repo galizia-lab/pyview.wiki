@@ -18,8 +18,15 @@ CTV stands for "Curve to Value". It essentially is a function that converts a ti
 CTVs are used to generate overviews and tapestries.
 
 # How do I specify the CTV that VIEW should use?
+The method used for CTV calculation is be specified primarily using the flag [CTV_Method](Report-generation-flags#ctv_method). For specific cases, specification of other flags are also required, as detailed in the following subsections.
 
-The method CTVs is calculated can be specified in the flag [CTV_Method](Report-generation-flags#ctv_method). Some CTV methods, like 22, may use further parameters like [CTV_firstframe](Report-generation-flags#ctv_firstframe) and [CTV_lastframe](Report-generation-flags#ctv_lastframe). Other CTV methods, like 35, might require the stimulus onset and offset values to be specified in measuerement list files.
+## Internally implemented CTVs
+
+When the flag [CTV_Method](Report-generation-flags#ctv_method) is set to be a number, VIEW uses an internal CTV. The list of internally implemented CTVs is available in the next section. Some CTV methods, like 22, may use further parameters like [CTV_firstframe](Report-generation-flags#ctv_firstframe) and [CTV_lastframe](Report-generation-flags#ctv_lastframe). Other CTV methods, like 35, might require the stimulus onset and offset values to be specified in measuerement list files.
+
+## Custom CTVs
+
+A custom CTV is expected to be in the form of a python function in a file on the filesystem. Here is a guide to creating it. The flag [CTV_Method](Report-generation-flags#ctv_method) must then be set to the name of the python function and the flag [CTV_MethodFile](Report-generation-flags#ctv_methodfile) to the path of the file containing the python function.
 
 # Which CTVs are currently available?
 
@@ -42,6 +49,3 @@ A - B, where<br>A=three-frame-average around the maximum response in an interval
 Average of the values from the third frame to the onset of the first stimulus. Can be useful to visualize and compare baseline values of signals.
 ### Illustration
 ![ctv0](uploads/7d994b562e32f158369d7b6ec9c60277/ctv0.png)
-
-# Can I specify a custom CTV method?
-Yes! Coming soon!
