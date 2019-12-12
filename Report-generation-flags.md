@@ -2,8 +2,8 @@
 | | | | |
 | --- | --- | --- | --- |
 |[CTV_scalebar](Report-generation-flags#ctv_scalebar) | [CTV_firstframe](Report-generation-flags#ctv_firstframe)| [CTV_lastframe](Report-generation-flags#ctv_lastframe)| [CTV_Method](Report-generation-flags#ctv_method)| 
-|[FilterSpaceFlag](Report-generation-flags#filterspaceflag)|[FilterSpaceSize](Report-generation-flags#filterspacesize) | [FilterTimeFlag](Report-generation-flags#filtertimeflag)|[FilterTimeSize](Report-generation-flags#filtertimesize)|
- |[scalemin](Report-generation-flags#scalemin) | [scalemax](Report-generation-flags#scalemax)|[RM_Radius](Report-generation-flags#rm_radius) |
+|[CTV_MethodFile](Report-generation-flags#ctv_methodfile)|[FilterSpaceFlag](Report-generation-flags#filterspaceflag)|[FilterSpaceSize](Report-generation-flags#filterspacesize) | [FilterTimeFlag](Report-generation-flags#filtertimeflag)|
+|[FilterTimeSize](Report-generation-flags#filtertimesize)|[scalemin](Report-generation-flags#scalemin) | [scalemax](Report-generation-flags#scalemax)|[RM_Radius](Report-generation-flags#rm_radius) |
 
 
 # CTV_scalebar
@@ -69,14 +69,33 @@ Specifies the method for curve-to-value conversion. See [here](Using-ctvs) for m
 
 ### What values can it take?
 
-A positive integer value, i.e., a value in {1, 2, 3, ..}
+A positive integer value , i.e., a value in {1, 2, 3, ..} or a string value. When it is an integer, an internal CTV method will be used. When it is a string, it specifies the name of the custom function to use. The flag [CTV_MethodFile](Report-generation-flags#ctv_methodfile) specifies the file in which to look for finding this function.
 
 
 ### Are values expected to be in specific units?
 No
 
 ### Special Notes
-None
+Related flag: [CTV_MethodFile](Report-generation-flags#ctv_methodfile)
+
+# CTV_MethodFile
+
+### What does it do?
+Specifies file which contains the custom CTV function specified in [CTV_Method](Report-generation-flags#ctv_method). Only used when [CTV_Method](Report-generation-flags#ctv_method) is a string.
+
+**Default value:** 'not set yet' (which is a not a valid filename)
+
+### What values can it take?
+
+A string value. Must point to a valid file on the file system.
+
+
+### Are values expected to be in specific units?
+No
+
+### Special Notes
+Related flag: [CTV_Method](Report-generation-flags#ctv_method)
+
 
 # FilterSpaceFlag
 
