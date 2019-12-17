@@ -15,7 +15,7 @@ Comma separated string enclosed in curved brackets. E.g.: ('Odour','OConc')
 No.
 
 ### Special Notes
-None
+The resulting label will be used as the default label when transferring data to ILTIS, for window titles for overviews created from the GUI and as movie and trace names when exported.
 
 # view_loadExp
 ### What does it do?
