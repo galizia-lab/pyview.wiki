@@ -1,8 +1,21 @@
 # List of Flags
 | | | | |
 | --- | --- | --- | --- |
-| [view_loadExp](Loading-data-flags#view_loadExp)||||
+| [view_labelColumns](Loading-data-flags#view_labelcolumns) | [view_loadExp](Loading-data-flags#view_loadExp)| |||
 
+
+# view_labelColumns
+### What does it do?
+Specified the columns of the measurement list that will be concatenated to the internal label of measurements in VIEW
+
+### What values can it take?
+Comma separated string enclosed in curved brackets. E.g.: ('Odour','OConc')
+
+### Are values expected to be in specific units?
+No.
+
+### Special Notes
+None
 
 # view_loadExp
 ### What does it do?
