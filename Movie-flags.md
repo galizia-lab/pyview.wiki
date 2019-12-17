@@ -261,7 +261,7 @@ Related flags: [mv_thresholdOn](Movie-flags#mv_thresholdon), [mv_upperThreshNega
 Specifies the kind of stimulus marking to include. Use:
  * 0 for no marking
  * 1 for a square filled with mv_bgColor
- * 2 for the text 'STIMULUS ON!' filled with mv_bgColor 
+ * 2 for a text containing odor and concentration filled with [mv_bgColor](#mv_bgcolor)
  * 3 for a red square.
 
 **Default value:** 0
