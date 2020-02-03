@@ -8,6 +8,8 @@
 ### What does it do?
 Specified the columns of the measurement list that will be concatenated to the internal label of measurements in VIEW
 
+**Default value:** ('Measu',)
+
 ### What values can it take?
 Comma separated string enclosed in curved brackets. E.g.: ('Odour','OConc')
 
@@ -20,6 +22,8 @@ The resulting label will be used as the default label when transferring data to 
 # view_loadExp
 ### What does it do?
 This flags indicates the setup and recording procedure of the measurement
+
+**Default value:** 3
 
 ### What values can it take?
 Integer indicating the setup used for acquiring data. Valid values are: 
