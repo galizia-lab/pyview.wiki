@@ -1,6 +1,10 @@
 This page provides a step-by-step guide to generating tapestries. To see how different flags affect the overviews created, please consult [this](/galizia/idl_python_translate/wikis/Overview-gallery) page
 
-**NOTE**: This workflow has the following pre-requirements: organization of raw datasets in the recommended folder structure([guide](/galizia/idl_python_translate/-/wikis/Data-organization-and-preparation#preparing-folder-structure-and-organizing-data)), creation of measurement lists for each dataset ([guide](/galizia/idl_python_translate/-/wikis/Creating-measurement-lists)) and creation of a YML file for the project ([guide](/galizia/idl_python_translate/-/wikis/Data-organization-and-preparation#creating-yml-files))
+### Pre-requirements
+
+1. Organization of raw datasets in the recommended folder structure([guide](/galizia/idl_python_translate/-/wikis/Data-organization-and-preparation#preparing-folder-structure-and-organizing-data))
+2. Creation of measurement lists for each dataset ([guide](/galizia/idl_python_translate/-/wikis/Creating-measurement-lists)) 
+3. Creation of a YML file for the project ([guide](/galizia/idl_python_translate/-/wikis/Data-organization-and-preparation#creating-yml-files))
 
 ### Step 1
 Load the measurements of your animal of interest into VIEW and then into ILTIS. Look at your responses in detail and choose a CTV to use and values for its parameters if any (see [here](Using-ctvs) for a guide).
