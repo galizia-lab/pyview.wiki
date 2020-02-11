@@ -1,0 +1,22 @@
+## Direct Load (no pre-requirements)
+### Step 1
+Choose your setup from the dropdown menu in the box "Choose your setup" in the tab "Direct load (no pre-requirements)"
+### Step 2
+[Optional] Choose a method for calculating signals from raw data ([more info](What-happens-during-signal-calculation%3F) about signal calculation)
+### Step 3 
+Choose raw data file(s) from the drop down menus. Note that for FURA recordings ("Till Photonics, Dual Wavelength (view_loadExp=4)"), you need to select both files for the data to load.
+### Step 4 
+The data should be loaded and shown in the Data manager table on the right half of VIEW-gui.
+
+## List load
+### Pre-requirements
+
+1. Organization of raw datasets in the recommended folder structure([guide](/galizia/idl_python_translate/-/wikis/Data-organization-and-preparation#preparing-folder-structure-and-organizing-data))
+2. Creation of measurement lists for each dataset ([guide](/galizia/idl_python_translate/-/wikis/Creating-measurement-lists)) 
+3. Creation of a YML file for the project ([guide](/galizia/idl_python_translate/-/wikis/Data-organization-and-preparation#creating-yml-files))
+
+### Step 1
+Choose the project YML file from the dropdown menu in the box "The YML file" in the tab "Load load (pre-requirements: .....)
+
+### Step 2
+Load one or measurement data from a measurement files by clicking on "Load from new list file".
