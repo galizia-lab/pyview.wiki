@@ -1,6 +1,11 @@
 This page provides a step by step procedure for exporting ROI traces (here called "GloDataMixes") for a list of animals. 
 
-**NOTE**: This workflow has the following pre-requirements: organization of raw datasets in the recommended folder structure([guide](/galizia/idl_python_translate/-/wikis/Data-organization-and-preparation#preparing-folder-structure-and-organizing-data)), creation of measurement lists for each dataset ([guide](/galizia/idl_python_translate/-/wikis/Creating-measurement-lists)) and creation of a YML file for the project ([guide](/galizia/idl_python_translate/-/wikis/Data-organization-and-preparation#creating-yml-files))
+### Pre-requirements
+
+1. Organization of raw datasets in the recommended folder structure([guide](/galizia/idl_python_translate/-/wikis/Data-organization-and-preparation#preparing-folder-structure-and-organizing-data))
+2. Creation of measurement lists for each dataset ([guide](/galizia/idl_python_translate/-/wikis/Creating-measurement-lists)) 
+3. Creation of a YML file for the project ([guide](/galizia/idl_python_translate/-/wikis/Data-organization-and-preparation#creating-yml-files))
+4. Saving ROI files, either one per animal or one per measurement
 
 ### Step 1:
 Load the measurements of your animal of interest into VIEW and then into ILTIS. Look at your responses in detail and create ROIs and save them using the menu "VIEW-Related". Note that you can save one set of ROIs for all measurements of an animal, or different ROIs for different measurements.
