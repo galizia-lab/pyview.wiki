@@ -17,7 +17,8 @@ Please consult [this](Installation-and-updating) page.
 2. Exporting traces based on saved ROIs for all measurements of one or more animals ([guide](Guide-to-exporting-traces))
 3. Creating tapestries ([guide](Guide-to-creating-tapestries))
 
-
+# User Manual
+[Here](User-manual) is a collection of pages and resources about using VIEW.
 
 
 
