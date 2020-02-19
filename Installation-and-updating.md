@@ -13,7 +13,7 @@
 7. Now you are ready to install VIEW!
 
 # Installation
-Installing VIEW consists of installing tillvisionio, ILTIS and VIEW, necessarily in that order.
+**IMPORTANT**: Please install tillvisionio first, ILTIS next and VIEW last.
 
 ## Installing tillvisionio
 1. Open a terminal/Powershell.
