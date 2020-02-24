@@ -1,6 +1,6 @@
 A tapestry configuration file is a [YAML](https://en.wikipedia.org/wiki/YAML) file with a specific format. Here is an example:
 ```
-# row name can be arbitary
+# row name can be arbitrary
 # entries 'animal' and 'measus' mandatory for the first row
 row1:
 
