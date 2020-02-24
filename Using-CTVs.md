@@ -3,9 +3,14 @@
 - [For what are CTVs used in VIEW?](#for-what-are-ctvs-used-in-view)
 - [How do I specify the CTV that VIEW should use?](#how-do-i-specify-the-ctv-that-view-should-use)
 - [Which CTVs are currently available?](#which-ctvs-are-currently-available)
+  - [CTV_Method=0](#ctv_method-0)
   - [CTV_Method=22](#ctv_method-22)
   - [CTV_Method=35](#ctv_method-35)
-  - [CTV_Method=0](#ctv_method-0)
+  - [CTV_Method=300](#ctv_method-300)
+  - [CTV_Method=301](#ctv_method-301)
+  - [CTV_Method=302](#ctv_method-302)
+  - [CTV_Method=303](#ctv_method-303)
+
 - [Can I specify a custom CTV method?](#can-i-specify-a-custom-ctv-method)
 
 
@@ -29,6 +34,9 @@ When the flag [CTV_Method](Report-generation-flags#ctv_method) is set to be a nu
 A custom CTV is expected to be in the form of a python function in a file on the filesystem. Here is a guide to creating it. The flag [CTV_Method](Report-generation-flags#ctv_method) must then be set to the name of the python function and the flag [CTV_MethodFile](Report-generation-flags#ctv_methodfile) to the path of the file containing the python function.
 
 # Which CTVs are currently available?
+## [CTV_Method](Report-generation-flags#ctv_method) = 0
+### Definition
+This is an alias for [CTV_Method = 303](#ctv_method-303)
 
 ## [CTV_Method](Report-generation-flags#ctv_method) = 22
 ### Definition
@@ -44,8 +52,20 @@ A - B, where<br>A=three-frame-average around the maximum response in an interval
 ![ctv35_1](uploads/1b2019952e3222757e77d24c34385a38/ctv35_1.png)
 ![ctv35_2](uploads/321458459530efb9289507447de604ae/ctv35_2.png)
 
-## [CTV_Method](Report-generation-flags#ctv_method) = 0
+## [CTV_Method](Report-generation-flags#ctv_method) = 300
+### Definition
+Average of all frames (useful for simulated photographs)
+
+## [CTV_Method](Report-generation-flags#ctv_method) = 301
+### Definition
+Average of frames 5 to 10, which is generally before stimulus onset. Useful for morphological views.
+
+## [CTV_Method](Report-generation-flags#ctv_method) = 302
+### Definition
+Average of frames between flags values <first_frame> and <last_frame>. One possible use: calculate morphological image by specifying manually the range of frames to average.
+
+## [CTV_Method](Report-generation-flags#ctv_method) = 303
 ### Definition
 Average of the values from the third frame to the onset of the first stimulus. Can be useful to visualize and compare baseline values of signals.
 ### Illustration
-![ctv0](uploads/7d994b562e32f158369d7b6ec9c60277/ctv0.png)
+![ctv0](uploads/88e871ca993f72dd8af7950194ace55c/ctv0.png)
