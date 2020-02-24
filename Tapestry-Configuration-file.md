@@ -12,7 +12,7 @@ row1:
 
   # flags to be set before creating overviews
   flags:
-    CTV_method: 22
+    CTV_Method: 22
     CTV_firstframe: 25
     CTV_lastframe: 30
     SO_individualScale: 2
