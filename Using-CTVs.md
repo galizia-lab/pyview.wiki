@@ -66,6 +66,6 @@ Average of frames between flags values <first_frame> and <last_frame>. One possi
 
 ## [CTV_Method](Report-generation-flags#ctv_method) = 303
 ### Definition
-Average of the values from the third frame to the onset of the first stimulus. Can be useful to visualize and compare baseline values of signals.
+Average of background frames, calculated using first stimulus onset and the flags LE_StartBackground and LE_PrestimEndBackground. Can be useful to visualize and compare baseline values of signals.
 ### Illustration
 ![ctv0](uploads/88e871ca993f72dd8af7950194ace55c/ctv0.png)
