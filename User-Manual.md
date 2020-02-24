@@ -3,7 +3,7 @@
 * [Guide to exporting movies](Guide-to-exporting-movies)
 * [Guide to exporting traces](Guide-to-exporting-traces)
 * [Guide to creating tapestries](Guide-to-creating-tapestries)
-* [FAQs about viewing tapestries](Tips-for-viewing-tapestries)
+* [FAQs about viewing tapestries](FAQs-about-viewing-tapestries)
 * [Output directory structure](Output-structure)
 * [Using CTVs](Using-ctvs)
 * [Creating a custom CTV](Creating-a-custom-ctv)
