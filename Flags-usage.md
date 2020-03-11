@@ -18,7 +18,7 @@ Developmental versions might have minor changes in what the flags do. Please con
 | | | | |
 | --- | --- | --- | --- |
 |[MotherOfAllFolders](Paths-flags#Motherofallfolders)|[STG_Datapath](Paths-flags#stg_datapath)|[STG_OdorInfoPath](Paths-flags#stg_odorinfopath)|[STG_OdormaskPath](Paths-flags#stg_odormaskpath)|
-|[STG_OdorReportPath](Paths-flags#stg_odorreportpath) | | | |
+|[STG_OdorReportPath](Paths-flags#stg_odorreportpath) |[STG_MoveCorrPath](Paths-flags#stg_movecorrpath) | | |
 ## Report Generation Flags
 | | | | |
 | --- | --- | --- | --- |
