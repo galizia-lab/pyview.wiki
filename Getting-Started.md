@@ -13,6 +13,8 @@ Please consult [this](Installation-and-updating) page.
 
 # Example workflows with VIEW-off
 **NOTE**: All these workflows require raw datasets to be organized in the recommended folder structure([guide](Data-organization-and-preparation#preparing-folder-structure-and-organizing-data)), measurement lists be created for each dataset ([guide](Creating-measurement-lists)) and a YML file created for the project ([guide](Data-organization-and-preparation#creating-yml-files))
+
+1. Applying different kinds of movement correction to all measurement of one or more animal, comparing the results and deciding on the one to use ([guide](Guide-to-using-the-movement-correction-module))
 1. Exporting movies for all measurements of one or more animals ([guide](Guide-to-exporting-movies))
 2. Exporting traces based on saved ROIs for all measurements of one or more animals ([guide](Guide-to-exporting-traces))
 3. Creating tapestries ([guide](Guide-to-creating-tapestries))
