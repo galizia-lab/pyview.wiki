@@ -1,7 +1,7 @@
 # List of Flags
 | | | | |
 | --- | --- | --- | --- |
-|[view_CalcMethod](Signal-calculation-Flags#view_calcmethod)||||
+|[view_CalcMethod](Signal-calculation-Flags#view_calcmethod)|[LE_StartBackground](#le_startbackground)|[LE_PrestimEndBackground](#le_prestimendbackground)||
 
 
 # view_CalcMethod
@@ -40,19 +40,6 @@ No.
 ### Special Notes
 None
 
-# LE_PrestimEndBackground
-### What does it do?
-This flags indicates the number of frames between the end of "background" frames and stimulus onset. This flag along with LE_StartBackground and onset of first stimulus defines the range of frames to consider as background and used many purposes including the calculation of background flourescence (as in F of deltaF/F).
-
-### What values can it take?
-Integer values.
-
-### Are values expected to be in specific units?
-Number of frames
-
-### Special Notes
-Related flag: LE_StartBackground
-
 # LE_StartBackground
 ### What does it do?
 This flag indicates the number of frames to exclude from the beginning of a measurement when calculating background. This flag along with LE_PrestimEndBackground and onset of first stimulus defines the range of frames to consider as background. These "background" frames are used for many purposes including the calculation of background fluorescence (as in F of deltaF/F).
@@ -64,9 +51,11 @@ Integer values.
 Number of frames
 
 ### Special Notes
-Related flag: LE_StartBackground
+Related flag: [LE_PrestimEndBackground](#le_prestimendbackground)
+
+# LE_PrestimEndBackground
 ### What does it do?
-This flags indicates the number of frames between the end of "background" frames and stimulus onset. This flag along with LE_StartBackground and onset of first stimulus defines the range of frames to consider as background. These "background" frames are used for many purposes including the calculation of background fluorescence (as in F of deltaF/F).
+This flags indicates the number of frames between the end of "background" frames and stimulus onset. This flag along with LE_StartBackground and onset of first stimulus defines the range of frames to consider as background and used many purposes including the calculation of background flourescence (as in F of deltaF/F).
 
 ### What values can it take?
 Integer values.
@@ -75,4 +64,4 @@ Integer values.
 Number of frames
 
 ### Special Notes
-Related flag: LE_PrestimEndBackground
+Related flag: [LE_StartBackground](#le_startbackground)
