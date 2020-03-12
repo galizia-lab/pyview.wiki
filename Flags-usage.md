@@ -13,7 +13,7 @@ Developmental versions might have minor changes in what the flags do. Please con
 ## Calculating Signals: 
 | | | | |
 | --- | --- | --- | --- |
-|[view_CalcMethod](Signal-calculation-Flags#view_calcmethod)||||
+|[view_CalcMethod](Signal-calculation-Flags#view_calcmethod)|[LE_StartBackground](Signal-calculation-Flags#le_startbackground)|[LE_PrestimEndBackground](Signal-calculation-Flags#le_prestimendbackground)||
 ## Paths
 | | | | |
 | --- | --- | --- | --- |
