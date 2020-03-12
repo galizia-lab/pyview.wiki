@@ -8,10 +8,10 @@ The flag `view_CalcMethod` defines how signals are calculated from the raw data,
 * '5xyy': family of methods to calculate corrected raw data, which includes a filter correcting for lateral light scattering (spatial extent of yy µm), and a bleach and/or noise correction option (x). Use 56yy to enable bleach correction and 59yy to disable bleach correction.
 
 ## Flags affecting calculation of signals
-### LE_StartBackground
+### [LE_StartBackground](Signal-calculation-Flags#le_startbackground)
 This flag specifies the frame number at the beginning of the interval used for calculating baseline Fluorescence.
 
-### LE_PrestimEndBackground
+### [LE_PrestimEndBackground](Signal-calculation-Flags#le_prestimendbackground)
 This flag specifies the number of frames between the end of the interval for calculating baseline Fluorescence and the onset of the first stimulus application.
 
 ### VIEW_ScatterLightFactor
