@@ -8,6 +8,8 @@
 ### What does it do?
 This flags indicates the procedure VIEW uses to apply corrections (bleach/shift/movement corrections) to raw data and to calculate signals (E.g.: delta F/F or FURA ratio).
 
+**Default:** 3900
+
 ### What values can it take?
 Integer values.
 
@@ -37,3 +39,40 @@ No.
 
 ### Special Notes
 None
+
+# LE_PrestimEndBackground
+### What does it do?
+This flags indicates the number of frames between the end of "background" frames and stimulus onset. This flag along with LE_StartBackground and onset of first stimulus defines the range of frames to consider as background and used many purposes including the calculation of background flourescence (as in F of deltaF/F).
+
+### What values can it take?
+Integer values.
+
+### Are values expected to be in specific units?
+Number of frames
+
+### Special Notes
+Related flag: LE_StartBackground
+
+# LE_StartBackground
+### What does it do?
+This flag indicates the number of frames to exclude from the beginning of a measurement when calculating background. This flag along with LE_PrestimEndBackground and onset of first stimulus defines the range of frames to consider as background. These "background" frames are used for many purposes including the calculation of background fluorescence (as in F of deltaF/F).
+
+### What values can it take?
+Integer values.
+
+### Are values expected to be in specific units?
+Number of frames
+
+### Special Notes
+Related flag: LE_StartBackground
+### What does it do?
+This flags indicates the number of frames between the end of "background" frames and stimulus onset. This flag along with LE_StartBackground and onset of first stimulus defines the range of frames to consider as background. These "background" frames are used for many purposes including the calculation of background fluorescence (as in F of deltaF/F).
+
+### What values can it take?
+Integer values.
+
+### Are values expected to be in specific units?
+Number of frames
+
+### Special Notes
+Related flag: LE_PrestimEndBackground
