@@ -48,35 +48,63 @@ exp2: # possibly different plugins and plugin params
 ```
 
 # Running movement correction experiments
-Use [this](https://git.uni-konstanz.de/galizia/idl_python_translate/blob/master/VIEWtemplates/run_move_corr_experiments_template.py) script to run movement correction experiments. Two things need to be specified:
-1. the project YAML file
-2. list of animals that require movement correction.
-Each animal in the list above must have a movement-correction-configuration-file in the "MoveCorr" folder.
+Use [this](https://git.uni-konstanz.de/galizia/idl_python_translate/blob/master/VIEWtemplates/run_move_corr_experiments_template.py) script to run movement correction experiments. The steps are:
+1. Make sure you have created a movement-correction-configuration-file for each animal that needs movement correction in the "MoveCorr" folder.
+2. Copy/download this file to your "Progs" folder and remove the suffix "template" from the filename.
+3. Open the file in a text editor.
+4. Specify the path to your project YAML file in the variable "yml_file".
+5. Specify the list of animals that require movement correction in the variable "animals".
+6. Open a terminal/Anaconda Powershell and activate the environment created for view (Step 4 [here](Installation-and-updating#pre-installation)).
+7. Run the script. You can drag and drop the script from your file explorer to the terminal/powershell to get its full path.
+
+```
+python <full path of the script>
+```
 
 # Examining the results of movement correction experiments
 The script above creates one folder per animal in the "MoveCorr" folder and within each of these, a folder called "Reports" to store the results of movement correction experiments. The following is the recommended order of examining these results.
 
 ## Shift Correction Report
-This is a tapestry-style HTML, is named "shift_corr_report.html" and is created in the "Reports" folder for each animal. If an animal has N measurements, and M experiments were specified for this animal in its movement-correction-configuration-file, then this report is a tabular arrangement of images/plots with (N+2) rows and (M+2) columns. Here is a guide to help you understand this report:
-# Empty panels:
+This is a [tapestry](Glossary#tapestry)-style HTML, is named "shift_corr_report.html" and is created in the "Reports" folder for each animal. If an animal has N measurements, and M experiments were specified for this animal in its movement-correction-configuration-file, then this report is a tabular arrangement of images/plots with **(N+2) rows** and **(M+2) columns**. Here is a guide to help you understand this report:
+### Empty panels:
 * The first two panels of the first column are empty by design.
 * The first panel of the last column is empty by design.
-# Images vs plots
+### Images
 * All columns except the last column contain images.
-* Images have labels below them, containing several tags separated by underscores.
-* The last tag can be "Original" in which case the image is derived from original measurement data. Else the tag indicates the experiement
-# The Last column
+* The method by which the image was calculated is indicated on the bottom to the right of the image.
+* The data from which an image was calculated is encoded in the label below the image. This label contains several tags separated by underscores.
+* All tags except the last one contain metadata about the measurement: animal, measu and any other metadata specified in the flag [view_labelColumns](Loading-data-flags#view_labelcolumns).
+* The last tag is either "Original" or the name of an experiment. This indicates the data from which the image was derived.
+* Note that the first column contains images from original data. Columns other than the first and last column each contain images calculated from data resulting from the application of **shift correction** as specified by an experiment.
+### Plots
 * Non-empty panels in the last column contain plots. The quantity on the Y axis in the correlation/similarity of a frame with the mean image across all frames of the measurement in question. A dip in this plot indicates a movement artifact.
 * The plot on the second row of the last column has "Measu" on the X axis. For this plot, correlation is calculated using background images of the measurements. Hence, this plot can be used to judge the strength of movement artifacts between measurements.
-* The plot on all other rows of the last column has "Frame number" on the X axis. Hence, this plot can be used to judge the strength of movement artifacts within each measurement.
-# The first row
+* Plots on all other rows of the last column has "Frame number" on the X axis. Hence, this plot can be used to judge the strength of movement artifacts within each measurement.
+* Plots in row three onwards can be used to understand the effect of shift correction on frame-wise correlation. This is relevant in relation to similar plots in Shift+Movement Correction reports.
+### The first row
 * The first row contains the initial template used for shift correction. 
-* This is presented here as it is automatically chosen and can strongly affect shift correction. * The initial template is chosen to be the background image of the measurement with highest average correlation, when calculated across frames within one measurement.
-# The second row
+* This is presented here as it is automatically chosen and can strongly affect shift correction.
+* The initial template is chosen to be the background image of the measurement with highest average correlation, when calculated across frames within one measurement.
+### The second row
 * The second row contains the final template of the shift-correction process for each movement-correction experiment 
 * This is presented here as it will be used as the initial template for movement-correction that follows shift-correction.
-# The first column
-* This column contains the background image calculated from the raw data of each measurement
-* Comparing across rows gives a visual assessment of movement artifacts across measurements, which is also reflected in the plot in the second row, last column.
-# The rest of the columns
-* One column per experiment
+
+## Shift+Movement Correction Report
+This is a [tapestry](Glossary#tapestry)-style HTML, is named "shift_move_corr_report.html" and is created in the "Reports" folder for each animal. If an animal has N measurements, and M experiments were specified for this animal in its movement-correction-configuration-file, then this report is a tabular arrangement of images/plots with **(N+1) rows** and **(M+2) columns**. Here is a guide to help you understand this report:
+### Empty panels:
+* The first and last panels of the first column are empty by design.
+### Images
+* All columns except the last column contain images.
+* The method by which the image was calculated is indicated on the bottom to the right of the image.
+* The data from which an image was calculated is encoded in the label below the image. This label contains several tags separated by underscores.
+* All tags except the last one contain metadata about the measurement: animal, measu and any other metadata specified in the flag [view_labelColumns](Loading-data-flags#view_labelcolumns).
+* The last tag is either "Original" or the name of an experiment. This indicates the data from which the image was derived.
+* Note that the first column contains images from original data. Columns other than the first and last column each contain images calculated from data resulting from the application of **shift and movement correction** as specified by an experiment.
+* More crisp the image is, i.e., more sharp the borders between brightly lit spots and dark areas are, weaker is the movement artifact present. This should also be reflected in the plots in the last column.
+### Plots
+* Non-empty panels in the last column contain plots. The quantity on the Y axis in the correlation/similarity of a frame with the mean image across all frames of the measurement in question. A dip in this plot indicates a movement artifact.
+* These plots can be used to judge the strength of movement artifacts within each measurement and the extent to which they are corrected by each experiment.
+### The first row
+* The first row contains initial templates used for movement correction.
+* They are also the final template of shift correction.
+* They have a strong effect on the output of movement correction.
