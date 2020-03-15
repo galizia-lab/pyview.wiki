@@ -1,6 +1,6 @@
 * [What happens during signal calculation?](What-happens-during-signal-calculation%3F)
 * [Specifying stimulus on off times](Specifying-stimulus-on-off-times)
-* [Usage guide for movement correction](Guide-to-using-the-movement-correction-module)
+* [Usage guide for movement correction](Guide-to-movement-correction)
 * [Guide to exporting movies](Guide-to-exporting-movies)
 * [Guide to exporting traces](Guide-to-exporting-traces)
 * [Guide to creating tapestries](Guide-to-creating-tapestries)
