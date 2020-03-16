@@ -1,4 +1,18 @@
-**Word to the wise**: In case some terms/jargons are not clear, please refer to the [glossary](Glossary)
+**Word to the wise**: In case some terms/jargon are not clear, please refer to the [glossary](Glossary)
+
+# In Short
+1. Prepare:
+  - Check data for movement correction
+  - Create folder for movement correction related files
+  - Configure background flags
+2. Create configuration files for movement correction experiments
+3. Run the movement correction experiments
+4. Examine results of movement correction experiments
+  - Examine Shift correction report
+  - Examine Shift+Movement correction report
+  - Examine Crispness scores
+  - Jointly load and examine data before and after correction
+5. Decide on the best movement correction parameters and finalize them
 
 # Preparation
 
@@ -15,7 +29,7 @@ Shift correction tries to correct movements between measurements and does this u
 
 If stimuli are specified for the animals in question in the measurement list, then make sure that the flags [LE_StartBackground](Signal-calculation-Flags#le_startbackground) and [LE_PrestimEndBackground](Signal-calculation-Flags#le_prestimendbackground) are properly set.
 
-# Creating the configuration file for movement correction experiments
+# Creating configuration files for movement correction experiments
 For each animal that requires movement correction create a movement-correction configuration file with the name "<animal_tag>.yml" in the "MoveCorr" folder created in Step 2. Here is a template for the configuration and explanation follows after the template.
 
 ```
