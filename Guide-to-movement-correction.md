@@ -2,16 +2,16 @@
 
 # In Short
 1. Prepare:
-  - Check data for movement correction
-  - Create folder for movement correction related files
-  - Configure background flags
+   1. Check data for movement correction
+   2. Create folder for movement correction related files
+   3. Configure background flags
 2. Create configuration files for movement correction experiments
 3. Run the movement correction experiments
 4. Examine results of movement correction experiments
-  - Examine Shift correction report
-  - Examine Shift+Movement correction report
-  - Examine Crispness scores
-  - Jointly load and examine data before and after correction
+   1. Examine Shift correction report
+   2. Examine Shift+Movement correction report
+   3. Examine Crispness scores
+   4. Jointly load and examine data before and after correction
 5. Decide on the best movement correction parameters and finalize them
 
 # Preparation
