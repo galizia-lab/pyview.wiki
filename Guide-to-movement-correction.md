@@ -12,7 +12,7 @@
    2. [Examine Shift+Movement correction report](#shiftmovement-correction-report)
    3. [Examine Crispness scores](#crispness-scores)
    4. [Jointly load and examine data before and after correction](#load-data-and-compare-data-before-and-after-movement-correction)
-5. Decide on the best movement correction parameters and finalize them
+5. [Decide on the best movement correction parameters and finalize them](#decide-on-the-parameters-to-use-and-finalize-movement-correction)
 
 # Preparation
 
@@ -131,3 +131,16 @@ Running movement correction experiments also creates a measurement list file in 
 1. Select the project YAML file that was specified when running movement correction experiments
 2. Select the newly created measurement list in the "Reports" folder and select data based on the column "Label". Original data have labels as in the original measurement list file, while shift and shift+move corrected data have suffixes indicating the extent of correction and the experiment name.
 3. [Transfer data to ILTIS](GUI-guides#transferring-data-to-iltis) for detailed inspection and comparison.
+
+# Decide on the parameters to use and finalize movement correction
+If the results of none of the experiments are acceptable, choose a new sets of parameters and run more experiments. If an experiment/set of parameters can be deemed to be the most satisfactory among all experiments, movement correction can be finalized as follows:
+1. For each animal, open the movement-correction-configuration-file in a text editor and enter the name of the most satisfactory experiment next to the key "to_use: ".
+2. Copy [this](https://git.uni-konstanz.de/galizia/idl_python_translate/blob/master/VIEWtemplates/run_move_corr_experiments_template.py) template file to your "Progs" folder, remove "template" from the name.
+3. Enter the YAML file used when running movement correction experiments in the variable "yml_file".
+4. Enter the tags of all animals that you want to finalize in the variable "animals". Make sure that Step 1 above has been done for all these animals.
+5. Open a terminal/Anaconda Powershell and activate the environment created for view (Step 4 [here](Installation-and-updating#pre-installation)).
+6. Run the script. You can drag and drop the script from your file explorer to the terminal/powershell to get its full path.
+
+```
+python <full path of the script>
+```
