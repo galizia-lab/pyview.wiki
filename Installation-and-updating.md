@@ -1,3 +1,10 @@
+# In Short
+1. [Prepare your computer for installing VIEW](#pre-installation)
+2. [Install core dependencies of VIEW](#installing-core-dependicies)
+3. [Optional] [Install plugins](#installing-plugins)
+4. [Install VIEW](#installing-view)
+5. You're done!
+
 # Pre-Installation
 1. Check if git is installed on your system by opening a terminal/Powershell and typing in "git --version". Otherwise, install it from [here](https://git-scm.com/downloads) (**Note On Windows**: When install Git for windows, in the dialog "Adjusting your PATH environment", choose "Git from command line and also from 3rd-party software)
 2. Make sure ssh is installed by opening a terminal/Powershell and typing in "ssh --version". Else install it. [Windows How-to](https://www.howtogeek.com/336775/how-to-enable-and-use-windows-10s-built-in-ssh-commands/), [Linux How-to](https://www.tecmint.com/install-openssh-server-in-linux/). Should be preinstalled on MAC.
@@ -12,8 +19,25 @@
 
 7. Now you are ready to install VIEW!
 
-# Installation
-**IMPORTANT**: Please install tillvisionio first, ILTIS next and VIEW last.
+# Installing core dependencies
+1. [Install CaImAn](#installing-caiman)
+1. [Install tilvisionio](#installing-tillvision-io)
+2. [Install ILTIS](#installing-iltis)
+
+## Installing CaImAn
+### With Conda
+1. Open a terminal/Powershell.
+2. Activate the environment created [above](#pre-installation), for example using `conda activate <environment name>`
+3. Install CaImAn using `conda install -c conda-forge caiman`
+
+### Without Conda
+1. Open a terminal/Powershell.
+2. Activate the environment created [above](#pre-installation), for example using `pipenv shell`
+3. Navigate to the folder containing code repositories, that was created [above](#pre-installation) `cd <path/to/folder>`
+4. Clone CaImAn source code from GitHub `git clone https://github.com/flatironinstitute/CaImAn`
+5. Install dependencies of CaImAn `pip install -r CaImAn/requirements_gpu.txt`
+6. Install CaImAn `pip install ./CaImAn/`
+
 
 ## Installing tillvisionio
 1. Open a terminal/Powershell.
@@ -27,7 +51,10 @@
 ## Installing ILTIS
 Do the same procedure as above, instead this time navigating into the folder containing the source code of ILTIS (iltis-pyqt5)
 
-## Installing VIEW
+# Installing plugins
+Currently no plugins are supported by VIEW
+
+# Installing VIEW
 Do the same procedure as above, instead this time navigating into the folder containing the source code of VIEW (idl_python_translate)
 
 
