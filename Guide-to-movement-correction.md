@@ -148,4 +148,4 @@ python <full path of the script>
 ## What happens during finalization?
 Finalization step does the following:
 1. Creates a new folder called "Corrected Data" next to your "Reports" folder and copies all movement-corrected files into this folder.
-2. Backs up old measurement list file. Adds measurements representing movement-corrected data to the original measurement list file. Entries in the column "Analyze" are set to 2 for original uncorrected data and to 3 for movement-corrected data.
+2. Backs up old measurement list file. Adds measurements representing movement-corrected data to the original measurement list file with modified labels. Entries in the column "Analyze" are set to 2 for original uncorrected data and to 3 for movement-corrected data.
