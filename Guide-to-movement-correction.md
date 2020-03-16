@@ -1,17 +1,17 @@
 **Word to the wise**: In case some terms/jargon are not clear, please refer to the [glossary](Glossary)
 
 # In Short
-1. Prepare:
-   1. Check data for movement correction
-   2. Create folder for movement correction related files
-   3. Configure background flags
-2. Create configuration files for movement correction experiments
-3. Run the movement correction experiments
-4. Examine results of movement correction experiments
-   1. Examine Shift correction report
-   2. Examine Shift+Movement correction report
-   3. Examine Crispness scores
-   4. Jointly load and examine data before and after correction
+1. [Prepare](#preparation):
+   1. [Check data for movement correction](#step-1-check-data-for-movement-artifacts)
+   2. [Create folder for movement correction related files](#step-2-create-folder-for-movement-correction-related-files)
+   3. [Configure background flags](#step-3-configure-background-flags)
+2. [Create configuration files for movement correction experiments](#creating-configuration-files-for-movement-correction-experiments)
+3. [Run movement correction experiments](#running-movement-correction-experiments)
+4. [Examine results of movement correction experiments](#examining-the-results-of-movement-correction-experiments)
+   1. [Examine Shift correction report](#shift-correction-report)
+   2. [Examine Shift+Movement correction report](#shiftmovement-correction-report)
+   3. [Examine Crispness scores](#crispness-scores)
+   4. [Jointly load and examine data before and after correction](#load-data-and-compare-data-before-and-after-movement-correction)
 5. Decide on the best movement correction parameters and finalize them
 
 # Preparation
@@ -122,3 +122,12 @@ This is a [tapestry](Glossary#tapestry)-style HTML, is named "shift_move_corr_re
 * The first row contains initial templates used for movement correction.
 * They are also the final template of shift correction.
 * They have a strong effect on the output of movement correction.
+
+## Crispness scores
+Running movement correction experiments also creates a table of crispness scores in the "Reports" folder, which can be used to compare the performance for experiments. Crispness, or the sharpness of borders between brightly lit spots and surrounding dark areas, can be qualitatively assessed by visually inspecting mean images in Shift and Shift+Move Reports. This is quantified using a Crispness metric (see "Crispness and focus measures" [here](https://doi.org/10.101/j.jneumeth.2017.07.031)).
+
+## Load data and compare data before and after movement correction
+Running movement correction experiments also creates a measurement list file in the "Reports" folder. This file has the same file name as the original measurement list file for the animal in question. It can be used to jointly load original data as well and as movement corrected data into VIEW:
+1. Select the project YAML file that was specified when running movement correction experiments
+2. Select the newly created measurement list in the "Reports" folder and select data based on the column "Label". Original data have labels as in the original measurement list file, while shift and shift+move corrected data have suffixes indicating the extent of correction and the experiment name.
+3. [Transfer data to ILTIS](GUI-guides#transferring-data-to-iltis) for detailed inspection and comparison.
