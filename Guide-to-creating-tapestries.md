@@ -13,7 +13,7 @@ Load the measurements of your animal of interest into VIEW and then into ILTIS. 
 Create a tapestry configuration file ([guide](Tapestry-Configuration-file)). Give the tapestry configuration file a unique name with the extension ".yml".
 
 ### Step 3
-Copy/download [this](https://git.uni-konstanz.de/galizia/idl_python_translate/blob/master/VIEWtemplates/create_tapestry_template.py) template to your "Progs" folder (see [here](/galizia/idl_python_translate/wikis/Recommended-folder-structure) for more info) and rename it to remove the "template" part of it's filename. Note that the template file is available as part of the source code you have downloaded while [installing/updating](/galizia/idl_python_translate/wikis/Installation-and-updating).
+A templated script for creating tapestries is available at "VIEWTemplates/create_tapestry_template.py" of the repository. Copy/download this template to your "Progs" folder (see [here](/galizia/idl_python_translate/wikis/Recommended-folder-structure) for more info) and rename it to remove the "template" part of it's filename. Note that the template file is available as part of the source code you have downloaded while [installing/updating](/galizia/idl_python_translate/wikis/Installation-and-updating).
 
 ### Step 4
 Open the file in a text editor and edit it as indicated:
