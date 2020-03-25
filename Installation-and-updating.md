@@ -13,9 +13,9 @@
 2. Create a folder for organizing the source code of VIEW and projects on which it depends.
 3. Open a terminal/Powershell and navigate into the newly created folder and clone source code for VIEW, iltis and pyqt5 from this server:
 
-* VIEW: `git clone git@git.uni-konstanz.de:galizia/idl_python_translate.git`
-* Tillvision: `git clone git@git.uni-konstanz.de:ajayrama.kumaraswamy/tillvisionio.git`
-* ILTIS: `git clone git@git.uni-konstanz.de:ajayrama.kumaraswamy/iltis-pyqt5.git`
+* VIEW: `git clone git@gitlab.inf.uni-konstanz.de:ag-galizia/view.git`
+* Tillvision: `git clone git@gitlab.inf.uni-konstanz.de:ag-galizia/tillvisionio.git`
+* ILTIS: `git clone git@gitlab.inf.uni-konstanz.de:ag-galizia/iltis.git`
 
 7. Now you are ready to install VIEW!
 
@@ -63,7 +63,7 @@ VIEW is being developed together with ILTIS and tillvisionio. Hence it is highly
 
 ## Updating ILTIS 
 1. Activate the environment created [above](#pre-installation), for example using `conda activate <environment name>` or `pipenv shell`
-2. Navigate into the folder containing the source code of iltis. `cd <into the folder containing the iltis-pyqt5 repository>`. Check that this folder contains the file `setup.py`.
+2. Navigate into the folder containing the source code of iltis. `cd <into the folder containing  iltis repository>`. Check that this folder contains the file `setup.py`.
 3. Checkout your master branch. `git checkout master`. This is required for the next step.
 4. Update your repository to changes from remote:
 `git pull origin master --tags`. If the output of this command is "Already up to date", no updates are available and you can skip the remaining steps.
@@ -77,4 +77,4 @@ VIEW is being developed together with ILTIS and tillvisionio. Hence it is highly
 Repeat the same steps as for [updating ILTIS](#updating-iltis) above but by navgating into the folder "tillvisionio".
 
 ## Updating VIEW
-Repeat the same steps as for [updating ILTIS](#updating-iltis) above but by navgating into the folder "idl_python_translate".
+Repeat the same steps as for [updating ILTIS](#updating-iltis) above but by navgating into the folder "view".
