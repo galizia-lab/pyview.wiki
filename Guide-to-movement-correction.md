@@ -62,9 +62,8 @@ exp2: # possibly different plugins and plugin params
 ```
 
 # Running movement correction experiments
-Use [this](https://git.uni-konstanz.de/galizia/idl_python_translate/blob/master/VIEWtemplates/run_move_corr_experiments_template.py) script to run movement correction experiments. The steps are:
 1. Make sure you have created a movement-correction-configuration-file for each animal that needs movement correction in the "MoveCorr" folder.
-2. Copy/download this file to your "Progs" folder and remove the suffix "template" from the filename.
+2. A templated script for running movement correction experiments is available at "VIEWTemplates/run_move_corr_experiments_template.py" of the repository. Copy/download this file to your "Progs" folder and remove the suffix "template" from the filename.
 3. Open the file in a text editor.
 4. Specify the path to your project YAML file in the variable "yml_file".
 5. Specify the list of animals that require movement correction in the variable "animals".
@@ -135,7 +134,7 @@ Running movement correction experiments also creates a measurement list file in 
 # Decide on the parameters to use and finalize movement correction
 If the results of none of the experiments are acceptable, choose a new sets of parameters and run more experiments. If an experiment/set of parameters can be deemed to be the most satisfactory among all experiments, movement correction can be finalized as follows:
 1. For each animal, open the movement-correction-configuration-file in a text editor and enter the name of the most satisfactory experiment next to the key "to_use: ".
-2. Copy [this](https://git.uni-konstanz.de/galizia/idl_python_translate/blob/master/VIEWtemplates/run_move_corr_experiments_template.py) template file to your "Progs" folder, remove "template" from the name.
+2. A templated script for finalizing movement correction parameters is available at "VIEWTemplates/finalize_move_corr_template.py" of the repository. Copy this template file to your "Progs" folder, remove "template" from the name.
 3. Enter the YAML file used when running movement correction experiments in the variable "yml_file".
 4. Enter the tags of all animals that you want to finalize in the variable "animals". Make sure that Step 1 above has been done for all these animals.
 5. Open a terminal/Anaconda Powershell and activate the environment created for view (Step 4 [here](Installation-and-updating#pre-installation)).
