@@ -12,7 +12,7 @@ Load the measurements of your animal of interest into VIEW and then into ILTIS. 
 
 ### Step 2:
 
-Copy/download [this](https://git.uni-konstanz.de/galizia/idl_python_translate/blob/master/VIEWtemplates/export_traces_template.py) template to your "Progs" folder (see [here](/galizia/idl_python_translate/wikis/Recommended-folder-structure) for more info) and rename it to remove the "template" part of it's filename. Note that the template file is available as part of the source code you have downloaded while [installing/updating](/galizia/idl_python_translate/wikis/Installation-and-updating).
+A templated script for exporting traces is available at "VIEWTemplates/export_traces_template.py" of the repository. Copy/download this template to your "Progs" folder (see [here](/galizia/idl_python_translate/wikis/Recommended-folder-structure) for more info) and rename it to remove the "template" part of it's filename. Note that the template file is available as part of the source code you have downloaded while [installing/updating](/galizia/idl_python_translate/wikis/Installation-and-updating).
 
 ### Step 3:
 
