@@ -7,7 +7,7 @@ This page provides a step by step procedure for exporting movies for a list of a
 3. Creation of a YML file for the project ([guide](/galizia/idl_python_translate/-/wikis/Data-organization-and-preparation#creating-yml-files))
 
 ### Step 1:
-Copy/download [this](https://git.uni-konstanz.de/galizia/idl_python_translate/blob/master/VIEWtemplates/export_movies_template.py) template to your "Progs" folder (see [here](Recommended-folder-structure) for more info) and rename it to remove the "template" part of it's filename. Note that the template file is available as part of the source code you have downloaded while [installing/updating](Installation-and-updating).
+A templated script for exporting movies is available at "VIEWTemplates/export_movies_template.py" of the repository. Copy/download this template to your "Progs" folder (see [here](Recommended-folder-structure) for more info) and rename it to remove the "template" part of it's filename. Note that the template file is available as part of the source code you have downloaded while [installing/updating](Installation-and-updating).
 
 ### Step 2:
 Open the file in a text editor and edit it as indicated:
