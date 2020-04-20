@@ -10,6 +10,10 @@
   - [CTV_Method=301](#ctv_method-301)
   - [CTV_Method=302](#ctv_method-302)
   - [CTV_Method=303](#ctv_method-303)
+  - [CTV_Method=300](#ctv_method-330)
+  - [CTV_Method=301](#ctv_method-331)
+  - [CTV_Method=302](#ctv_method-332)
+  - [CTV_Method=303](#ctv_method-333)
 
 - [Can I specify a custom CTV method?](#can-i-specify-a-custom-ctv-method)
 
@@ -54,18 +58,34 @@ A - B, where<br>A=three-frame-average around the maximum response in an interval
 
 ## [CTV_Method](Report-generation-flags#ctv_method) = 300
 ### Definition
-Average of all frames (useful for simulated photographs)
+Mean of all frames (useful for simulated photographs)
 
 ## [CTV_Method](Report-generation-flags#ctv_method) = 301
 ### Definition
-Average of frames 5 to 10, which is generally before stimulus onset. Useful for morphological views.
+Mean of frames 5 to 10, which is generally before stimulus onset. Useful for morphological views.
 
 ## [CTV_Method](Report-generation-flags#ctv_method) = 302
 ### Definition
-Average of frames between flags values <first_frame> and <last_frame>. One possible use: calculate morphological image by specifying manually the range of frames to average.
+Mean of frames between flags values <first_frame> and <last_frame>. One possible use: calculate morphological image by specifying manually the range of frames to average.
 
 ## [CTV_Method](Report-generation-flags#ctv_method) = 303
 ### Definition
-Average of background frames, calculated using first stimulus onset and the flags LE_StartBackground and LE_PrestimEndBackground. Can be useful to visualize and compare baseline values of signals.
+Mean of background frames, calculated using first stimulus onset and the flags LE_StartBackground and LE_PrestimEndBackground. Can be useful to visualize and compare baseline values of signals.
 ### Illustration
 ![ctv0](uploads/88e871ca993f72dd8af7950194ace55c/ctv0.png)
+
+## [CTV_Method](Report-generation-flags#ctv_method) = 330
+### Definition
+Median of all frames (useful for simulated photographs)
+
+## [CTV_Method](Report-generation-flags#ctv_method) = 331
+### Definition
+Median of frames 5 to 10, which is generally before stimulus onset.
+
+## [CTV_Method](Report-generation-flags#ctv_method) = 332
+### Definition
+Median of frames between flags values <first_frame> and <last_frame>. 
+
+## [CTV_Method](Report-generation-flags#ctv_method) = 333
+### Definition
+Same as [CTV_Method](Report-generation-flags#ctv_method) = 303, but using median instead of mean.
