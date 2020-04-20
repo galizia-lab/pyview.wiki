@@ -10,10 +10,10 @@
   - [CTV_Method=301](#ctv_method-301)
   - [CTV_Method=302](#ctv_method-302)
   - [CTV_Method=303](#ctv_method-303)
-  - [CTV_Method=300](#ctv_method-330)
-  - [CTV_Method=301](#ctv_method-331)
-  - [CTV_Method=302](#ctv_method-332)
-  - [CTV_Method=303](#ctv_method-333)
+  - [CTV_Method=330](#ctv_method-330)
+  - [CTV_Method=331](#ctv_method-331)
+  - [CTV_Method=332](#ctv_method-332)
+  - [CTV_Method=333](#ctv_method-333)
 
 - [Can I specify a custom CTV method?](#can-i-specify-a-custom-ctv-method)
 
