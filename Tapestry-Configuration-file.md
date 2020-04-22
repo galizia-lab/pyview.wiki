@@ -1,8 +1,8 @@
 A tapestry configuration file is a [YAML](https://en.wikipedia.org/wiki/YAML) file with a specific format. Here is an example:
 ```
-# row name can be arbitrary
+
 # entries 'animal' and 'measus' mandatory for the first row
-row1:
+row1: # row name can be arbitrary, but cannot be repeated
 
   # animal whose data will be used
   animal: animal1
@@ -32,9 +32,10 @@ row1:
     mv_exportFormat: libx264
 
 # all values missing in this row will be taken from previous row
-row2:
+
+row2: # row name can be arbitrary, but cannot be repeated
   measus: [2, 4, 6, 8]
-row3:
+row3: # row name can be arbitrary, but cannot be repeated
   measus: [5, 5, 5, 5]
 ```
 Notes:
