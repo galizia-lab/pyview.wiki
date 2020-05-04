@@ -2,6 +2,8 @@
 * **Plugin name for movement correction in VIEW:** normcorre
 * **Reference:** Pnevmatikakis, E. A., & Giovannucci, A. (2017). NoRMCorre: An online algorithm for piecewise rigid motion correction of calcium imaging data. Journal of Neuroscience Methods, 291, 83–94. https://doi.org/10.1016/j.jneumeth.2017.07.031
 * Part of [CaImAn](https://github.com/flatironinstitute/CaImAn) / [CaImAn-MATLAB ](https://github.com/flatironinstitute/CaImAn-MATLAB)
+* **Must read before using plugin** :
+    * https://caiman.readthedocs.io/en/master/CaImAn_Tips.html#motion-correction-tips
 
 ## Plugin Parameters
 | Plugin Name                                                                                                        | Flag Name            | Flag Description                                                                                                                                               | Flag Value Type | Flag Default Value | 
