@@ -1,0 +1,145 @@
+This page provides the description and purpose of the analysis pipelines framework, followed by a a step-by-step guide to using them
+
+# Purpose
+Each analysis pipeline consists of a movement correction method with a specific set of parameters followed by a component segmentation method a specific set of parameters. The analysis pipelines framework allows the user to do three things in the following order: 
+1. create multiple pipelines
+2. run the data of an animal through all of them to generate spatial footprint and temporal traces of the identified components
+3. create HTML reports to visualize and compare them side-by-side.
+
+# Description
+Each pipeline consists of three serially applied pipes:
+1. Shift Correction Pipe: Corrects for inter-measurement movement artifacts of an animal using the plugin and parameters specified in the definition of the pipe.
+2. Motion Correction Pipe: Corrects for intra-measurement movement artifacts using the plugin and its parameters specified in the definition of the pipe.
+3. Component Segmentation Pipe: Concatenates movement correction data from all measurements of an animal and estimates spatial footprint and temporal traces of components using the plugin and its parameters specified in the definition of the pipe.
+
+Each movement correction pipe consists of an affine correction step followed by a non-affine correction step. Both steps need to defined to completely define a movement correction pipe.
+
+# Pre-requirements
+
+1. Organization of raw datasets in the recommended folder structure([guide](/galizia/idl_python_translate/-/wikis/Data-organization-and-preparation#preparing-folder-structure-and-organizing-data))
+2. Creation of measurement lists for each dataset ([guide](/galizia/idl_python_translate/-/wikis/Creating-measurement-lists)) 
+3. Creation of a YML file for the project ([guide](/galizia/idl_python_translate/-/wikis/Data-organization-and-preparation#creating-yml-files))
+
+## Step 1: Defining pipes and pipelines
+
+### Step 1.1: 
+Download this zip file and extract it into the "Progs" folder of your project (see [here](/ag-galizia/view/-/wikis/Recommended-folder-structure) for more info).
+
+### Step 1.2: 
+Open the file "movement_correction_pipes.yml" to see the movement correction pipes available.
+
+```
+none_none: # this pipe results in no movement correction
+  affine_plugin: none
+  non-affine_plugin: none
+
+normcorre_none_basic: # this pipe results only in affine correction using NoRMCorre
+  affine_plugin: normcorre
+  affine_params:
+    nonneg_movie: False  # otherwise, normcorre will by default try to make movies non negative.
+  non-affine_plugin: none
+
+normcorre_normcorre_basic: # this pipe leads to affine correction followed by non-affine correction, both using NoRMCorre
+  affine_plugin: normcorre
+  affine_params:
+    nonneg_movie: False  # otherwise, normcorre will by default try to make movies non negative.
+  non-affine_plugin: normcorre
+  non-affine_params:
+    nonneg_movie: False  # otherwise, normcorre will by default try to make movies non negative.
+
+#normcorre_none_myparams1:
+#  affine_plugin: normcorre
+#  affine_params:
+#    nonneg_movie: False  # otherwise, normcorre will by default try to make movies non negative
+#    # add further parameters here
+#    # for parameter definition see https://gitlab.inf.uni-konstanz.de/ag-galizia/view/-/wikis/NoRMCorre
+#  non-affine_plugin: normcorre
+#  non-affine_params:
+#    nonneg_movie: False  # otherwise, normcorre will by default try to make movies non negative.
+#    # add further parameters here
+#    # for parameter definition see https://gitlab.inf.uni-konstanz.de/ag-galizia/view/-/wikis/NoRMCorre
+
+
+elastix_none_basic:
+  affine_plugin: elastix
+  non-affine_plugin: none
+
+```
+### Step 1.3: 
+Open the file "component_segmentation_pipes.yml" to see the movement correction pipes available.
+
+```
+cnmf_defaults: # arbitrary but unique name
+  plugin: cnmf
+
+cnmf_myParams1: # arbitrary but unique name
+  plugin: cnmf
+  plugin_params:
+    rf: 40
+    K: 4
+    method_init: corr_pnr
+    gSig: 10
+    stride: 20
+
+#cnmf_myParams2: # arbitrary but unique name
+#  plugin: cnmf
+#  plugin_params:
+#    rf: 40
+#    K: 4
+#    method_init: corr_pnr
+#    gSig: 10
+#    # add further parameters here
+#    # https://gitlab.inf.uni-konstanz.de/ag-galizia/view/-/wikis/CNMF
+```
+
+### Step 1.4: 
+Open the file "processing_pipelines.yml" to see available pipelines
+```
+# relative or absolute location of the YML file defining movement correction pipes
+movement_correction_pipes: ../movement_correction_pipes.yml
+
+# relative or absolute location of the YML file defining compoenent segmentation pipes
+component_segmentation_pipes: ../component_segmentation_pipes.yml
+
+# pipeline definitions using the names of pipes defined in the YML files above
+
+pipeline1: # arbitrary but unique name
+  shift_correction: none_none
+  motion_correction: none_none
+  component_segmentation: cnmf_defaults
+
+pipeline2: # arbitrary but unique name
+  shift_correction: normcorre_none_basic
+  motion_correction: none_none
+  component_segmentation: cnmf_defaults
+
+pipeline3: # arbitrary but unique name
+  shift_correction: none_none
+  motion_correction: normcorre_none_basic
+  component_segmentation: cnmf_defaults
+
+pipeline4: # arbitrary but unique name
+  shift_correction: normcorre_none_basic
+  motion_correction: normcorre_none_basic
+  component_segmentation: cnmf_defaults
+
+pipeline5: # arbitrary but unique name
+  shift_correction: normcorre_none_basic
+  motion_correction: normcorre_normcorre_basic
+  component_segmentation: cnmf_defaults
+```
+### Step 1.5:
+
+[As and when required] Define new pipelines in "processing_pipelines.yml" by combining existing pipes. You could also define new pipes in "movement_correction_pipes.yml" and "component_segmentation_pipes.yml" using the following table:
+
+| Name (click for more info)  | Kind of Pipe | plugin name | Brief description | Notes |
+| ---                         |  ------      |    ------   |  ------           |---------:|
+| Null  |  Movement Correction  | none| results in no movement correction| no need to specify parameters   |
+| [NoRMCorre](NoRMCorre)   |  Movement Correction  | normcorre| uses rigid and piecewise rigid registration methods by splitting frames into overlapping patches|    |
+
+
+## Step 2: Templated script
+
+## Step 3: Run
+
+## Step 4: View Report
