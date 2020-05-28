@@ -1,4 +1,4 @@
-This page provides the description and purpose of the analysis pipelines framework, followed by a a step-by-step guide to using them
+This page provides the description and purpose of the analysis pipelines framework, followed by a step-by-step guide to using it.
 
 # Purpose
 Each analysis pipeline consists of a movement correction method with a specific set of parameters followed by a component segmentation method a specific set of parameters. The analysis pipelines framework allows the user to do three things in the following order: 
