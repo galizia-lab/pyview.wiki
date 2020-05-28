@@ -26,6 +26,43 @@ Each movement correction pipe consists of an affine correction step followed by 
 Download this zip file and extract it into the "Progs" folder of your project (see [here](/ag-galizia/view/-/wikis/Recommended-folder-structure) for more info).
 
 ### Step 1.2: 
+Open the file "processing_pipelines.yml" to see available pipelines. Individual pipes will be introduced in the following two steps.
+```
+# relative or absolute location of the YML file defining movement correction pipes
+movement_correction_pipes: ../movement_correction_pipes.yml
+
+# relative or absolute location of the YML file defining compoenent segmentation pipes
+component_segmentation_pipes: ../component_segmentation_pipes.yml
+
+# pipeline definitions using the names of pipes defined in the YML files above
+
+pipeline1: # arbitrary but unique name
+  shift_correction: none_none
+  motion_correction: none_none
+  component_segmentation: cnmf_defaults
+
+pipeline2: # arbitrary but unique name
+  shift_correction: normcorre_none_basic
+  motion_correction: none_none
+  component_segmentation: cnmf_defaults
+
+pipeline3: # arbitrary but unique name
+  shift_correction: none_none
+  motion_correction: normcorre_none_basic
+  component_segmentation: cnmf_defaults
+
+pipeline4: # arbitrary but unique name
+  shift_correction: normcorre_none_basic
+  motion_correction: normcorre_none_basic
+  component_segmentation: cnmf_defaults
+
+pipeline5: # arbitrary but unique name
+  shift_correction: normcorre_none_basic
+  motion_correction: normcorre_normcorre_basic
+  component_segmentation: cnmf_defaults
+```
+
+### Step 1.3: 
 Open the file "movement_correction_pipes.yml" to see the movement correction pipes available.
 
 ```
@@ -65,7 +102,7 @@ elastix_none_basic:
   non-affine_plugin: none
 
 ```
-### Step 1.3: 
+### Step 1.4: 
 Open the file "component_segmentation_pipes.yml" to see the movement correction pipes available.
 
 ```
@@ -92,51 +129,19 @@ cnmf_myParams1: # arbitrary but unique name
 #    # https://gitlab.inf.uni-konstanz.de/ag-galizia/view/-/wikis/CNMF
 ```
 
-### Step 1.4: 
-Open the file "processing_pipelines.yml" to see available pipelines
-```
-# relative or absolute location of the YML file defining movement correction pipes
-movement_correction_pipes: ../movement_correction_pipes.yml
 
-# relative or absolute location of the YML file defining compoenent segmentation pipes
-component_segmentation_pipes: ../component_segmentation_pipes.yml
-
-# pipeline definitions using the names of pipes defined in the YML files above
-
-pipeline1: # arbitrary but unique name
-  shift_correction: none_none
-  motion_correction: none_none
-  component_segmentation: cnmf_defaults
-
-pipeline2: # arbitrary but unique name
-  shift_correction: normcorre_none_basic
-  motion_correction: none_none
-  component_segmentation: cnmf_defaults
-
-pipeline3: # arbitrary but unique name
-  shift_correction: none_none
-  motion_correction: normcorre_none_basic
-  component_segmentation: cnmf_defaults
-
-pipeline4: # arbitrary but unique name
-  shift_correction: normcorre_none_basic
-  motion_correction: normcorre_none_basic
-  component_segmentation: cnmf_defaults
-
-pipeline5: # arbitrary but unique name
-  shift_correction: normcorre_none_basic
-  motion_correction: normcorre_normcorre_basic
-  component_segmentation: cnmf_defaults
-```
 ### Step 1.5:
 
 [As and when required] Define new pipelines in "processing_pipelines.yml" by combining existing pipes. You could also define new pipes in "movement_correction_pipes.yml" and "component_segmentation_pipes.yml" using the following table:
 
-| Name (click for more info)  | Kind of Pipe | plugin name | Brief description | Notes |
+| Name (click for more info and parameters)  | Kind of Pipe | plugin name | Brief description | Notes |
 | ---                         |  ------      |    ------   |  ------           |---------:|
 | Null  |  Movement Correction  | none| results in no movement correction| no need to specify parameters   |
-| [NoRMCorre](NoRMCorre)   |  Movement Correction  | normcorre| uses rigid and piecewise rigid registration methods by splitting frames into overlapping patches|    |
+| [NoRMCorre](NoRMCorre)   |  Movement Correction  | normcorre| uses rigid and piecewise rigid registration methods by splitting frames into overlapping patches| relatively fast since it is implemented for directly in python for movies |
+| [Elastix](Elastix)   |  Movement Correction  | elastix| provides a wider selection of affine and non-affine methods, as well as the similarity metric used for registration| much slower than NoRMCorre, since the underlying C program is called separately for each frame registration|
+| [CNMF](CNMF)   |  Component Segmentation  | cnmf| uses Constrained Non-negative Matrix Factorization to identify putative components and refines them by rejecting some based on multiple criteria|  |
 
+**NOTE**: Please read through resources listed under "Must read before using plugin" for each plugin before using it.
 
 ## Step 2: Templated script
 
