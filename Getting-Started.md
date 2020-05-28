@@ -14,10 +14,10 @@ Please consult [this](Installation-and-updating) page.
 # Example workflows with VIEW-off
 **NOTE**: All these workflows require raw datasets to be organized in the recommended folder structure([guide](Data-organization-and-preparation#preparing-folder-structure-and-organizing-data)), measurement lists be created for each dataset ([guide](Creating-measurement-lists)) and a YML file created for the project ([guide](Data-organization-and-preparation#creating-yml-files))
 
-1. **Analysis pipelines:** Apply multiple combinations of movement correction and component segmentation algorithms (guide) and compare their results using the reports generated (guide).
+1. **Analysis pipelines:** Apply multiple combinations of movement correction and component segmentation algorithms ([guide](Analysis-pipelines-HOWTO)) and compare their results using the reports generated ([guide](Analysis-pipelines-results)).
 2. **Exporting movies:**  Convert raw data into different formats (like AVI, MPG, TIFF, etc)  with specific conversion and annotation settings([guide](Guide-to-exporting-movies)).
 3. **Saving traces:** Estimate traces of components that were manually or automatically demarcated using aggregation functions such as the mean ([guide](Guide-to-exporting-traces)).
-4. **Tapestries:** Create and arrange summary images for one or more animals in a grid for visual comparison ([guide](Guide-to-creating-tapestries)).
+4. **Tapestries:** Create and arrange summary images for one or more animals in a grid ([guide](Guide-to-creating-tapestries)) for visual comparison ([FAQs](FAQs-about-viewing-tapestries)).
 
 # User Manual
 [Here](User-manual) is a collection of pages and resources about using VIEW.
