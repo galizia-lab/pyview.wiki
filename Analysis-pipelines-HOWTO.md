@@ -27,7 +27,7 @@ Each movement correction pipe --- shift and motion --- consists of an affine cor
 ## Step 1.1: **Get example pipeline settings**
 Download this [zip](uploads/b2e4e061e222ee228e85f46e88be932c/pipelines_settings.zip) file and extract the folder in it into the "Progs" folder of your project (see [here](/ag-galizia/view/-/wikis/Recommended-folder-structure) for more info).
 
-## Step 1.2: **Introduction to processing_pipelines.yml**
+## Step 1.2: **Have a look at processing_pipelines.yml**
 Open the file "processing_pipelines.yml" to see the pipelines available. Following is an example with brief descriptions in comments. Individual pipes will be introduced in next steps.
 ```
 # relative or absolute location of the YML file defining movement correction pipes
@@ -64,7 +64,7 @@ pipeline5: # arbitrary but unique name
   component_segmentation: cnmf_defaults
 ```
 
-## Step 1.3: **Introduction to movement correction pipes**
+## Step 1.3: **Have a look at movement correction pipes**
 Open the file "movement_correction_pipes.yml" to see the movement correction pipes available. Each block introduces one movement correction pipe, which consists of a plugin for the affine step and a plugin for the non-affine step; and optionally includes parameters for them.
 
 ```
@@ -104,7 +104,7 @@ elastix_none_basic:
   non-affine_plugin: none
 
 ```
-## Step 1.4: **Introduction to component segmentation pipes** 
+## Step 1.4: **Have a look at component segmentation pipes** 
 Open the file "component_segmentation_pipes.yml" to see the movement correction pipes available.
 Each section defines a component segmentation pipe and consists of a plugin to use and optionally it's parameters.
 ```
