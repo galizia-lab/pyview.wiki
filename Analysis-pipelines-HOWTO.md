@@ -1,18 +1,20 @@
 This page provides the description and purpose of the analysis pipelines framework, followed by a step-by-step guide to using it.
 
+[[_TOC_]]
+
 # Purpose
-Each analysis pipeline consists of a movement correction method with a specific set of parameters followed by a component segmentation method a specific set of parameters. The analysis pipelines framework allows the user to do three things in the following order: 
+Each analysis pipeline consists of a movement correction method with a specific set of parameters followed by a component segmentation method with a specific set of parameters. The analysis pipelines framework allows the user to do three things in the following order: 
 1. create multiple pipelines
 2. run the data of an animal through all of them to generate spatial footprint and temporal traces of the identified components
 3. create HTML reports to visualize and compare them side-by-side.
 
 # Description
 Each pipeline consists of three serially applied pipes:
-1. Shift Correction Pipe: Corrects for inter-measurement movement artifacts of an animal using the plugin and parameters specified in the definition of the pipe.
-2. Motion Correction Pipe: Corrects for intra-measurement movement artifacts using the plugin and its parameters specified in the definition of the pipe.
-3. Component Segmentation Pipe: Concatenates movement correction data from all measurements of an animal and estimates spatial footprint and temporal traces of components using the plugin and its parameters specified in the definition of the pipe.
+1. **Shift Correction Pipe**: Corrects for inter-measurement movement artifacts of an animal using the plugin and parameters specified in the definition of the pipe.
+2. **Motion Correction Pipe**: Corrects for intra-measurement movement artifacts using the plugin and its parameters specified in the definition of the pipe.
+3. **Component Segmentation Pipe**: Concatenates movement-corrected data from all measurements of an animal and estimates spatial footprint and temporal traces of components using the plugin and its parameters specified in the definition of the pipe.
 
-Each movement correction pipe consists of an affine correction step followed by a non-affine correction step. Both steps need to defined to completely define a movement correction pipe.
+Each movement correction pipe --- shift and motion --- consists of an affine correction step followed by a non-affine correction step. Both steps need to defined to completely define a movement correction pipe.
 
 # Pre-requirements
 
@@ -20,13 +22,13 @@ Each movement correction pipe consists of an affine correction step followed by 
 2. Creation of measurement lists for each dataset ([guide](/galizia/idl_python_translate/-/wikis/Creating-measurement-lists)) 
 3. Creation of a YML file for the project ([guide](/galizia/idl_python_translate/-/wikis/Data-organization-and-preparation#creating-yml-files))
 
-## Step 1: Defining pipes and pipelines
+## Step 1: **Defining pipes and pipelines**
 
-### Step 1.1: 
-Download this zip file and extract it into the "Progs" folder of your project (see [here](/ag-galizia/view/-/wikis/Recommended-folder-structure) for more info).
+### Step 1.1: **Get example pipeline settings**
+Download this [zip](uploads/b2e4e061e222ee228e85f46e88be932c/pipelines_settings.zip) file and extract the folder in it into the "Progs" folder of your project (see [here](/ag-galizia/view/-/wikis/Recommended-folder-structure) for more info).
 
-### Step 1.2: 
-Open the file "processing_pipelines.yml" to see available pipelines. Individual pipes will be introduced in the following two steps.
+### Step 1.2: **Introduction to processing_pipelines.yml**
+Open the file "processing_pipelines.yml" to see available pipelines. Following is an example with brief descriptions in comments. Individual pipes will be introduced in next steps.
 ```
 # relative or absolute location of the YML file defining movement correction pipes
 movement_correction_pipes: ../movement_correction_pipes.yml
@@ -62,8 +64,8 @@ pipeline5: # arbitrary but unique name
   component_segmentation: cnmf_defaults
 ```
 
-### Step 1.3: 
-Open the file "movement_correction_pipes.yml" to see the movement correction pipes available.
+### Step 1.3: **Introduction to movement correction pipes**
+Open the file "movement_correction_pipes.yml" to see the movement correction pipes available. Each block introduces one movement correction pipe, which consists of a plugin to use for the affine step and a plugin to use for the non-affine step and optionally specifies their parameters.
 
 ```
 none_none: # this pipe results in no movement correction
@@ -102,9 +104,9 @@ elastix_none_basic:
   non-affine_plugin: none
 
 ```
-### Step 1.4: 
+### Step 1.4: **Introduction to component segmentation pipes** 
 Open the file "component_segmentation_pipes.yml" to see the movement correction pipes available.
-
+Each section defines a component segmentation pipe, i.e., the plugin to use and it's parameters.
 ```
 cnmf_defaults: # arbitrary but unique name
   plugin: cnmf
@@ -130,7 +132,7 @@ cnmf_myParams1: # arbitrary but unique name
 ```
 
 
-### Step 1.5:
+### Step 1.5: **Custom pipes and pipelines**
 
 [As and when required] Define new pipelines in "processing_pipelines.yml" by combining existing pipes. You could also define new pipes in "movement_correction_pipes.yml" and "component_segmentation_pipes.yml" using the following table:
 
@@ -144,6 +146,8 @@ cnmf_myParams1: # arbitrary but unique name
 **NOTE**: Please read through resources listed under "Must read before using plugin" for each plugin before using it.
 
 ## Step 2: Templated script
+A templated script to run multiple analysis pipelines for multiple animals in available in the path "VIEWtemplates/run_move_corr_experiments_template.py" of the repository. Note that the file will be downloaded as part of VIEW source code.
+![run_pipelines_template](uploads/fa1184a1a896679c8de9bd7320970633/run_pipelines_template.png)
 
 ## Step 3: Run
 
