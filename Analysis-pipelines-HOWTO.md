@@ -132,7 +132,7 @@ cnmf_myParams1: # arbitrary but unique name
 ```
 
 
-## Step 1.5: **Custom pipes and pipelines**
+## Step 1.5: **[optional]Custom pipes and pipelines**
 
 [As and when required] Define new pipelines in "processing_pipelines.yml" by combining existing pipes. You could also define new pipes in "movement_correction_pipes.yml" and "component_segmentation_pipes.yml" using the following table:
 
