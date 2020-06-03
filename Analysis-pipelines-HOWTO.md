@@ -149,6 +149,26 @@ cnmf_myParams1: # arbitrary but unique name
 A templated script to run multiple analysis pipelines for multiple animals in available in the path "VIEWtemplates/run_move_corr_experiments_template.py" of the repository. Note that the file will be downloaded as part of VIEW source code.
 ![run_pipelines_template](uploads/fa1184a1a896679c8de9bd7320970633/run_pipelines_template.png)
 
-## Step 3: Run
+### Step 3: Run the script
 
-## Step 4: View Report
+1. Open a terminal/Powershell. 
+2. Activate the environment created [during installation](Installation-and-updating#pre-installation), for example using `conda activate <environment name>` or `pipenv shell`
+3. Run the script. You can drag and drop the script from your file explorer to the terminal/powershell to get its full path.
+
+**NOTE:** Running the script will create intermediate files in the folder specified in the flag [STG_TempArchivePath](Paths-flags#stg_temparchivepath). These files include movement-corrected raw data as well as the spatial footprints and temporal traces of all pipelines that have been run.
+
+```
+python <full path of the script>
+```
+
+### Step 4: View reports
+Run the script generates three reports in HTML format which can be used to compare the pipelines and choose the best suited (guide)
+
+### Step 5: [Optional] Repeat with different pipelines
+In case you want to run other existing pipelines or even some new pipelines for a few animals:
+1. Define new pipes and pipelines if required
+2. Modify the templated script to specify the pipelines needed to be run.
+3. Run them.
+
+### Step 6: Finalize a pipeline
+Once you have found a satisfactory pipeline for your animals, you can finalize the pipeline and copy the spatial footprints and temporal traces of the pipeline selected into your project and delete all other files generated intermediately. The folder into which these data get written is controlled by the flag [STG_ProcessedDataPath](Paths-flags#stg_processeddatapath)
