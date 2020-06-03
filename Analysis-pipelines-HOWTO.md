@@ -165,13 +165,13 @@ python <full path of the script>
 ```
 
 # Step 5: View reports
-Running the script generates three reports in HTML format which can be used to compare the pipelines and choose the one best suited (guide)
+Running the script generates three reports in HTML format which can be used to compare the pipelines and choose the one best suited ([guide](Analysis-pipelines-reports))
 
 # Step 6: [Optional] Repeat with different pipelines
 In case you want to run other existing pipelines or even some new pipelines for a few animals:
 1. Define new pipes and pipelines if required
 2. Modify the templated script to specify the pipelines needed to be run.
-3. Run them.
+3. Run the script.
 
 # Step 7: Finalize a pipeline
 Once you have found a satisfactory pipeline for your animals, you can finalize the pipeline and copy the spatial footprints and temporal traces of the pipeline selected into your project and delete all other files generated intermediately. The folder into which these data get written is controlled by the flag [STG_ProcessedDataPath](Paths-flags#stg_processeddatapath)
