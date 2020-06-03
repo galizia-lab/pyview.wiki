@@ -49,13 +49,13 @@
 7. Installation of tillvisionio done! You can install ILTIS next.
 
 ## Installing ILTIS
-Do the same procedure as above, instead this time navigating into the folder containing the source code of ILTIS (iltis-pyqt5)
+Do the same procedure as above, instead this time navigating into the folder containing the source code of ILTIS (iltis)
 
 # Installing plugins
 Currently no plugins are supported by VIEW
 
 # Installing VIEW
-Do the same procedure as above, instead this time navigating into the folder containing the source code of VIEW (idl_python_translate)
+Do the same procedure as above, instead this time navigating into the folder containing the source code of VIEW (view)
 
 
 # Updating to latest version
