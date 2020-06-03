@@ -22,12 +22,12 @@ Each movement correction pipe --- shift and motion --- consists of an affine cor
 2. Creation of measurement lists for each dataset ([guide](/galizia/idl_python_translate/-/wikis/Creating-measurement-lists)) 
 3. Creation of a YML file for the project ([guide](/galizia/idl_python_translate/-/wikis/Data-organization-and-preparation#creating-yml-files))
 
-## Step 1: **Defining pipes and pipelines**
+# Step 1: **Defining pipes and pipelines**
 
-### Step 1.1: **Get example pipeline settings**
+## Step 1.1: **Get example pipeline settings**
 Download this [zip](uploads/b2e4e061e222ee228e85f46e88be932c/pipelines_settings.zip) file and extract the folder in it into the "Progs" folder of your project (see [here](/ag-galizia/view/-/wikis/Recommended-folder-structure) for more info).
 
-### Step 1.2: **Introduction to processing_pipelines.yml**
+## Step 1.2: **Introduction to processing_pipelines.yml**
 Open the file "processing_pipelines.yml" to see the pipelines available. Following is an example with brief descriptions in comments. Individual pipes will be introduced in next steps.
 ```
 # relative or absolute location of the YML file defining movement correction pipes
@@ -64,7 +64,7 @@ pipeline5: # arbitrary but unique name
   component_segmentation: cnmf_defaults
 ```
 
-### Step 1.3: **Introduction to movement correction pipes**
+## Step 1.3: **Introduction to movement correction pipes**
 Open the file "movement_correction_pipes.yml" to see the movement correction pipes available. Each block introduces one movement correction pipe, which consists of a plugin for the affine step and a plugin for the non-affine step; and optionally includes parameters for them.
 
 ```
@@ -104,7 +104,7 @@ elastix_none_basic:
   non-affine_plugin: none
 
 ```
-### Step 1.4: **Introduction to component segmentation pipes** 
+## Step 1.4: **Introduction to component segmentation pipes** 
 Open the file "component_segmentation_pipes.yml" to see the movement correction pipes available.
 Each section defines a component segmentation pipe and consists of a plugin to use and optionally it's parameters.
 ```
@@ -132,7 +132,7 @@ cnmf_myParams1: # arbitrary but unique name
 ```
 
 
-### Step 1.5: **Custom pipes and pipelines**
+## Step 1.5: **Custom pipes and pipelines**
 
 [As and when required] Define new pipelines in "processing_pipelines.yml" by combining existing pipes. You could also define new pipes in "movement_correction_pipes.yml" and "component_segmentation_pipes.yml" using the following table:
 
@@ -145,11 +145,14 @@ cnmf_myParams1: # arbitrary but unique name
 
 **NOTE**: Please read through resources listed under "Must read before using plugin" for each plugin before using it.
 
-## Step 2: Get templated script
+# Step 2: Loading and calculation flags
+Make sure the flag [view_loadExp](Loading-data-flags#view_loadExp) is set correctly, as it specifies the raw data format. If [stimuli have been specified in measurement list files](Specifying-stimulus-on-off-times), make sure the flags [LE_StartBackground](Signal-calculation-Flags#le_startbackground) and [LE_PrestimEndBackground](Signal-calculation-Flags#le_prestimendbackground) are set correctly, as they specify the window used to calculate summary background images during [shift correction](Glossary#shift-correction).
+
+# Step 3: Get templated script
 A templated script to run multiple analysis pipelines for multiple animals in available in the path "VIEWtemplates/run_move_corr_experiments_template.py" of the repository. Download/copy this file into the "Progs" folder of your project (see [here](Recommended-folder-structure) for more info). Note that the file will be downloaded as part of VIEW source code.
 ![run_pipelines_template](uploads/fa1184a1a896679c8de9bd7320970633/run_pipelines_template.png)
 
-## Step 3: Run the script
+# Step 4: Run the script
 
 1. Open a terminal/Powershell. 
 2. Activate the environment created [during installation](Installation-and-updating#pre-installation), for example using `conda activate <environment name>` or `pipenv shell`
@@ -161,14 +164,14 @@ A templated script to run multiple analysis pipelines for multiple animals in av
 python <full path of the script>
 ```
 
-## Step 4: View reports
+# Step 5: View reports
 Running the script generates three reports in HTML format which can be used to compare the pipelines and choose the one best suited (guide)
 
-## Step 5: [Optional] Repeat with different pipelines
+# Step 6: [Optional] Repeat with different pipelines
 In case you want to run other existing pipelines or even some new pipelines for a few animals:
 1. Define new pipes and pipelines if required
 2. Modify the templated script to specify the pipelines needed to be run.
 3. Run them.
 
-## Step 6: Finalize a pipeline
+# Step 7: Finalize a pipeline
 Once you have found a satisfactory pipeline for your animals, you can finalize the pipeline and copy the spatial footprints and temporal traces of the pipeline selected into your project and delete all other files generated intermediately. The folder into which these data get written is controlled by the flag [STG_ProcessedDataPath](Paths-flags#stg_processeddatapath)
