@@ -76,7 +76,7 @@ None
 This flags indicates the folder where VIEW writes data generated intermediately when running analysis pipelines.
 
 ### What values can it take?
-A string value containing either the full path of the directory.
+A string value containing the full path of a directory. When this flag is not set or when it points to a non-existent path (e.g.: "None"), an internal path will be used. This is the directory returned by the function "user_data_dir" of "appdirs" ([readme](https://github.com/ActiveState/appdirs)) with application name "VIEW" and application author "UKN-Neuro".
 
 ### Are values expected to be in specific units?
 No.
