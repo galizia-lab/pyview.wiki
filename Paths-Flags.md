@@ -71,6 +71,19 @@ No.
 ### Special Notes
 None
 
+# STG_TempArchivePath
+### What does it do?
+This flags indicates the folder where VIEW writes data generated intermediately when running analysis pipelines.
+
+### What values can it take?
+A string value containing either the full path of the directory.
+
+### Are values expected to be in specific units?
+No.
+
+### Special Notes
+None
+
 # STG_ProcessedDataPath
 ### What does it do?
 This flags indicates the folder where VIEW writes processed data, i.e, movement corrected raw data as well as spatial footprints and temporal traces of finalized pipelines.
