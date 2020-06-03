@@ -2,7 +2,7 @@
 | | | | |
 | --- | --- | --- | --- |
 |[MotherOfAllFolders](Paths-flags#Motherofallfolders)|[STG_Datapath](Paths-flags#stg_datapath)|[STG_OdorInfoPath](Paths-flags#stg_odorinfopath)|[STG_OdormaskPath](Paths-flags#stg_odormaskpath)|
-|[STG_OdorReportPath](Paths-flags#stg_odorreportpath) |[STG_MoveCorrPath](Paths-flags#stg_movecorrpath) | | |
+|[STG_OdorReportPath](Paths-flags#stg_odorreportpath) |[STG_TempArchivePath](Paths-flags#stg_temparchivepath)|[STG_ProcessedDataPath](Paths-flags#stg_processeddatapath) ||
 
 
 # MotherOfAllFolders
@@ -63,7 +63,7 @@ None
 This flags indicates the folder where VIEW writes its outputs (movies/tapestries/GloDataMix csvs)
 
 ### What values can it take?
-A string value containing either the full path of the directory or it's path relative to [MotherOfAllFolders](#Motherofallfolders)
+A string value containing either the full path of the directory.
 
 ### Are values expected to be in specific units?
 No.
@@ -71,9 +71,9 @@ No.
 ### Special Notes
 None
 
-# STG_MoveCorrPath
+# STG_ProcessedDataPath
 ### What does it do?
-This flags indicates the folder where VIEW writes movement correction related files: results of movement correction experiments, movement-corrected-data.
+This flags indicates the folder where VIEW writes processed data, i.e, movement corrected raw data as well as spatial footprints and temporal traces of finalized pipelines.
 
 ### What values can it take?
 A string value containing either the full path of the directory or it's path relative to [MotherOfAllFolders](#Motherofallfolders)
