@@ -28,7 +28,7 @@ Each movement correction pipe --- shift and motion --- consists of an affine cor
 Download this [zip](uploads/b2e4e061e222ee228e85f46e88be932c/pipelines_settings.zip) file and extract the folder in it into the "Progs" folder of your project (see [here](/ag-galizia/view/-/wikis/Recommended-folder-structure) for more info).
 
 ### Step 1.2: **Introduction to processing_pipelines.yml**
-Open the file "processing_pipelines.yml" to see available pipelines. Following is an example with brief descriptions in comments. Individual pipes will be introduced in next steps.
+Open the file "processing_pipelines.yml" to see the pipelines available. Following is an example with brief descriptions in comments. Individual pipes will be introduced in next steps.
 ```
 # relative or absolute location of the YML file defining movement correction pipes
 movement_correction_pipes: ../movement_correction_pipes.yml
@@ -65,7 +65,7 @@ pipeline5: # arbitrary but unique name
 ```
 
 ### Step 1.3: **Introduction to movement correction pipes**
-Open the file "movement_correction_pipes.yml" to see the movement correction pipes available. Each block introduces one movement correction pipe, which consists of a plugin to use for the affine step and a plugin to use for the non-affine step and optionally specifies their parameters.
+Open the file "movement_correction_pipes.yml" to see the movement correction pipes available. Each block introduces one movement correction pipe, which consists of a plugin for the affine step and a plugin for the non-affine step; and optionally includes parameters for them.
 
 ```
 none_none: # this pipe results in no movement correction
@@ -106,7 +106,7 @@ elastix_none_basic:
 ```
 ### Step 1.4: **Introduction to component segmentation pipes** 
 Open the file "component_segmentation_pipes.yml" to see the movement correction pipes available.
-Each section defines a component segmentation pipe, i.e., the plugin to use and it's parameters.
+Each section defines a component segmentation pipe and consists of a plugin to use and optionally it's parameters.
 ```
 cnmf_defaults: # arbitrary but unique name
   plugin: cnmf
@@ -162,7 +162,7 @@ python <full path of the script>
 ```
 
 ### Step 4: View reports
-Run the script generates three reports in HTML format which can be used to compare the pipelines and choose the best suited (guide)
+Running the script generates three reports in HTML format which can be used to compare the pipelines and choose the one best suited (guide)
 
 ### Step 5: [Optional] Repeat with different pipelines
 In case you want to run other existing pipelines or even some new pipelines for a few animals:
