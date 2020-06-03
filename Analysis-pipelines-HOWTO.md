@@ -145,11 +145,11 @@ cnmf_myParams1: # arbitrary but unique name
 
 **NOTE**: Please read through resources listed under "Must read before using plugin" for each plugin before using it.
 
-## Step 2: Templated script
+## Step 2: Get templated script
 A templated script to run multiple analysis pipelines for multiple animals in available in the path "VIEWtemplates/run_move_corr_experiments_template.py" of the repository. Download/copy this file into the "Progs" folder of your project (see [here](Recommended-folder-structure) for more info). Note that the file will be downloaded as part of VIEW source code.
 ![run_pipelines_template](uploads/fa1184a1a896679c8de9bd7320970633/run_pipelines_template.png)
 
-### Step 3: Run the script
+## Step 3: Run the script
 
 1. Open a terminal/Powershell. 
 2. Activate the environment created [during installation](Installation-and-updating#pre-installation), for example using `conda activate <environment name>` or `pipenv shell`
@@ -161,14 +161,14 @@ A templated script to run multiple analysis pipelines for multiple animals in av
 python <full path of the script>
 ```
 
-### Step 4: View reports
+## Step 4: View reports
 Running the script generates three reports in HTML format which can be used to compare the pipelines and choose the one best suited (guide)
 
-### Step 5: [Optional] Repeat with different pipelines
+## Step 5: [Optional] Repeat with different pipelines
 In case you want to run other existing pipelines or even some new pipelines for a few animals:
 1. Define new pipes and pipelines if required
 2. Modify the templated script to specify the pipelines needed to be run.
 3. Run them.
 
-### Step 6: Finalize a pipeline
+## Step 6: Finalize a pipeline
 Once you have found a satisfactory pipeline for your animals, you can finalize the pipeline and copy the spatial footprints and temporal traces of the pipeline selected into your project and delete all other files generated intermediately. The folder into which these data get written is controlled by the flag [STG_ProcessedDataPath](Paths-flags#stg_processeddatapath)
