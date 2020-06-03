@@ -146,7 +146,7 @@ cnmf_myParams1: # arbitrary but unique name
 **NOTE**: Please read through resources listed under "Must read before using plugin" for each plugin before using it.
 
 ## Step 2: Templated script
-A templated script to run multiple analysis pipelines for multiple animals in available in the path "VIEWtemplates/run_move_corr_experiments_template.py" of the repository. Note that the file will be downloaded as part of VIEW source code.
+A templated script to run multiple analysis pipelines for multiple animals in available in the path "VIEWtemplates/run_move_corr_experiments_template.py" of the repository. Download/copy this file into the "Progs" folder of your project (see [here](Recommended-folder-structure) for more info). Note that the file will be downloaded as part of VIEW source code.
 ![run_pipelines_template](uploads/fa1184a1a896679c8de9bd7320970633/run_pipelines_template.png)
 
 ### Step 3: Run the script
