@@ -177,4 +177,4 @@ In case you want to run other existing pipelines or even some new pipelines for 
 3. Run the script.
 
 # Step 8: Finalize a pipeline
-Once you have found a satisfactory pipeline for your animals, you can finalize the pipeline and copy the spatial footprints and temporal traces of the pipeline selected into your project and delete all other files generated intermediately. The folder into which these data get written is controlled by the flag [STG_ProcessedDataPath](Paths-flags#stg_processeddatapath)
+Once you have found a satisfactory pipeline for your animals, you can finalize the pipeline ((guide)[Analysis-pipelines-finalization]). This will copy the spatial footprints and temporal traces of the pipeline selected into your project and delete all other files generated intermediately. The folder into which these data get written is controlled by the flag [STG_ProcessedDataPath](Paths-flags#stg_processeddatapath)
