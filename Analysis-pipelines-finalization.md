@@ -1,4 +1,4 @@
-This page presents a step-by-step guide for finalizing a data analysis pipeline after running multiple pipelines ((guide)[Analysis-pipelines-HOWTO]).
+This page presents a step-by-step guide for finalizing a data analysis pipeline after running multiple pipelines ([guide](Analysis-pipelines-HOWTO)).
 
 [[_TOC_]]
 
@@ -7,7 +7,7 @@ This page presents a step-by-step guide for finalizing a data analysis pipeline 
 1. Organize your raw datasets in the recommended folder structure([guide](/galizia/idl_python_translate/-/wikis/Data-organization-and-preparation#preparing-folder-structure-and-organizing-data))
 2. Create a YML file for the project ([guide](/galizia/idl_python_translate/-/wikis/Data-organization-and-preparation#creating-yml-files))
 3. Create measurement lists for each animal ([guide](/galizia/idl_python_translate/-/wikis/Creating-measurement-lists)) 
-4. Run one or more pipelines ((guide)[Analysis-pipelines-HOWTO])
+4. Run one or more pipelines ([guide](Analysis-pipelines-HOWTO))
 
 # Step 1: Get and fill templated script
 A templated script to run multiple analysis pipelines for multiple animals in available in the path "VIEWtemplates/finalize_pipeline_template.py" of the repository. Download/copy this file into the "Progs" folder of your project (see [here](Recommended-folder-structure) for more info) and rename it to remove "_template". Note that the file will be downloaded as part of VIEW source code.
