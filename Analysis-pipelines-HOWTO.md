@@ -152,7 +152,10 @@ Make sure the flag [view_loadExp](Loading-data-flags#view_loadExp) is set correc
 A templated script to run multiple analysis pipelines for multiple animals in available in the path "VIEWtemplates/run_move_corr_experiments_template.py" of the repository. Download/copy this file into the "Progs" folder of your project (see [here](Recommended-folder-structure) for more info). Note that the file will be downloaded as part of VIEW source code.
 ![run_pipelines_template](uploads/fa1184a1a896679c8de9bd7320970633/run_pipelines_template.png)
 
-# Step 4: Run the script
+# Step 4: [Optional] Specify temporary archive directory
+Running pipelines create temporary files and folders for movement corrected data and spatial footprints and temporal traces of neurons. All these files are stored temporarily in a folder on the file system. This is controlled by the flag [STG_TempArchivePath](https://gitlab.inf.uni-konstanz.de/ag-galizia/view/-/wikis/Paths-flags#stg_temparchivepath). When this flag is not specified, an internal folder in the user's home folder is chosen. You might wish to specify some other path (external hard drive, network drive, etc) if there is a possibility of the computer running the pipelines running out of space.
+
+# Step 5: Run the script
 
 1. Open a terminal/Powershell. 
 2. Activate the environment created [during installation](Installation-and-updating#pre-installation), for example using `conda activate <environment name>` or `pipenv shell`
@@ -164,14 +167,14 @@ A templated script to run multiple analysis pipelines for multiple animals in av
 python <full path of the script>
 ```
 
-# Step 5: View reports
+# Step 6: View reports
 Running the script generates three reports in HTML format which can be used to compare the pipelines and choose the one best suited ([guide](Analysis-pipelines-reports))
 
-# Step 6: [Optional] Repeat with different pipelines
+# Step 7: [Optional] Repeat with different pipelines
 In case you want to run other existing pipelines or even some new pipelines for a few animals:
 1. Define new pipes and pipelines if required
 2. Modify the templated script to specify the pipelines needed to be run.
 3. Run the script.
 
-# Step 7: Finalize a pipeline
+# Step 8: Finalize a pipeline
 Once you have found a satisfactory pipeline for your animals, you can finalize the pipeline and copy the spatial footprints and temporal traces of the pipeline selected into your project and delete all other files generated intermediately. The folder into which these data get written is controlled by the flag [STG_ProcessedDataPath](Paths-flags#stg_processeddatapath)
