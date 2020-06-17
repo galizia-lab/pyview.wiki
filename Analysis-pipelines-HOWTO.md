@@ -148,8 +148,8 @@ cnmf_myParams1: # arbitrary but unique name
 # Step 2: Loading and calculation flags
 Make sure the flag [view_loadExp](Loading-data-flags#view_loadExp) is set correctly, as it specifies the raw data format. If [stimuli have been specified in measurement list files](Specifying-stimulus-on-off-times), make sure the flags [LE_StartBackground](Signal-calculation-Flags#le_startbackground) and [LE_PrestimEndBackground](Signal-calculation-Flags#le_prestimendbackground) are set correctly, as they specify the window used to calculate summary background images during [shift correction](Glossary#shift-correction).
 
-# Step 3: Get templated script
-A templated script to run multiple analysis pipelines for multiple animals in available in the path "VIEWtemplates/run_move_corr_experiments_template.py" of the repository. Download/copy this file into the "Progs" folder of your project (see [here](Recommended-folder-structure) for more info). Note that the file will be downloaded as part of VIEW source code.
+# Step 3: Get and fill templated script
+A templated script to run multiple analysis pipelines for multiple animals in available in the path "VIEWtemplates/run_move_corr_experiments_template.py" of the repository. Download/copy this file into the "Progs" folder of your project (see [here](Recommended-folder-structure) for more info) and rename it to remove "_template". Note that the file will be downloaded as part of VIEW source code.
 ![run_pipelines_template](uploads/fa1184a1a896679c8de9bd7320970633/run_pipelines_template.png)
 
 # Step 4: [Optional] Specify temporary archive directory
@@ -159,7 +159,7 @@ Running pipelines create temporary files and folders for movement corrected data
 
 1. Open a terminal/Powershell. 
 2. Activate the environment created [during installation](Installation-and-updating#pre-installation), for example using `conda activate <environment name>` or `pipenv shell`
-3. Run the script. You can drag and drop the script from your file explorer to the terminal/powershell to get its full path.
+3. Run the script. You can drag and drop the script from your file explorer to the terminal/powershell to get its full path. `python <full path to run_pipelines.py>`
 
 **NOTE:** Running the script will create intermediate files in the folder specified in the flag [STG_TempArchivePath](Paths-flags#stg_temparchivepath). These files include movement-corrected raw data as well as the spatial footprints and temporal traces of all pipelines that have been run.
 
@@ -177,4 +177,10 @@ In case you want to run other existing pipelines or even some new pipelines for 
 3. Run the script.
 
 # Step 8: Finalize a pipeline
-Once you have found a satisfactory pipeline for your animals, you can finalize the pipeline ((guide)[Analysis-pipelines-finalization]). This will copy the spatial footprints and temporal traces of the pipeline selected into your project and delete all other files generated intermediately. The folder into which these data get written is controlled by the flag [STG_ProcessedDataPath](Paths-flags#stg_processeddatapath)
+Once you have found a satisfactory pipeline for your animals, you can finalize the pipeline ((guide)[Analysis-pipelines-finalization]). This will:
+- copy the spatial footprints and temporal traces of the pipeline selected into your project 
+- copy movement corrected files into your project
+- add rows to the measurement list of this animal, which point to movement corrected files.
+- delete all other files generated intermediately. 
+
+The folder into which these data get written is controlled by the flag [STG_ProcessedDataPath](Paths-flags#stg_processeddatapath)
