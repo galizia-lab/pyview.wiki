@@ -153,7 +153,7 @@ A templated script to run multiple analysis pipelines for multiple animals in av
 ![run_pipelines_template](uploads/fa1184a1a896679c8de9bd7320970633/run_pipelines_template.png)
 
 # Step 4: [Optional] Specify temporary archive directory
-Running pipelines create temporary files and folders for movement corrected data and spatial footprints and temporal traces of neurons. All these files are stored temporarily in a folder on the file system. This is controlled by the flag [STG_TempArchivePath](https://gitlab.inf.uni-konstanz.de/ag-galizia/view/-/wikis/Paths-flags#stg_temparchivepath). When this flag is not specified, an internal folder in the user's home folder is chosen. You might wish to specify some other path (external hard drive, network drive, etc) if there is a possibility of the computer running the pipelines running out of space.
+Running pipelines create temporary files and folders for movement corrected data and spatial footprints and temporal traces of neurons. All these files are stored temporarily in a folder on the file system. This is controlled by the flag [STG_TempArchivePath](Paths-flags#stg_temparchivepath). When this flag is not specified, an internal folder in the user's home folder is chosen. You might wish to specify some other path (external hard drive, network drive, etc) if there is a possibility of the computer running the pipelines running out of space.
 
 # Step 5: Run the script
 
