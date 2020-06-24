@@ -40,6 +40,8 @@
 4. Clone CaImAn source code from GitHub `git clone https://github.com/flatironinstitute/CaImAn`
 5. Install dependencies of CaImAn `pip install -r CaImAn/requirements_gpu.txt`
 6. Install CaImAn `pip install ./CaImAn/`
+7. Set some environment variables for CaImAn ([guide](https://caiman.readthedocs.io/en/master/Installation.html#setting-up-environment-variables)). Make sure to set only for your python environment and not globally.
+8. Setup caimanmanager ([guide](https://caiman.readthedocs.io/en/master/Installation.html#setting-up-caimanmanager))
 
 
 ## Installing tillvisionio
