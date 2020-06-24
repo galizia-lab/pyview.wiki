@@ -26,9 +26,12 @@
 
 ## Installing CaImAn
 ### With Conda
+**NOTE**: If you have previously created an environment for VIEW without installing CaImAn, please delete the environment (`conda remove --name <environment_name> --all`) and start by installing CaImAn before other packages. Otherwise, you conda will find it hard to resolve dependencies and it will take forever to install CaImAn.
+
 1. Open a terminal/Powershell.
 2. Activate the environment created [above](#pre-installation), for example using `conda activate <environment name>`
 3. Install CaImAn using `conda install -c conda-forge caiman`
+4. Setup caimanmanager ([guide](https://caiman.readthedocs.io/en/master/Installation.html#setting-up-caimanmanager))
 
 ### Without Conda
 1. Open a terminal/Powershell.
