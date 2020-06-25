@@ -10,7 +10,7 @@ This page presents a step-by-step guide for finalizing a data analysis pipeline 
 4. Run one or more pipelines ([guide](Analysis-pipelines-HOWTO))
 
 # Step 1: Get and fill templated script
-A templated script to run multiple analysis pipelines for multiple animals in available in the path "VIEWtemplates/finalize_pipeline_template.py" of the repository. Download/copy this file into the "Progs" folder of your project (see [here](Recommended-folder-structure) for more info) and rename it to remove "_template". Note that the file will be downloaded as part of VIEW source code.
+A templated script to finalize pipelines for multiple animals in one shot is available in the path "VIEWtemplates/finalize_pipeline_template.py" of the repository. Download/copy this file into the "Progs" folder of your project (see [here](Recommended-folder-structure) for more info) and rename it to remove "_template". Note that the file will be downloaded as part of VIEW source code.
 ![finalize_pipline](uploads/8d9bdf770535e994c541fdece4f6cbea/finalize_pipline.png)
 
 # Step 2: Run the script
@@ -24,5 +24,6 @@ A templated script to run multiple analysis pipelines for multiple animals in av
 - copy movement corrected files into your project
 - add rows to the measurement list of this animal, which point to movement corrected files.
 - delete all other files generated intermediately. 
+- create a new report with the name <animal_name>_finalized.html in the folder "Pipeline Reports" in the "Output" folder. This report can be used at a later point of time to browse the components.
 
 The folder into which these data get written is controlled by the flag [STG_ProcessedDataPath](Paths-flags#stg_processeddatapath)
