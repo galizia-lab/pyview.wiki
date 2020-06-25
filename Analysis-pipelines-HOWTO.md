@@ -3,10 +3,12 @@ This page provides the description and purpose of the analysis pipelines framewo
 [[_TOC_]]
 
 # Purpose
-Each analysis pipeline consists of a movement correction method with a specific set of parameters followed by a component segmentation method with a specific set of parameters. The analysis pipelines framework allows the user to do three things in the following order: 
+Each analysis pipeline consists of a movement correction method with a specific set of parameters followed by a component segmentation method with a specific set of parameters. The analysis pipelines framework allows the user to do the following: 
 1. create multiple pipelines
 2. run the data of an animal through all of them to generate spatial footprint and temporal traces of the identified components
 3. create HTML reports to visualize and compare them side-by-side.
+4. once the pipeline to use has been decided, copy segmentation results back into project folder and delete all temporary files
+5. optionally assign names to components.
 
 # Description
 Each pipeline consists of three serially applied pipes:
@@ -184,3 +186,6 @@ Once you have found a satisfactory pipeline for your animals, you can finalize t
 - delete all other files generated intermediately. 
 
 The folder into which these data get written is controlled by the flag [STG_ProcessedDataPath](Paths-flags#stg_processeddatapath)
+
+# Step 9: [Optional] Assign names to components
+Here is a guide to do this. It can help when components from many animals are to be analyzed together.
