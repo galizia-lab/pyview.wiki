@@ -20,6 +20,6 @@ A templated script to rename finalized components of an animal is available in t
 3. Run the script. You can drag and drop the script from your file explorer to the terminal/powershell to get its full path. `python <path to rename_finalized_components.py>`
 
 **NOTE**: Running this script will:
- - modify the labels stored in the tif file <animal_name.tif> in "Coor" folder
- - modify the labels stored in the traces csv file <animal_name.csv> in the folder "Processed Data/ComponentTimeTraces"
+ - modify the labels stored in the tif file <animal_name>.tif in "Coor" folder
+ - modify the labels stored in the traces csv file <animal_name>.csv in the folder "Processed Data/ComponentTimeTraces"
  - create a new report with the name <animal_name>_finalized_renamed.html in the folder "Pipeline Reports" in the "Output" folder. This report can be used at a later point of time to browse the components.
