@@ -188,4 +188,4 @@ Once you have found a satisfactory pipeline for your animals, you can finalize t
 The folder into which these data get written is controlled by the flag [STG_ProcessedDataPath](Paths-flags#stg_processeddatapath)
 
 # Step 9: [Optional] Assign names to components
-Here is a guide to do this. It can help when components from many animals are to be analyzed together.
+Here is a [guide](Analysis-pipelines-component-renaming) to do this. It can help when components from many animals are to be analyzed together.
