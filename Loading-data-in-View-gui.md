@@ -11,9 +11,9 @@ The data should be loaded and shown in the Data manager table on the right half 
 ## List load
 ### Pre-requirements
 
-1. Organization of raw datasets in the recommended folder structure([guide](/galizia/idl_python_translate/-/wikis/Data-organization-and-preparation#preparing-folder-structure-and-organizing-data))
-2. Creation of measurement lists for each dataset ([guide](/galizia/idl_python_translate/-/wikis/Creating-measurement-lists)) 
-3. Creation of a YML file for the project ([guide](/galizia/idl_python_translate/-/wikis/Data-organization-and-preparation#creating-yml-files))
+1. Organization of raw datasets in the recommended folder structure([guide](Data-organization-and-preparation#preparing-folder-structure-and-organizing-data))
+2. Creation of measurement lists for each dataset ([guide](Creating-measurement-lists)) 
+3. Creation of a YML file for the project ([guide](Data-organization-and-preparation#creating-yml-files))
 
 ### Step 1
 Choose the project YML file from the dropdown menu in the box "The YML file" in the tab "Load load (pre-requirements: .....)
