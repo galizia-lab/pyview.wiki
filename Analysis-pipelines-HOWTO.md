@@ -144,6 +144,7 @@ cnmf_myParams1: # arbitrary but unique name
 | [NoRMCorre](NoRMCorre)   |  Movement Correction  | normcorre| uses rigid and piecewise rigid registration methods by splitting frames into overlapping patches| relatively fast since it is implemented for directly in python for movies |
 | [Elastix](Elastix)   |  Movement Correction  | elastix| provides a wider selection of affine and non-affine methods, as well as the similarity metric used for registration| much slower than NoRMCorre, since the underlying C program is called separately for each frame registration|
 | [CNMF](CNMF)   |  Component Segmentation  | cnmf| uses Constrained Non-negative Matrix Factorization to identify putative components and refines them by rejecting some based on multiple criteria|  |
+| [RNMF](RNMF)   |  Component Segmentation  | rnmf| uses regularized Non-negative Matrix Factorization to identify putative components|  |
 
 **NOTE**: Please read through resources listed under "Must read before using plugin" for each plugin before using it.
 
