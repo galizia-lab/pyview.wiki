@@ -54,13 +54,18 @@
 7. Installation of tillvisionio done! You can install ILTIS next.
 
 ## Installing ILTIS
-Do the same procedure as above, instead this time navigating into the folder containing the source code of ILTIS (iltis)
+Repeat the same procedure as above, instead this time navigating into the folder containing the source code of ILTIS (iltis)
 
 # Installing plugins
-Currently no plugins are supported by VIEW
+### RNMF
+Repeat the same procedure as above, instead cloning from [this](https://gitlab.inf.uni-konstanz.de/ag-galizia/FUImaging) repository and navigating into the cloned folder.
+
+### SimpleElastix
+Although this plugin is supported, installation of this plugin takes a lot of time and is often tricky. [Here](https://simpleelastix.readthedocs.io/GettingStarted.html) is a guide.
+
 
 # Installing VIEW
-Do the same procedure as above, instead this time navigating into the folder containing the source code of VIEW (view)
+Repeat the same procedure as above, instead this time navigating into the folder containing the source code of VIEW (view)
 
 
 # Updating to latest version
