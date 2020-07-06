@@ -57,6 +57,7 @@
 Repeat the same procedure as above, instead this time navigating into the folder containing the source code of ILTIS (iltis)
 
 # Installing plugins
+**NOTE:** These plugins are not required when using basic features of VIEW. They can be installed later as and when requried.
 ### RNMF
 Repeat the same procedure as above, instead cloning from [this](https://gitlab.inf.uni-konstanz.de/ag-galizia/FUImaging) repository and navigating into the cloned folder.
 
