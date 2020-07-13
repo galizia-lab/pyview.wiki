@@ -1,6 +1,6 @@
 **This resource provides a detailed information about flags and their usage**
 
-Developmental versions might have minor changes in what the flags do. Please consult [this](https://git.uni-konstanz.de/galizia/idl_python_translate/blob/master/view/flags_and_metadata_definitions/flags_definition.csv) internal csv file for the most up-to-date information.
+Developmental versions might have minor changes in what the flags do. Please consult [this](https://gitlab.inf.uni-konstanz.de/ag-galizia/view/-/blob/master/view/flags_and_metadata_definitions/view_flags_definition.csv) internal csv file for the most up-to-date information.
 
 ## System
 | | | | |
