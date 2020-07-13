@@ -2,9 +2,9 @@ Here is a step by step guide to renaming components are running pipelines and fi
 
 # Pre-requirements
 
-1. Organize your raw datasets in the recommended folder structure([guide](/galizia/idl_python_translate/-/wikis/Data-organization-and-preparation#preparing-folder-structure-and-organizing-data))
-2. Create a YML file for the project ([guide](/galizia/idl_python_translate/-/wikis/Data-organization-and-preparation#creating-yml-files))
-3. Create measurement lists for each animal ([guide](/galizia/idl_python_translate/-/wikis/Creating-measurement-lists)) 
+1. Organize your raw datasets in the recommended folder structure([guide](Data-organization-and-preparation#preparing-folder-structure-and-organizing-data))
+2. Create a YML file for the project ([guide](Data-organization-and-preparation#creating-yml-files))
+3. Create measurement lists for each animal ([guide](Creating-measurement-lists)) 
 4. Run one or more pipelines ([guide](Analysis-pipelines-HOWTO))
 5. Finalize a pipeline ([guide](Analysis-pipelines-finalization))
 
