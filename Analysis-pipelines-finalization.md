@@ -4,9 +4,9 @@ This page presents a step-by-step guide for finalizing a data analysis pipeline 
 
 # Pre-requirements
 
-1. Organize your raw datasets in the recommended folder structure([guide](/galizia/idl_python_translate/-/wikis/Data-organization-and-preparation#preparing-folder-structure-and-organizing-data))
-2. Create a YML file for the project ([guide](/galizia/idl_python_translate/-/wikis/Data-organization-and-preparation#creating-yml-files))
-3. Create measurement lists for each animal ([guide](/galizia/idl_python_translate/-/wikis/Creating-measurement-lists)) 
+1. Organize your raw datasets in the recommended folder structure([guide](Data-organization-and-preparation#preparing-folder-structure-and-organizing-data))
+2. Create a YML file for the project ([guide](Data-organization-and-preparation#creating-yml-files))
+3. Create measurement lists for each animal ([guide](Creating-measurement-lists)) 
 4. Run one or more pipelines ([guide](Analysis-pipelines-HOWTO))
 
 # Step 1: Get and fill templated script
