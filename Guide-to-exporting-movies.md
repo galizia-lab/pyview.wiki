@@ -2,9 +2,9 @@ This page provides a step by step procedure for exporting movies for a list of a
 
 ### Pre-requirements
 
-1. Organization of raw datasets in the recommended folder structure([guide](/galizia/idl_python_translate/-/wikis/Data-organization-and-preparation#preparing-folder-structure-and-organizing-data))
-2. Creation of measurement lists for each dataset ([guide](/galizia/idl_python_translate/-/wikis/Creating-measurement-lists)) 
-3. Creation of a YML file for the project ([guide](/galizia/idl_python_translate/-/wikis/Data-organization-and-preparation#creating-yml-files))
+1. Organization of raw datasets in the recommended folder structure([guide](Data-organization-and-preparation#preparing-folder-structure-and-organizing-data))
+2. Creation of measurement lists for each dataset ([guide](Creating-measurement-lists)) 
+3. Creation of a YML file for the project ([guide](Data-organization-and-preparation#creating-yml-files))
 
 ### Step 1:
 A templated script for exporting movies is available at "VIEWTemplates/export_movies_template.py" of the repository. Copy/download this template to your "Progs" folder (see [here](Recommended-folder-structure) for more info) and rename it to remove the "template" part of it's filename. Note that the template file is available as part of the source code you have downloaded while [installing/updating](Installation-and-updating).
