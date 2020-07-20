@@ -31,3 +31,6 @@ Run the script. You can drag and drop the script from your file explorer to the 
 ```
 python <full path of the script>
 ```
+
+### Step 8:
+One or more tapestries in HTML file format will be created in your output folder according to [this](Output-structure) folder structure. Have a look!
