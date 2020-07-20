@@ -24,3 +24,6 @@ Run the script. You can drag and drop the script from your file exporer to the t
 ```
 python <full path of the script>
 ```
+
+### Step 6:
+One or more movie files will be created in your output folder according to [this](Output-structure) folder structure. Have a look!
