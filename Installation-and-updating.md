@@ -6,8 +6,8 @@
 5. You're done!
 
 # Pre-Installation
-1. Check if git is installed on your system by opening a terminal/Powershell and typing in "git --version". Otherwise, install it from [here](https://git-scm.com/downloads) (**Note On Windows**: When install Git for windows, in the dialog "Adjusting your PATH environment", choose "Git from command line and also from 3rd-party software)
-2. Make sure ssh is installed by opening a terminal/Powershell and typing in "ssh --version". Else install it. [Windows How-to](https://www.howtogeek.com/336775/how-to-enable-and-use-windows-10s-built-in-ssh-commands/), [Linux How-to](https://www.tecmint.com/install-openssh-server-in-linux/). Should be preinstalled on MAC.
+1. Check if git is installed on your system by opening a terminal/Powershell and typing in `git --version`. Otherwise, install it from [here](https://git-scm.com/downloads) 
+2. Make sure ssh is installed by opening a terminal/Powershell and typing in `ssh --version`. Else install it. [Windows How-to](https://www.howtogeek.com/336775/how-to-enable-and-use-windows-10s-built-in-ssh-commands/), [Linux How-to](https://www.tecmint.com/install-openssh-server-in-linux/). Should be preinstalled on MAC.
 3. Create an ssh-key pair and add it to your account on this git server (gitlab.inf.uni-konstanz.de) ([How-to](https://gitlab.inf.uni-konstanz.de/help/ssh/README.md)). 
 1. Create a new **Python 3.7** environment for analysis using conda ([guide](https://docs.conda.io/projects/conda/en/latest/user-guide/tasks/manage-environments.html), **necessarily specify `python=3.7` at the end of the command**), pipenv ([guide](https://pipenv.readthedocs.io/en/latest/basics/#example-pipenv-workflow)), venv or any other python environment manager. (**Please specify that a Python 3.7 environment is required when typing in the create command**)
 2. Create a folder for organizing the source code of VIEW and projects on which it depends.
