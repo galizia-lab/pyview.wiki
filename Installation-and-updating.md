@@ -29,6 +29,7 @@ Each command will create a new folder called "view" or "iltis" or "tillvisionio"
 ## Installing CaImAn
 ### With Conda
 **NOTE**: If you have previously created an environment for VIEW without installing CaImAn, please delete the environment (`conda remove --name <environment_name> --all`) and start by installing CaImAn before other packages. Otherwise, you conda will find it hard to resolve dependencies and it will take forever to install CaImAn.
+If conda-forge is in your sources, you can install CalmAN and python with one command line, which makes resolving dependencies easier for conda: 'conda create --no-default-packages -n pyVIEW python=3.7 caiman' (here I assume that 'pyVIEW' is the name for the environment).
 
 1. Open a terminal/Powershell.
 2. Activate the environment created [above](#pre-installation), for example using `conda activate <environment name>`
