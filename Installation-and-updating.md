@@ -16,6 +16,7 @@
 * VIEW: `git clone git@gitlab.inf.uni-konstanz.de:ag-galizia/view.git`
 * Tillvision: `git clone git@gitlab.inf.uni-konstanz.de:ag-galizia/tillvisionio.git`
 * ILTIS: `git clone git@gitlab.inf.uni-konstanz.de:ag-galizia/iltis.git`
+* RNMF: 'git clone git@gitlab.inf.uni-konstanz.de:ag-galizia/FUImaging.git'
 
 Each command will create a new folder called "view" or "iltis" or "tillvisionio". These folders contains the source code of different repositories.
 
