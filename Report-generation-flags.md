@@ -27,13 +27,13 @@ None
 # CTV_firstframe
 
 ### What does it do?
-Specifies a frame number, which is used as a parameter in CTV calculation.
+integer indicating a frame number, where frames are numbered 0, 1, 2.... Used in calculating CTVs
 
 **Default value:** 22
 
 ### What values can it take?
 
-A positive integer value, i.e., a value in {1, 2, 3, ..}
+Integer values >=0 
 
 
 ### Are values expected to be in specific units?
@@ -45,13 +45,13 @@ None
 # CTV_lastframe
 
 ### What does it do?
-Specifies a frame number, which is used as a parameter in CTV calculation.
+integer indicating a frame number, where frames are numbered 0, 1, 2.... Used in calculating CTVs
 
 **Default value:** 36
 
 ### What values can it take?
 
-A positive integer value, i.e., a value in {1, 2, 3, ..}
+Integer values >=0 
 
 
 ### Are values expected to be in specific units?
