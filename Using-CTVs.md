@@ -1,21 +1,4 @@
-# Contents
-- [What are CTVs](#what-are-ctvs)
-- [For what are CTVs used in VIEW?](#for-what-are-ctvs-used-in-view)
-- [How do I specify the CTV that VIEW should use?](#how-do-i-specify-the-ctv-that-view-should-use)
-- [Which CTVs are currently available?](#which-ctvs-are-currently-available)
-  - [CTV_Method=0](#ctv_method-0)
-  - [CTV_Method=22](#ctv_method-22)
-  - [CTV_Method=35](#ctv_method-35)
-  - [CTV_Method=300](#ctv_method-300)
-  - [CTV_Method=301](#ctv_method-301)
-  - [CTV_Method=302](#ctv_method-302)
-  - [CTV_Method=303](#ctv_method-303)
-  - [CTV_Method=330](#ctv_method-330)
-  - [CTV_Method=331](#ctv_method-331)
-  - [CTV_Method=332](#ctv_method-332)
-  - [CTV_Method=333](#ctv_method-333)
-
-- [Can I specify a custom CTV method?](#can-i-specify-a-custom-ctv-method)
+[[_TOC_]]
 
 
 # What are CTVs?
@@ -48,6 +31,9 @@ A - B, where<br>A=average of three frames around the frame specified by [CTV_las
 ### Illustration
 ![ctv22](uploads/c1873a421968e11d914c8e04bc665755/ctv22.png)
 
+## [CTV_Method](Report-generation-flags#ctv_method) = 222
+### Definition
+A - B, where<br>A=average of four frames starting at [CTV_lastframe](Report-generation-flags#ctv_lastframe)<br>B=average of four frames starting at [CTV_firstframe](Report-generation-flags#ctv_firstframe).
 
 ## [CTV_Method](Report-generation-flags#ctv_method) = 35
 ### Definition
