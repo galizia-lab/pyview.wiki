@@ -139,12 +139,12 @@ None
 # mv_FirstFrame
 
 ### What does it do?
-Specifies the frame number of the data that is to correspond to the first frame of the output.
+Indicates a frame number, all frames before this frame will be excluded. First frame has number 0
 
 **Default value:** 0
 
 ### What values can it take?
-An integer value greater than or equal to 0. 0 is interpreted as 1 (frame number 1)
+An integer >= 0. First frame has number 0
 
 ### Are values expected to be in specific units?
 Yes. Frame number.
@@ -220,14 +220,12 @@ Related flags: [mv_percentileScale](#mv_percentilescale), [mv_percentileValue](#
 # mv_LastFrame
 
 ### What does it do?
-Specifies the frame number of the data that is to correspond to the last frame of the output.
+Indicates a frame number. All frames after this frame will be excluded. First frame has number 0. Negative value or 0 will result in no frame exclusion from the end.
 
 **Default value:** -1 (is interpreted as the last frame of the data)
 
 ### What values can it take?
-An integer value greater than or equal to 0. Or -1 for switching off.
-
-**TODO**
+An integer > 0. First frame has number 0.
 
 ### Are values expected to be in specific units?
 Yes. Frame numbers.
