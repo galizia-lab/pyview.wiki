@@ -6,12 +6,15 @@
 5. You're done!
 
 # Pre-Installation
-1. Check if git is installed on your system by opening a terminal/Powershell and typing in `git --version`. Otherwise, install it from [here](https://git-scm.com/downloads) 
-2. Make sure ssh is installed by opening a terminal/Powershell and typing in `ssh --version`. Else install it. [Windows How-to](https://www.howtogeek.com/336775/how-to-enable-and-use-windows-10s-built-in-ssh-commands/), [Linux How-to](https://www.tecmint.com/install-openssh-server-in-linux/). Should be preinstalled on MAC.
-3. Create an ssh-key pair and add it to your account on this git server (gitlab.inf.uni-konstanz.de) ([How-to](https://gitlab.inf.uni-konstanz.de/help/ssh/README.md)). 
-1. Create a new **Python 3.7** environment for analysis using conda ([guide](https://docs.conda.io/projects/conda/en/latest/user-guide/tasks/manage-environments.html), **necessarily specify `python=3.7` at the end of the command**), pipenv ([guide](https://pipenv.readthedocs.io/en/latest/basics/#example-pipenv-workflow)), venv or any other python environment manager. (**Please specify that a Python 3.7 environment is required when typing in the create command**)
-2. Create a folder for organizing the source code of VIEW and projects on which it depends.
-3. Open a terminal/Powershell and navigate into the newly created folder and clone source code for VIEW, iltis and tillvisionio from this server:
+### Step 1: Ensure git is installed and working
+Check if git is installed on your system by opening a terminal/Powershell and typing in `git --version`. Otherwise, install it from [here](https://git-scm.com/downloads) 
+### Step 2: Ensure ssh is installed and working
+Make sure ssh is installed by opening a terminal/Powershell and typing in `ssh --version`. Else install it. [Windows How-to](https://www.howtogeek.com/336775/how-to-enable-and-use-windows-10s-built-in-ssh-commands/), [Linux How-to](https://www.tecmint.com/install-openssh-server-in-linux/). Should be preinstalled on MAC.
+### Step 3: Create and add ssh-key pair
+Create an ssh-key pair and add it to your account on this git server (gitlab.inf.uni-konstanz.de) ([How-to](https://gitlab.inf.uni-konstanz.de/help/ssh/README.md)). 
+### Step 4: Clone and organize source code
+1. Create a folder for organizing the source code of VIEW and projects on which it depends.
+2. Open a terminal/Powershell and navigate into the newly created folder and clone source code for VIEW, iltis and tillvisionio from this server:
 
 * VIEW: `git clone git@gitlab.inf.uni-konstanz.de:ag-galizia/view.git`
 * Tillvision: `git clone git@gitlab.inf.uni-konstanz.de:ag-galizia/tillvisionio.git`
@@ -19,8 +22,27 @@
 * RNMF: `git clone git@gitlab.inf.uni-konstanz.de:ag-galizia/FUImaging.git`
 
 Each command will create a new folder called "view" or "iltis" or "tillvisionio". These folders contains the source code of different repositories.
+### Step 5: Create python environment
+**With conda:** 
 
-7. Now you are ready to install VIEW!
+**NOTE**: If you have previously created an environment for VIEW without installing CaImAn, please delete the environment (`conda remove --name <environment_name> --all`) and start by installing CaImAn before other packages. Otherwise, you conda will find it hard to resolve dependencies and it will take forever to install CaImAn.
+
+1. Open a termimal/Powershell and navigate into the source code of VIEW cloned in Step 4.
+2. Run `conda env create -f ./conda_env.yml` ([more info if you run into problems](https://docs.conda.io/projects/conda/en/latest/user-guide/tasks/manage-environments.html#creating-an-environment-from-an-environment-yml-file))
+
+```
+If the above command gets stuck at "Resolving ....", it could be because you have default packages set in your `.condarc` file. In that case:
+ 1. Create a new environment with Python 3.7 without default pacakges:
+`conda create --no-default-packages -n <environment_name> python=3.7`
+ 2. Then install each dependency from `conda_env.yml` **from the channel conda-forge**
+`conda install -c conda-forge caiman pyqtgraph ...`
+```
+**Without conda:**
+1. Create a new virtual environment with **python 3.7**.
+
+ 
+
+### Step 6: Now you are ready to install VIEW!
 
 # Installing core dependencies
 1. [Install CaImAn](#installing-caiman)
@@ -29,24 +51,11 @@ Each command will create a new folder called "view" or "iltis" or "tillvisionio"
 
 ## Installing CaImAn
 ### With Conda
-**NOTE**: If you have previously created an environment for VIEW without installing CaImAn, please delete the environment (`conda remove --name <environment_name> --all`) and start by installing CaImAn before other packages. Otherwise, you conda will find it hard to resolve dependencies and it will take forever to install CaImAn.
-
-1. Open a terminal/Powershell.
-2. Activate the environment created [above](#pre-installation), for example using `conda activate <environment name>`
-3. Install CaImAn using `conda install -c conda-forge caiman`
-```
-If the above command gets stuck at "Resolving ....", you can try installing CaImAn 
-when creating the environment itself. For this you will need to: 
- 1. Remove the environment previously created
-(`conda remove --name <environment_name> --all`)
- 2. Create new environment with Python 3.7 and caiman with: 
-`conda create --no-default-packages -n <environment_name> python=3.7 -c conda-forge caiman` 
-```
-4. Setup caimanmanager ([guide](https://caiman.readthedocs.io/en/master/Installation.html#setting-up-caimanmanager))
+You have already installed CaImAn in Step 5 [above](#pre-installation). You need to only setup caiman manager ([guide](https://caiman.readthedocs.io/en/master/Installation.html#setting-up-caimanmanager))
 
 ### Without Conda
 1. Open a terminal/Powershell.
-2. Activate the environment created [above](#pre-installation), for example using `pipenv shell`
+2. Activate the environment created [above](#pre-installation)
 3. Navigate to the folder containing code repositories, that was created [above](#pre-installation) `cd <path/to/folder>`
 4. Clone CaImAn source code from GitHub `git clone https://github.com/flatironinstitute/CaImAn`
 5. Install dependencies of CaImAn `pip install -r CaImAn/requirements_gpu.txt`
