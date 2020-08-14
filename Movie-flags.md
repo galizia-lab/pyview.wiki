@@ -139,7 +139,7 @@ None
 # mv_FirstFrame
 
 ### What does it do?
-Indicates a frame number, all frames before this frame will be excluded. First frame has number 0
+Indicates a frame number, all frames before this frame will be excluded in movie output. First frame has number 0. Negative value will result in exclusion of no frames at the beginning.
 
 **Default value:** 0
 
@@ -220,7 +220,7 @@ Related flags: [mv_percentileScale](#mv_percentilescale), [mv_percentileValue](#
 # mv_LastFrame
 
 ### What does it do?
-Indicates a frame number. All frames after this frame will be excluded. First frame has number 0. Negative value or 0 will result in no frame exclusion from the end.
+Indicates a frame number. All frames after this frame will be excluded in movie output. First frame has number 0. Negative value or 0 will result in exclusion of no frames at the end.
 
 **Default value:** -1 (is interpreted as the last frame of the data)
 
