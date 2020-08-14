@@ -25,7 +25,7 @@ Each command will create a new folder called "view" or "iltis" or "tillvisionio"
 ### Step 5: Create python environment
 **With conda:** 
 
-**NOTE**: If you have previously created an environment for VIEW without installing CaImAn, please delete the environment (`conda remove --name <environment_name> --all`) and start by installing CaImAn before other packages. Otherwise, you conda will find it hard to resolve dependencies and it will take forever to install CaImAn.
+**NOTE**: If you have previously created an environment for VIEW without installing CaImAn, please delete the environment (`conda remove --name <environment_name> --all`).
 
 1. Open a termimal/Powershell and navigate into the source code of VIEW cloned in Step 4.
 2. Run `conda env create -f ./conda_env.yml` ([more info if you run into problems](https://docs.conda.io/projects/conda/en/latest/user-guide/tasks/manage-environments.html#creating-an-environment-from-an-environment-yml-file))
@@ -51,6 +51,9 @@ If the above command gets stuck at "Resolving ....", it could be because you hav
 
 ## Installing CaImAn
 ### With Conda
+
+**NOTE**: If you have previously created an environment for VIEW without installing CaImAn, please delete the environment (`conda remove --name <environment_name> --all`) and start by creating a new python environment as described in Step 5 [above](#pre-installation). Otherwise, you conda will find it hard to resolve dependencies and it will take forever to install CaImAn.
+
 You have already installed CaImAn in Step 5 [above](#pre-installation). You need to only setup caiman manager ([guide](https://caiman.readthedocs.io/en/master/Installation.html#setting-up-caimanmanager))
 
 ### Without Conda
