@@ -96,12 +96,17 @@ None
 # mv_displayTime
 
 ### What does it do?
-Specifies the font size, as a fraction of mv_ygap, that is used to print frame times on the annotation frame of the movie output. Frame times are not printed when this flag is set to 0.
+Controls the font size of the time string in movie output.
+NOTE: Since all other fonts try to scale with the time string, this could be used to control the font size of all text in movie output.
 
 **Default value:** 0.8
 
 ### What values can it take?
-A float value in [0,1].  Value 0.5 gives a nice size. 
+A float value. Possibilities:
+0: no time string is drawn. 
+1: time string is drawn, with an internally calculated appropriate font.
+(0, 1): try to make the font smaller than the internally calculated appropriate font. May not work if font size<8
+>1: try to make the font larger than internally calculated appropriate font.
 
 
 ### Are values expected to be in specific units?
