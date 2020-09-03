@@ -293,11 +293,16 @@ Overlay other information to overview output.
 
 ### What values can it take?
 
-Integer values. Valid values are:
-- 0: do nothing
-- 1: puts unfilled squares/circles/polygons in the coordinate positions from `.coor/.roi` file. If both files are present, only the `.roi` file is used. Border color will be that which is specified in [SO_fgColor](Overview-flags#so_fgcolor).
-- 4: same as 1, but the squares/circles/polygons have different colors and the overview frame underneath is replaced by all black pixels.
-- 5: shows the perimeter of the `.area/.area.tif` file
+Integers greater than 10. Currently, the tenths (second-last) digit indicates:
+-0: do nothing
+-1: puts unfilled squares/circles/polygons with the foreground color specified in the flag 'SO_fgColor'
+-2: same as 1, but the squares/circles/polygons have different colors and the overview frame underneath is replaced by all background.
+
+AND 
+
+the units (last) digit indicates the source from which ROI information is sourced. See the documentation of the flag 'RM_ROITrace' for this.
+
+**E.g.**: SO_showROIs=14. The tenths digit is 1, so it puts unfilled ROIs and units digit is 4, so the info will be sourced from the .roi.tif file
 
 
 ### Are values expected to be in specific units?
