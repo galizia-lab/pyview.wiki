@@ -293,14 +293,15 @@ Overlay other information to overview output.
 
 ### What values can it take?
 
-Integers greater than 10. Currently, the tenths (second-last) digit indicates:
--0: do nothing
--1: puts unfilled squares/circles/polygons with the foreground color specified in the flag 'SO_fgColor'
--2: same as 1, but the squares/circles/polygons have different colors and the overview frame underneath is replaced by all background.
+0 or integers greater than 10. Currently, the tenths (second-last) digit indicates:
+
+- 0: do nothing
+- 1: puts unfilled squares/circles/polygons with the foreground color specified in the flag 'SO_fgColor'
+- 2: same as 1, but the squares/circles/polygons have different colors and the overview frame underneath is replaced by all background.
 
 AND 
 
-the units (last) digit indicates the source from which ROI information is sourced. See the documentation of the flag 'RM_ROITrace' for this.
+the units (last) digit indicates the source from which ROI information is sourced. See the documentation of the flag [RM_ROITrace](Report-generation-flags#rm_roitrace) for this.
 
 **E.g.**: SO_showROIs=14. The tenths digit is 1, so it puts unfilled ROIs and units digit is 4, so the info will be sourced from the .roi.tif file
 
@@ -309,7 +310,7 @@ the units (last) digit indicates the source from which ROI information is source
 No
 
 ### Special Notes
-None
+[RM_ROITrace](Report-generation-flags#rm_roitrace)
 
 # SO_thresholdOn
 
