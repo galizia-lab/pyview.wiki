@@ -181,32 +181,32 @@ The behavior of many functions are exactly the same as that for exporting movies
 ## Mark ROI from `.roi` file
 |![FakeData_raw666_00_defaults](uploads/16797ea899e20b2894201f50f9de78ef/FakeData_raw666_00_defaults.png)|![FakeData_raw666_00animal_only_roi_showROIs1_cutborder5](uploads/001b9af020d9e8f0487673092749d0d5/FakeData_raw666_00animal_only_roi_showROIs1_cutborder5.png)|
 |----------|-------|
-|[CTV_scalebar](Report-generation-flags#ctv_scalebar)=1, [SO_showROIs](Overview-flags#so_showrois)=0|[CTV_scalebar](Report-generation-flags#ctv_scalebar)=1, [SO_showROIs](Overview-flags#so_showrois)=1|
+|[CTV_scalebar](Report-generation-flags#ctv_scalebar)=1, [SO_showROIs](Overview-flags#so_showrois)=0|[CTV_scalebar](Report-generation-flags#ctv_scalebar)=1, [SO_showROIs](Overview-flags#so_showrois)=11|
 
 **Note:** An appropriately named `.roi` file should be present in the "Coor" folder.
 
 ## Mark ROI from `.coor` file
 |![FakeData_raw666_00_defaults](uploads/16797ea899e20b2894201f50f9de78ef/FakeData_raw666_00_defaults.png)|![FakeData_raw666_00animal_coor_showROIs1](uploads/765722cf0187da7cbd6f9fe6bbaac0af/FakeData_raw666_00animal_coor_showROIs1.png)|
 |----------|-------|
-|[CTV_scalebar](Report-generation-flags#ctv_scalebar)=1, [SO_showROIs](Overview-flags#so_showrois)=0, [RM_Radius](Report-generation-flags#rm_radius)=5|[CTV_scalebar](Report-generation-flags#ctv_scalebar)=1, [SO_showROIs](Overview-flags#so_showrois)=1, [RM_Radius](Report-generation-flags#rm_radius)=5|
+|[CTV_scalebar](Report-generation-flags#ctv_scalebar)=1, [SO_showROIs](Overview-flags#so_showrois)=0, [RM_Radius](Report-generation-flags#rm_radius)=5|[CTV_scalebar](Report-generation-flags#ctv_scalebar)=1, [SO_showROIs](Overview-flags#so_showrois)=10, [RM_Radius](Report-generation-flags#rm_radius)=5|
 
 **Notes:** 
 1. An appropriately named `.coor` file should be present in the "Coor" folder.
 2. The size of the squares are equal to the value of flag `RM_Radius`.
 3. If an appropriately named `.area/.area.tif` file is present, it will take precendence.
 
-## Remove overview and show ROIs in different colors
+## Remove overview and show ROIs in different colors from .roi file
 |![FakeData_raw666_00_defaults](uploads/16797ea899e20b2894201f50f9de78ef/FakeData_raw666_00_defaults.png)|![FakeData_raw666_00animal_only_roi_showROIs4](uploads/e4602cb7bfb79ffa1f42d482d2428f69/FakeData_raw666_00animal_only_roi_showROIs4.png)|
 |----------|-------|
-|[CTV_scalebar](Report-generation-flags#ctv_scalebar)=1, [SO_showROIs](Overview-flags#so_showrois)=0|[CTV_scalebar](Report-generation-flags#ctv_scalebar)=1, [SO_showROIs](Overview-flags#so_showrois)=4|
+|[CTV_scalebar](Report-generation-flags#ctv_scalebar)=1, [SO_showROIs](Overview-flags#so_showrois)=0|[CTV_scalebar](Report-generation-flags#ctv_scalebar)=1, [SO_showROIs](Overview-flags#so_showrois)=21|
 
 
 **Note:** An appropriately named `.roi` file should be present in the "Coor" folder.
 
-## Mark Area from `.area/.area.tif` file
+## Mark Area from `.area.tif` file
 |![FakeData_raw666_00_defaults](uploads/16797ea899e20b2894201f50f9de78ef/FakeData_raw666_00_defaults.png)|![FakeData_raw666_00showROIs5](uploads/e7fa16ab96092740edab2295b4c26fd9/FakeData_raw666_00showROIs5.png)|
 |----------|-------|
-|[CTV_scalebar](Report-generation-flags#ctv_scalebar)=1, [SO_showROIs](Overview-flags#so_showrois)=0|[CTV_scalebar](Report-generation-flags#ctv_scalebar)=1, [SO_showROIs](Overview-flags#so_showrois)=5|
+|[CTV_scalebar](Report-generation-flags#ctv_scalebar)=1, [SO_showROIs](Overview-flags#so_showrois)=0|[CTV_scalebar](Report-generation-flags#ctv_scalebar)=1, [SO_showROIs](Overview-flags#so_showrois)=15|
 
 
-**Note:** An appropriately named `.area/.area.tif` file should be present in the "Coor" folder.
+**Note:** An appropriately named `.area.tif` file should be present in the "Coor" folder.
