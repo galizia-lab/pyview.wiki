@@ -3,7 +3,7 @@
 | --- | --- | --- | --- |
 |[CTV_scalebar](Report-generation-flags#ctv_scalebar) | [CTV_firstframe](Report-generation-flags#ctv_firstframe)| [CTV_lastframe](Report-generation-flags#ctv_lastframe)| [CTV_Method](Report-generation-flags#ctv_method)| 
 |[CTV_MethodFile](Report-generation-flags#ctv_methodfile)|[FilterSpaceFlag](Report-generation-flags#filterspaceflag)|[FilterSpaceSize](Report-generation-flags#filterspacesize) | [FilterTimeFlag](Report-generation-flags#filtertimeflag)|
-|[FilterTimeSize](Report-generation-flags#filtertimesize)|[scalemin](Report-generation-flags#scalemin) | [scalemax](Report-generation-flags#scalemax)|[RM_Radius](Report-generation-flags#rm_radius) |
+|[FilterTimeSize](Report-generation-flags#filtertimesize)|[scalemin](Report-generation-flags#scalemin) | [scalemax](Report-generation-flags#scalemax)|[RM_Radius](Report-generation-flags#rm_radius) | [RM_ROITrace](Report-generation-flags#rm_roitrace) |
 
 
 # CTV_scalebar
@@ -223,3 +223,25 @@ Number of pixels
 
 ### Special Notes
 Related flags: [SO_showROIs](Overview-flags#so_showrois)
+
+
+# RM_ROITrace
+
+### What does it do?
+Indicates the file from which component masks are sourced
+
+**Default value:** 3
+
+### What values can it take?
+
+0 : read the .coor file
+1 : (not tested) read the .tif file (8-bit, value indicates the name of the glomerulus)
+2 : (not tested) read the .Area file (IDL format).
+3 : read the .roi file created in ILTIS
+4 : read the .roi.tif file created by a processing pipeline
+5 : read the .area.tif file created in ILTIS
+
+### Are values expected to be in specific units?
+No
+
+### Special Notes
