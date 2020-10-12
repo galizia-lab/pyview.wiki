@@ -7,13 +7,14 @@ This page contains information about installing and updating VIEW. There are two
 
 ## In Short
 1. [Prepare your computer for installing VIEW](#pre-installation)
-2. [Create an environment and install CaImAn](#installing-core-dependencies)
+2. [Create an environment and install CaImAn](#creating-a-python-environment-and-installing-caiman)
 3. [Optional] [Install plugins](#installing-plugins)
-4. [Install VIEW](#installing-view)
+4. [Install VIEW](#installing-updating-view)
 5. You're done!
 
 ## Pre-Installation
-### Step 1: Install Anaconda from [here](https://www.anaconda.com/products/individual). It might already be installed, check for the programs "Anaconda PowerShell" or "Anaconda Navigator".
+### Step 1: Install Anaconda 
+Use this [link](https://www.anaconda.com/products/individual). It might already be installed, check for the programs "Anaconda PowerShell" or "Anaconda Navigator".
 ### Step 1: Ensure git is installed and working
 Check if git is installed on your system by opening a terminal/Powershell and typing in `git --version`. Otherwise, install it from [here](https://git-scm.com/downloads) 
 ### Step 2: Ensure ssh is installed and working
@@ -21,10 +22,14 @@ Make sure ssh is installed by opening a terminal/Powershell and typing in `ssh -
 ### Step 3: Create and add ssh-key pair
 Create an ssh-key pair and add it to your account on this git server (gitlab.inf.uni-konstanz.de) ([How-to](https://gitlab.inf.uni-konstanz.de/help/ssh/README.md)). 
 ### Step 4 (Only on Windows): Tell git to use the proper SSH
-**WHY**: Git comes with its own installation of SSH which it will prefer over the one installed by Windows. So we need to tell Git to use the correct installation of SSH.
+
+**WHY**: Git comes with its own installation of SSH, which it will prefer over the one installed by Windows. So we need to tell Git to use the correct installation of SSH.
+
 **HOW**: In a Powershell type the command `git config --global core.sshCommand C:/Windows/System32/OpenSSH/ssh.exe`. In case you get an error, check the location of SSH installed by windows using the command `Get-service ssh` and use the correct executable in the command above.
 ### Step 5 (Only on Windows): Set SSH agent to start automatically.
+
 **WHY**: User authentication of our Gitlab server, where the source code of our softwares are hosted, is only possible using SSH keys, which were created in Step 3. We now need an "agent" to run in the background who will remember your SSH key details and provide them to the server whenever asked.
+
 **HOW**: Open a PowerShell **in administrator mode** and paste following command `Get-Service ssh-agent | Set-Service -StartupType Automatic -PassThru | Start-Service`
 ### Step 6: Give your SSH key details to the agent
 Start the ssh agent by typing `ssh-agent`. Then type `ssh-add <path to your key without any extension>` for the SSH key created in Step 3. It is by default in the folder ".ssh" in your home folder. When prompted enter your passphrase.
@@ -32,7 +37,9 @@ Start the ssh agent by typing `ssh-agent`. Then type `ssh-add <path to your key 
 You are ready to move on to the next step!
 
 ## Creating a Python environment and installing Caiman
-### Step 1: Download the environment file for conda (`conda_env.yml`) from [here](https://gitlab.inf.uni-konstanz.de/ag-galizia/view/-/blob/master/conda_env.yml)
+### Step 1: Download the environment file for conda 
+Download the file `conda_env.yml` from [here](https://gitlab.inf.uni-konstanz.de/ag-galizia/view/-/blob/master/conda_env.yml)
+
 **NOTE**: If you have previously created an environment for VIEW without installing CaImAn, please delete the environment (`conda remove --name <environment_name> --all`).
 
 ### Step 2: Create the conda environment
@@ -60,6 +67,12 @@ Although this plugin is supported, installation of this plugin takes a lot of ti
 1. Open an Anaconda Powershell.
 2. Activate the environment created [above](#pre-installation), using `conda activate view`
 3. Install / update view `pip install -U git+ssh://git@gitlab.inf.uni-konstanz.de/ag-galizia/view.git@master`. This will install the latest developmental version of VIEW which might have minor issues. To install a particular release version, check the list of versions available [here](https://gitlab.inf.uni-konstanz.de/ag-galizia/view/-/tags) and install it using `pip install -U git+ssh://git@gitlab.inf.uni-konstanz.de/ag-galizia/view.git@<tag name>`
+
+**NOTE**:In case you get an error like:
+
+`Command errored out with exit status 128: git clone -q 'ssh://****@gitlab.inf.uni-konstanz.de:ag-galizia/view.git' /tmp/pip-req-build-wg4mtskt Check the logs for full command output.`
+
+Your ssh-agent is not running or does not know your credentials. On Windows, repeat steps 4, 5 and 6 of [Pre-Installation](#pre-installation). On Linux and Mac, repeat step 6 of [Pre-Installation](#pre-installation). Now try the above commands again.
 
 ## Done
 You have installed / updated VIEW!
