@@ -85,10 +85,10 @@ You have installed / updated VIEW!
 
 ## In Short
 1. [Prepare your computer for installing VIEW](#pre-installation)
-2. [Download the source code]
-2. [Install core dependencies](#installing-core-dependencies)
-3. [Optional] [Install plugins](#installing-plugins)
-4. [Install VIEW](#installing-view)
+2. [Download the source code](#step-1-download-and-organize-source-code)
+2. [Install core dependencies](#step-2-installing-core-dependencies)
+3. [Optional] [Install plugins](#step-3-installing-plugins)
+4. [Install VIEW](#step-4-installing-view)
 5. You're done!
 
 ## Step 1: Download and organize source code
@@ -134,9 +134,14 @@ Create a new environment and install CaImAn as described [above](#creating-a-pyt
 ### Step 2c: Installing ILTIS
 Repeat the same procedure as above, instead this time navigating into the folder containing the source code of ILTIS (iltis)
 
+## Step 3: Installing plugins
+Install plugins if required using the guide [above](#installing-plugins)
 
-## Step 3: Installing VIEW
+## Step 4: Installing VIEW
 Repeat the same procedure as above, instead this time navigating into the folder containing the source code of VIEW (view)
+
+## Step 5: Done!
+You have installed VIEW as a developer!
 
 
 # Updating to latest version as a developer
