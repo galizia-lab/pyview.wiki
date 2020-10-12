@@ -1,33 +1,42 @@
-# In Short
+This page contains information about installing and updating VIEW. There are two ways of installing VIEW.
+
+1. [As a normal user (quick and easy)]
+2. [As a developer (more involved)]
+
+# Installing VIEW as a normal user
+
+## In Short
 1. [Prepare your computer for installing VIEW](#pre-installation)
-2. [Install core dependencies of VIEW](#installing-core-dependicies)
+2. [Create an environment and install CaImAn](#installing-core-dependencies)
 3. [Optional] [Install plugins](#installing-plugins)
 4. [Install VIEW](#installing-view)
 5. You're done!
 
-# Pre-Installation
+## Pre-Installation
+### Step 1: Install Anaconda from [here](https://www.anaconda.com/products/individual). It might already be installed, check for the programs "Anaconda PowerShell" or "Anaconda Navigator".
 ### Step 1: Ensure git is installed and working
 Check if git is installed on your system by opening a terminal/Powershell and typing in `git --version`. Otherwise, install it from [here](https://git-scm.com/downloads) 
 ### Step 2: Ensure ssh is installed and working
-Make sure ssh is installed by opening a terminal/Powershell and typing in `ssh --version`. Else install it. [Windows How-to](https://www.howtogeek.com/336775/how-to-enable-and-use-windows-10s-built-in-ssh-commands/), [Linux How-to](https://www.tecmint.com/install-openssh-server-in-linux/). Should be preinstalled on MAC.
+Make sure ssh is installed by opening a terminal/Powershell and typing in `ssh --version`. Else install it. [Windows How-to](https://www.howtogeek.com/336775/how-to-enable-and-use-windows-10s-built-in-ssh-commands/), On Linux: install the package `openssh-client` using your package manager. Should be preinstalled on MAC.
 ### Step 3: Create and add ssh-key pair
 Create an ssh-key pair and add it to your account on this git server (gitlab.inf.uni-konstanz.de) ([How-to](https://gitlab.inf.uni-konstanz.de/help/ssh/README.md)). 
-### Step 4: Clone and organize source code
-1. Create a folder for organizing the source code of VIEW and projects on which it depends.
-2. Open a terminal/Powershell and navigate into the newly created folder and clone source code for VIEW, iltis and tillvisionio from this server:
+### Step 4 (Only on Windows): Tell git to use the proper SSH
+**WHY**: Git comes with its own installation of SSH which it will prefer over the one installed by Windows. So we need to tell Git to use the correct installation of SSH.
+**HOW**: In a Powershell type the command `git config --global core.sshCommand C:/Windows/System32/OpenSSH/ssh.exe`. In case you get an error, check the location of SSH installed by windows using the command `Get-service ssh` and use the correct executable in the command above.
+### Step 5 (Only on Windows): Set SSH agent to start automatically.
+**WHY**: User authentication of our Gitlab server, where the source code of our softwares are hosted, is only possible using SSH keys, which were created in Step 3. We now need an "agent" to run in the background who will remember your SSH key details and provide them to the server whenever asked.
+**HOW**: Open a PowerShell **in administrator mode** and paste following command `Get-Service ssh-agent | Set-Service -StartupType Automatic -PassThru | Start-Service`
+### Step 6: Give your SSH key details to the agent
+Start the ssh agent by typing `ssh-agent`. Then type `ssh-add <path to your key without any extension>` for the SSH key created in Step 3. It is by default in the folder ".ssh" in your home folder. When prompted enter your passphrase.
+### Step 7: Done!
+You are ready to move on to the next step!
 
-* VIEW: `git clone git@gitlab.inf.uni-konstanz.de:ag-galizia/view.git`
-* Tillvision: `git clone git@gitlab.inf.uni-konstanz.de:ag-galizia/tillvisionio.git`
-* ILTIS: `git clone git@gitlab.inf.uni-konstanz.de:ag-galizia/iltis.git`
-* RNMF: `git clone git@gitlab.inf.uni-konstanz.de:ag-galizia/FUImaging.git`
-
-Each command will create a new folder called "view" or "iltis" or "tillvisionio". These folders contains the source code of different repositories.
-### Step 5: Create python environment
-**With conda:** 
-
+## Creating a Python environment and installing Caiman
+### Step 1: Download the environment file for conda (`conda_env.yml`) from [here](https://gitlab.inf.uni-konstanz.de/ag-galizia/view/-/blob/master/conda_env.yml)
 **NOTE**: If you have previously created an environment for VIEW without installing CaImAn, please delete the environment (`conda remove --name <environment_name> --all`).
 
-1. Open a termimal/Powershell and navigate into the source code of VIEW cloned in Step 4.
+### Step 2: Create the conda environment
+1. Open a termimal/Powershell and navigate into the the folder where the file `conda_env.yml` was downloaded. 
 2. Run `conda env create -f ./conda_env.yml` ([more info if you run into problems](https://docs.conda.io/projects/conda/en/latest/user-guide/tasks/manage-environments.html#creating-an-environment-from-an-environment-yml-file))
 
 ```
@@ -37,12 +46,33 @@ If the above command gets stuck at "Resolving ....", it could be because you hav
  2. Then install each dependency from `conda_env.yml` **from the channel conda-forge**
 `conda install -c conda-forge caiman pyqtgraph ...`
 ```
-**Without conda:**
-1. Create a new virtual environment with **python 3.7**.
 
- 
+## Installing plugins
+**NOTE:** These plugins are not required when using basic features of VIEW. They can be installed later as and when required.
+### RNMF
+Repeat the same procedure as above, instead cloning from [this](https://gitlab.inf.uni-konstanz.de/ag-galizia/FUImaging) repository and navigating into the cloned folder.
 
-### Step 6: Now you are ready to install VIEW!
+### SimpleElastix
+Although this plugin is supported, installation of this plugin takes a lot of time and is often tricky. [Here](https://simpleelastix.readthedocs.io/GettingStarted.html) is a guide.
+
+
+## Installing / Updating VIEW
+1. Open an Anaconda Powershell.
+2. Activate the environment created [above](#pre-installation), using `conda activate view`
+3. Install / update view `pip install -U git+ssh://git@gitlab.inf.uni-konstanz.de/ag-galizia/view.git@master`. This will install the latest developmental version of VIEW which might have minor issues. To install a particular release version, check the list of versions available [here](https://gitlab.inf.uni-konstanz.de/ag-galizia/view/-/tags) and install it using `pip install -U git+ssh://git@gitlab.inf.uni-konstanz.de/ag-galizia/view.git@<tag name>`
+
+## Done
+You have installed / updated VIEW!
+
+
+# Installing as a developer
+
+## In Short
+1. [Prepare your computer for installing VIEW](#pre-installation)
+2. [Create an environment and install CaImAn](#installing-core-dependencies)
+3. [Optional] [Install plugins](#installing-plugins)
+4. [Install VIEW](#installing-view)
+5. You're done!
 
 # Installing core dependencies
 1. [Install CaImAn](#installing-caiman)
@@ -79,13 +109,6 @@ You have already installed CaImAn in Step 5 [above](#pre-installation). You need
 ## Installing ILTIS
 Repeat the same procedure as above, instead this time navigating into the folder containing the source code of ILTIS (iltis)
 
-# Installing plugins
-**NOTE:** These plugins are not required when using basic features of VIEW. They can be installed later as and when requried.
-### RNMF
-Repeat the same procedure as above, instead cloning from [this](https://gitlab.inf.uni-konstanz.de/ag-galizia/FUImaging) repository and navigating into the cloned folder.
-
-### SimpleElastix
-Although this plugin is supported, installation of this plugin takes a lot of time and is often tricky. [Here](https://simpleelastix.readthedocs.io/GettingStarted.html) is a guide.
 
 
 # Installing VIEW
