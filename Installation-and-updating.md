@@ -87,7 +87,7 @@ You have installed VIEW!
 
 ## Updating VIEW
 1. Open an Anaconda Powershell.
-2. Activate the environment created [above](#pre-installation), using `conda activate view`1. Update tillvisionio using ``
+2. Activate the environment created [above](#pre-installation), using `conda activate view`
 3. Update tillvisionio `pip install -U git+ssh://git@gitlab.inf.uni-konstanz.de/ag-galizia/tillvisionio.git@master`
 4. Update iltis `pip install -U git+ssh://git@gitlab.inf.uni-konstanz.de/ag-galizia/iltis.git@master`
 5. Update VIEW:
