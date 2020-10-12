@@ -168,7 +168,7 @@ VIEW is being developed together with ILTIS and tillvisionio. Hence it is highly
 4. Update your repository to changes from remote:
 `git pull origin master --tags`. If the output of this command is "Already up to date", no updates are available and you can skip the remaining steps.
 5. Check the available tags either by checking "Repository"->"Tags" (on the left panel) or using the command `git tag` in Powershell.
-6. heckout a version you want to install using the command `git checkout <tag-name>`. Using the latest tag is recommended. You have successfully switched to the latest tag if you see the output `Note: switching to ..... Head is now at ......`(**If no tags exist,** checkout the master using `git checkout master`.)
+6. Checkout a version you want to install using the command `git checkout <tag-name>`. Using the latest tag is recommended. You have successfully switched to the latest tag if you see the output `Note: switching to ..... Head is now at ......`(**If no tags exist,** checkout the master using `git checkout master`.)
 7. Update the installation of ILTIS in your environment
 `pip install -U ./`
 <br> **NOTE:** you might be prompted, multiple times, for your password associated with your ssh key for gitlab.inf.uni-konstanz.de
