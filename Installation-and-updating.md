@@ -104,9 +104,9 @@ You have installed / updated VIEW!
 Each command will create a new folder called "view" or "iltis" or "tillvisionio". These folders contains the source code of different repositories.
 
 ## Step 3: Installing core dependencies
-1. [Install CaImAn](#installing-caiman)
-1. [Install tilvisionio](#installing-tillvision-io)
-2. [Install ILTIS](#installing-iltis)
+1. [Install CaImAn](#step-3a-installing-caiman)
+1. [Install tilvisionio](#step-3b-installing-tillvisionio)
+2. [Install ILTIS](#step-3c-installing-iltis)
 
 ### Step 3a: Installing CaImAn
 #### With Conda
@@ -132,13 +132,13 @@ Create a new environment and install CaImAn as described [above](#creating-a-pyt
 7. Installation of tillvisionio done! You can install ILTIS next.
 
 ### Step 3c: Installing ILTIS
-Repeat the same procedure as above, instead this time navigating into the folder containing the source code of ILTIS (iltis)
+Repeat the procedure used to install tillvisionio, instead this time navigating into the folder containing the source code of ILTIS (iltis)
 
 ## Step 4: Installing plugins
 Install plugins if required using the guide [above](#installing-plugins)
 
 ## Step 5: Installing VIEW
-Repeat the same procedure as above, instead this time navigating into the folder containing the source code of VIEW (view)
+Repeat the procedure used to install tillvisionio, instead this time navigating into the folder containing the source code of VIEW (view)
 
 ## Step 6: Done!
 You have installed VIEW as a developer!
