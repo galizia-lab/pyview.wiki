@@ -1,7 +1,7 @@
 This page contains information about installing and updating VIEW. There are two ways of installing VIEW.
 
-1. [As a normal user (quick and easy)]
-2. [As a developer (more involved)]
+1. [As a normal user (quick and easy)](#installing-view-as-a-normal-user)
+2. [As a developer (more involved)](#installing-as-a-developer)
 
 # Installing VIEW as a normal user
 
@@ -54,6 +54,9 @@ If the above command gets stuck at "Resolving ....", it could be because you hav
 `conda install -c conda-forge caiman pyqtgraph ...`
 ```
 
+### Step 3: Setup CaImAn manager
+Setup CaImAn manager using this ([guide](https://caiman.readthedocs.io/en/master/Installation.html#setting-up-caimanmanager))
+
 ## Installing plugins
 **NOTE:** These plugins are not required when using basic features of VIEW. They can be installed later as and when required.
 ### RNMF
@@ -82,56 +85,64 @@ You have installed / updated VIEW!
 
 ## In Short
 1. [Prepare your computer for installing VIEW](#pre-installation)
-2. [Create an environment and install CaImAn](#installing-core-dependencies)
+2. [Download the source code]
+2. [Install core dependencies](#installing-core-dependencies)
 3. [Optional] [Install plugins](#installing-plugins)
 4. [Install VIEW](#installing-view)
 5. You're done!
 
-# Installing core dependencies
+## Step 1: Download and organize source code
+1. Create a folder for organizing the source code of VIEW and projects on which it depends.
+2. Open a terminal/Powershell and navigate into the newly created folder and clone source code for VIEW, iltis and tillvisionio from this server:
+
+* VIEW: `git clone git@gitlab.inf.uni-konstanz.de:ag-galizia/view.git`
+* CaImAn: `git clone https://github.com/flatironinstitute/CaImAn`
+* Tillvision: `git clone git@gitlab.inf.uni-konstanz.de:ag-galizia/tillvisionio.git`
+* ILTIS: `git clone git@gitlab.inf.uni-konstanz.de:ag-galizia/iltis.git`
+* RNMF: `git clone git@gitlab.inf.uni-konstanz.de:ag-galizia/FUImaging.git`
+
+Each command will create a new folder called "view" or "iltis" or "tillvisionio". These folders contains the source code of different repositories.
+
+## Step 2: Installing core dependencies
 1. [Install CaImAn](#installing-caiman)
 1. [Install tilvisionio](#installing-tillvision-io)
 2. [Install ILTIS](#installing-iltis)
 
-## Installing CaImAn
-### With Conda
+### Step 2a: Installing CaImAn
+#### With Conda
+Create a new environment and install CaImAn as described [above](#creating-a-python-environment-and-installing-caiman). 
 
-**NOTE**: If you have previously created an environment for VIEW without installing CaImAn, please delete the environment (`conda remove --name <environment_name> --all`) and start by creating a new python environment as described in Step 5 [above](#pre-installation). Otherwise, you conda will find it hard to resolve dependencies and it will take forever to install CaImAn.
-
-You have already installed CaImAn in Step 5 [above](#pre-installation). You need to only setup caiman manager ([guide](https://caiman.readthedocs.io/en/master/Installation.html#setting-up-caimanmanager))
-
-### Without Conda
+#### Without Conda
 1. Open a terminal/Powershell.
-2. Activate the environment created [above](#pre-installation)
-3. Navigate to the folder containing code repositories, that was created [above](#pre-installation) `cd <path/to/folder>`
-4. Clone CaImAn source code from GitHub `git clone https://github.com/flatironinstitute/CaImAn`
-5. Install dependencies of CaImAn `pip install -r CaImAn/requirements_gpu.txt`
-6. Install CaImAn `pip install ./CaImAn/`
-7. Set some environment variables for CaImAn ([guide](https://caiman.readthedocs.io/en/master/Installation.html#setting-up-environment-variables)). Make sure to set only for your python environment and not globally.
-8. Setup caimanmanager ([guide](https://caiman.readthedocs.io/en/master/Installation.html#setting-up-caimanmanager))
+2. Create a new **Python 3.7** environment called `view` and activate it.
+3. Navigate to the folder containing the source code of CaImAn `cd <path/to/folder>`
+4. Install dependencies of CaImAn `pip install -r CaImAn/requirements_gpu.txt`
+5. Install CaImAn `pip install ./CaImAn/`
+6. Set some environment variables for CaImAn ([guide](https://caiman.readthedocs.io/en/master/Installation.html#setting-up-environment-variables)). Make sure to set only for your python environment and not globally.
+7. Setup caimanmanager ([guide](https://caiman.readthedocs.io/en/master/Installation.html#setting-up-caimanmanager))
 
 
-## Installing tillvisionio
+### Step 2b: Installing tillvisionio
 1. Open a terminal/Powershell.
-2. Activate the environment created [above](#pre-installation), for example using `conda activate <environment name>` or `pipenv shell`
+2. Activate the environment `view` created [above](#installing-caiman), for example using `conda activate <environment name>`
 3. Navigate into the folder containing the source code of tillvisionio. `cd <drag the folder 'tillvisionio' here from file explorer>`. This folder was created in Step 6 of "Pre-Installation" above. Check that this folder contains the file `setup.py`.
 4. Check the available tags either by checking "Repository"->"Tags" (on the left panel) or using the command `git tag` in Powershell.
 5. Checkout a version you want to install using the command `git checkout <tag-name>`. Using the latest tag is recommended. You have successfully switched to the latest tag if you see the output `Note: switching to ..... Head is now at ......`(**If no tags exist,** checkout the master using `git checkout master`.)
 6. Install tillvisionio: `pip install .` (Note the "." at the end)<br> (**NOTES:** (1) you might be prompted, multiple times, for your password associated with your ssh key for gitlab.inf.uni-konstanz.de (2) If you get an error at this stage saying **"failed to verify SSL certificate"**, try to do `pip install setuptools-scm` first and then `pip install .`)<br>
 7. Installation of tillvisionio done! You can install ILTIS next.
 
-## Installing ILTIS
+### Step 2c: Installing ILTIS
 Repeat the same procedure as above, instead this time navigating into the folder containing the source code of ILTIS (iltis)
 
 
-
-# Installing VIEW
+## Step 3: Installing VIEW
 Repeat the same procedure as above, instead this time navigating into the folder containing the source code of VIEW (view)
 
 
-# Updating to latest version
+# Updating to latest version as a developer
 VIEW is being developed together with ILTIS and tillvisionio. Hence it is highly recommended to use VIEW with contemporary versions of ILTIS and tillvisionio. Hence it is recommended to update ILTIS and tillvisionio before updating VIEW.
 
-## Updating ILTIS 
+### Updating ILTIS as a developer
 1. Activate the environment created [above](#pre-installation), for example using `conda activate <environment name>` or `pipenv shell`
 2. Navigate into the folder containing the source code. `cd <drag the folder 'iltis' here from file explorer>`. This folder was created in Step 6 of "Pre-Installation" above. Check that this folder contains the file `setup.py`.
 3. Checkout your master branch. `git checkout master`. This is required for the next step.
@@ -145,5 +156,5 @@ VIEW is being developed together with ILTIS and tillvisionio. Hence it is highly
 ## Updating tillvisionio
 Repeat the same steps as for [updating ILTIS](#updating-iltis) above but by navgating into the folder "tillvisionio".
 
-## Updating VIEW
+### Updating VIEW as a developer
 Repeat the same steps as for [updating ILTIS](#updating-iltis) above but by navgating into the folder "view".
