@@ -1,7 +1,12 @@
-This page contains information about installing and updating VIEW. There are two ways of installing VIEW.
+This page contains information about installing and updating VIEW. There are two ways of installing/ updating VIEW.
 
-1. [As a normal user (quick and easy)](#installing-view-as-a-normal-user)
-2. [As a developer (more involved)](#installing-as-a-developer)
+1. As a normal user (quick and easy) 
+  - [Installing](#installing-view-as-a-normal-user) 
+  - [Updating](#updating-view)
+2. As a developer (more involved) 
+  - [Installing](#installing-as-a-developer) 
+  - [Updating](#updating-to-latest-version-as-a-developer)
+ 
 
 # Installing VIEW as a normal user
 
@@ -9,7 +14,7 @@ This page contains information about installing and updating VIEW. There are two
 1. [Prepare your computer for installing VIEW](#pre-installation)
 2. [Create an environment and install CaImAn](#creating-a-python-environment-and-installing-caiman)
 3. [Optional] [Install plugins](#installing-plugins)
-4. [Install VIEW](#installing-updating-view)
+4. [Install VIEW](#installing-view)
 5. You're done!
 
 ## Pre-Installation
@@ -66,7 +71,7 @@ Repeat the same procedure as above, instead cloning from [this](https://gitlab.i
 Although this plugin is supported, installation of this plugin takes a lot of time and is often tricky. [Here](https://simpleelastix.readthedocs.io/GettingStarted.html) is a guide.
 
 
-## Installing / Updating VIEW
+## Installing VIEW
 1. Open an Anaconda Powershell.
 2. Activate the environment created [above](#pre-installation), using `conda activate view`
 3. Install / update view `pip install -U git+ssh://git@gitlab.inf.uni-konstanz.de/ag-galizia/view.git@master`. This will install the latest developmental version of VIEW which might have minor issues. To install a particular release version, check the list of versions available [here](https://gitlab.inf.uni-konstanz.de/ag-galizia/view/-/tags) and install it using `pip install -U git+ssh://git@gitlab.inf.uni-konstanz.de/ag-galizia/view.git@<tag name>`
@@ -78,8 +83,17 @@ Although this plugin is supported, installation of this plugin takes a lot of ti
 Your ssh-agent is not running or does not know your credentials. On Windows, repeat steps 4, 5 and 6 of [Pre-Installation](#pre-installation). On Linux and Mac, repeat step 6 of [Pre-Installation](#pre-installation). Now try the above commands again.
 
 ## Done
-You have installed / updated VIEW!
+You have installed VIEW!
 
+## Updating VIEW
+1. Open an Anaconda Powershell.
+2. Activate the environment created [above](#pre-installation), using `conda activate view`1. Update tillvisionio using ``
+3. Update tillvisionio `pip install -U git+ssh://git@gitlab.inf.uni-konstanz.de/ag-galizia/tillvisionio.git@master`
+4. Update iltis `pip install -U git+ssh://git@gitlab.inf.uni-konstanz.de/ag-galizia/iltis.git@master`
+5. Update VIEW:
+  - current development version: `pip install -U git+ssh://git@gitlab.inf.uni-konstanz.de/ag-galizia/view.git@master`  
+  - a version newly tagged: `pip install -U git+ssh://git@gitlab.inf.uni-konstanz.de/ag-galizia/view.git@<tag name>`
+6. You have updated VIEW to a new version!
 
 # Installing as a developer
 
