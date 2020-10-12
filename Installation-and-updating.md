@@ -14,7 +14,7 @@ This page contains information about installing and updating VIEW. There are two
 
 ## Pre-Installation
 ### Step 1: Install Anaconda 
-Use this [link](https://www.anaconda.com/products/individual). It might already be installed, check for the programs "Anaconda PowerShell" or "Anaconda Navigator".
+Use this [link](https://www.anaconda.com/products/individual). It might already be installed, check for the programs "Anaconda PowerShell" or "Anaconda Navigator". You might want to skip this if you are installing VIEW in developer mode and want to not use Anaconda
 ### Step 1: Ensure git is installed and working
 Check if git is installed on your system by opening a terminal/Powershell and typing in `git --version`. Otherwise, install it from [here](https://git-scm.com/downloads) 
 ### Step 2: Ensure ssh is installed and working
@@ -86,14 +86,14 @@ You have installed / updated VIEW!
 ## In Short
 1. [Prepare your computer for installing VIEW](#pre-installation)
 2. [Download the source code](#step-1-download-and-organize-source-code)
-2. [Install core dependencies](#step-2-installing-core-dependencies)
-3. [Optional] [Install plugins](#step-3-installing-plugins)
-4. [Install VIEW](#step-4-installing-view)
+2. [Install core dependencies](#step-3-installing-core-dependencies)
+3. [Optional] [Install plugins](#step-4-installing-plugins)
+4. [Install VIEW](#step-5-installing-view)
 5. You're done!
 
-## Step 1: Download and organize source code
+## Step 2: Download and organize source code
 1. Create a folder for organizing the source code of VIEW and projects on which it depends.
-2. Open a terminal/Powershell and navigate into the newly created folder and clone source code for VIEW, iltis and tillvisionio from this server:
+2. Open a terminal/Powershell and navigate into the newly created folder and clone the source code of the following repositories:
 
 * VIEW: `git clone git@gitlab.inf.uni-konstanz.de:ag-galizia/view.git`
 * CaImAn: `git clone https://github.com/flatironinstitute/CaImAn`
@@ -103,12 +103,12 @@ You have installed / updated VIEW!
 
 Each command will create a new folder called "view" or "iltis" or "tillvisionio". These folders contains the source code of different repositories.
 
-## Step 2: Installing core dependencies
+## Step 3: Installing core dependencies
 1. [Install CaImAn](#installing-caiman)
 1. [Install tilvisionio](#installing-tillvision-io)
 2. [Install ILTIS](#installing-iltis)
 
-### Step 2a: Installing CaImAn
+### Step 3a: Installing CaImAn
 #### With Conda
 Create a new environment and install CaImAn as described [above](#creating-a-python-environment-and-installing-caiman). 
 
@@ -122,7 +122,7 @@ Create a new environment and install CaImAn as described [above](#creating-a-pyt
 7. Setup caimanmanager ([guide](https://caiman.readthedocs.io/en/master/Installation.html#setting-up-caimanmanager))
 
 
-### Step 2b: Installing tillvisionio
+### Step 3b: Installing tillvisionio
 1. Open a terminal/Powershell.
 2. Activate the environment `view` created [above](#installing-caiman), for example using `conda activate <environment name>`
 3. Navigate into the folder containing the source code of tillvisionio. `cd <drag the folder 'tillvisionio' here from file explorer>`. This folder was created in Step 6 of "Pre-Installation" above. Check that this folder contains the file `setup.py`.
@@ -131,16 +131,16 @@ Create a new environment and install CaImAn as described [above](#creating-a-pyt
 6. Install tillvisionio: `pip install .` (Note the "." at the end)<br> (**NOTES:** (1) you might be prompted, multiple times, for your password associated with your ssh key for gitlab.inf.uni-konstanz.de (2) If you get an error at this stage saying **"failed to verify SSL certificate"**, try to do `pip install setuptools-scm` first and then `pip install .`)<br>
 7. Installation of tillvisionio done! You can install ILTIS next.
 
-### Step 2c: Installing ILTIS
+### Step 3c: Installing ILTIS
 Repeat the same procedure as above, instead this time navigating into the folder containing the source code of ILTIS (iltis)
 
-## Step 3: Installing plugins
+## Step 4: Installing plugins
 Install plugins if required using the guide [above](#installing-plugins)
 
-## Step 4: Installing VIEW
+## Step 5: Installing VIEW
 Repeat the same procedure as above, instead this time navigating into the folder containing the source code of VIEW (view)
 
-## Step 5: Done!
+## Step 6: Done!
 You have installed VIEW as a developer!
 
 
