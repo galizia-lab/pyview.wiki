@@ -266,6 +266,7 @@ Specifies the kind of stimulus marking to include. Use:
  * 1 for a square filled with mv_bgColor
  * 2 for a text containing odor and concentration filled with [mv_bgColor](#mv_bgcolor)
  * 3 for a red square.
+ * 21 for a text containing only odor information, as specified in measurement list
 
 **Default value:** 0
 
