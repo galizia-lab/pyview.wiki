@@ -263,7 +263,7 @@ Related flags: [mv_thresholdOn](Movie-flags#mv_thresholdon), [mv_upperThreshNega
 ### What does it do?
 Specifies the kind of stimulus marking to include. Use:
  * 0 for no marking
- * 1 for a square filled with mv_bgColor
+ * 1 for a square filled with foreground color ([mv_fgColor](#mv_fgcolor))
  * 2 for a text containing odor and concentration filled with [mv_bgColor](#mv_bgcolor)
  * 3 for a red square.
  * 21 for a text containing only odor information, as specified in measurement list
