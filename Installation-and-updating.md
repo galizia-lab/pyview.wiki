@@ -26,6 +26,7 @@ Check if git is installed on your system by opening a terminal/Powershell and ty
 Make sure ssh is installed by opening a terminal/Powershell and typing in `ssh --version`. Else install it. [Windows How-to](https://www.howtogeek.com/336775/how-to-enable-and-use-windows-10s-built-in-ssh-commands/), On Linux: install the package `openssh-client` using your package manager. Should be preinstalled on MAC (therefore, on MAC, 'ssh --version' is not helpful).
 ### Step 3: Create and add ssh-key pair
 Create an ssh-key pair and add it to your account on this git server (gitlab.inf.uni-konstanz.de) ([How-to](https://gitlab.inf.uni-konstanz.de/help/ssh/README.md)). 
+You can check for it with 'ssh -v git@gitlab.inf.uni-konstanz.de'
 ### Step 4 (Only on Windows): Tell git to use the proper SSH
 
 **WHY**: Git comes with its own installation of SSH, which it will prefer over the one installed by Windows. So we need to tell Git to use the correct installation of SSH.
