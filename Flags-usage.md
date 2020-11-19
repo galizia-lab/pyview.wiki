@@ -9,7 +9,7 @@ Developmental versions might have minor changes in what the flags do. Please con
 ## Background frames
 | | | | |
 | --- | --- | --- | --- |
-|[LE_StartBackground](Background-Flags#le_startbackground)|[LE_PrestimEndBackground](Background-Flags#le_prestimendbackground)|||
+|[LE_StartBackground](Background-Flags#le_startbackground)|[LE_PrestimEndBackground](Background-Flags#le_prestimendbackground)|[LE_DefaultBackgroundRange](Background-Flags#le_defaultbackgroundrange)|[LE_StimulusBasedBackground](Background-Flags#le_stimulusbasedbackground)|
 ## Artifact Correction of Raw Data
 | | | | |
 | --- | --- | --- | --- |
