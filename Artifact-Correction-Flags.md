@@ -113,28 +113,35 @@ No
 ### Special Notes
 TODO
 
-# LE_StartBackground
+# LE_ScatteredLightFactor
 ### What does it do?
-This flag indicates the number of frames to exclude from the beginning of a measurement when calculating background. This flag along with LE_PrestimEndBackground and onset of first stimulus defines the range of frames to consider as background. These "background" frames are used for many purposes including the calculation of background fluorescence (as in F of deltaF/F).
+This flag indicates the strength of scattered light correction to be applied. 
+
+**Default value:** 0
 
 ### What values can it take?
-Integer values.
+Float
+ - 0 turns off correction
+ - 1 applied full strength correction
 
 ### Are values expected to be in specific units?
-Number of frames
+No
 
 ### Special Notes
-Related flag: [LE_PrestimEndBackground](#le_prestimendbackground)
+TODO
 
-# LE_PrestimEndBackground
+
+# LE_ScatteredLightRadius
 ### What does it do?
-This flags indicates the number of frames between the end of "background" frames and stimulus onset. This flag along with LE_PrestimEndBackground and onset of first stimulus defines the range of frames to consider as background. These "background" frames are used for many purposes including the calculation of background fluorescence (as in F of deltaF/F).
+This flag indicates the radius of the scattered light correction to be applied in micrometers
+
+**Default value:** 50
 
 ### What values can it take?
-Integer values.
+Float
 
 ### Are values expected to be in specific units?
-Number of frames
+yes, in micrometers
 
 ### Special Notes
-Related flag: [LE_StartBackground](#le_startbackground)
+TODO
