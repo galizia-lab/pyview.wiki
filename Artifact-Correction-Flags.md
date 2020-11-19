@@ -1,8 +1,9 @@
 ## Artifact Correction of Raw Data
 | | | | |
 | --- | --- | --- | --- |
-|[LE_BleachCorrMethod](Artifact-Correction-Flags#le_bleachcorrmethod)|[LE_BleachCutBorder](Artifact-Correction-Flags#le_bleachcutborder)|[LE_BleachCutBorder](Artifact-Correction-Flags#le_bleachcutborder)|[LE_BleachExcludeArea](Artifact-Correction-Flags#le_bleachexcludearea)|
-|[LE_StartBackground](Artifact-Correction-Flags#le_startbackground)|[LE_PrestimEndBackground](Artifact-Correction-Flags#le_prestimendbackground)|||
+|[LE_BleachCorrMethod](Artifact-Correction-Flags#le_bleachcorrmethod)|[LE_BleachCutBorder](Artifact-Correction-Flags#le_bleachcutborder)|[LE_BleachExcludeArea](Artifact-Correction-Flags#le_bleachexcludearea)|[LE_BleachExcludeStimulus](Artifact-Correction-Flags#le_bleachexcludestimulus)|
+|[LE_BleachStartFrame](Artifact-Correction-Flags#le_bleachstartframe)|[LE_LogExcludeSeconds](Artifact-Correction-Flags#le_logexcludeseconds)|[LE_LogInitialFactor](Artifact-Correction-Flags#le_loginitialfactor)||
+|[LE_ScatteredLightFactor](Artifact-Correction-Flags#le_scatteredlightfactor)|[LE_ScatteredLightRadius](Artifact-Correction-Flags#le_scatteredlightradius)|||
 
 # LE_BleachCorrMethod
 ### What does it do?
@@ -21,7 +22,7 @@ String values, Possible values:
 No
 
 ### Special Notes
-TODO
+None
 
 # LE_BleachCutBorder
 ### What does it do?
@@ -36,7 +37,7 @@ Integer values
 Yes, number of pixels.
 
 ### Special Notes
-TODO
+Noone
 
 # LE_BleachExcludeArea
 ### What does it do?
@@ -51,11 +52,11 @@ Boolean values
 No
 
 ### Special Notes
-TODO
+None
 
 # LE_BleachExcludeStimulus
 ### What does it do?
-If True, function fitting for bleach correction will exclude stimulus frames. Stimulus frames are defined to begin at the end of background and they end based on LE_LogExcludeSeconds.
+If True, function fitting for bleach correction will exclude stimulus frames. Stimulus frames are defined to begin at the end of background and they end based on [LE_LogExcludeSeconds](Artifact-Correction-Flags#le_logexcludeseconds).
 
 **Default value:** True
 
@@ -66,7 +67,7 @@ Boolean values
 No
 
 ### Special Notes
-TODO
+None
 
 # LE_BleachStartFrame
 ### What does it do?
@@ -81,7 +82,7 @@ Integer values
 Yes, number of frames
 
 ### Special Notes
-TODO
+None
 
 # LE_LogExcludeSeconds
 ### What does it do?
@@ -96,11 +97,11 @@ Integer values
 Yes, number of frames
 
 ### Special Notes
-TODO
+None
 
 # LE_LogInitialFactor
 ### What does it do?
-This flag indicates factor by which all frames upto the end of background are up-weighted when fitting functions for bleach correction
+This flag indicates factor by which all frames up to the end of background are up-weighted when fitting functions for bleach correction
 
 **Default value:** 1
 
@@ -111,7 +112,7 @@ Float
 No
 
 ### Special Notes
-TODO
+None
 
 # LE_ScatteredLightFactor
 ### What does it do?
@@ -128,7 +129,7 @@ Float
 No
 
 ### Special Notes
-TODO
+None
 
 
 # LE_ScatteredLightRadius
@@ -144,4 +145,4 @@ Float
 yes, in micrometers
 
 ### Special Notes
-TODO
+None
