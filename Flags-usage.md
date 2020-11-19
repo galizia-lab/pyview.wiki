@@ -6,14 +6,18 @@ Developmental versions might have minor changes in what the flags do. Please con
 | | | | |
 | --- | --- | --- | --- |
 | [batchmode](System-flags#batchmode)| [colortable](System-flags#colortable)|||
-## Loading Raw Data
+## Background frames
 | | | | |
 | --- | --- | --- | --- |
-| [view_labelColumns](Loading-data-flags#view_labelcolumns) | [view_loadExp](Loading-data-flags#view_loadExp)| |||
+|[LE_StartBackground](Artifact-Correction-Flags#le_startbackground)|[LE_PrestimEndBackground](Artifact-Correction-Flags#le_prestimendbackground)|||
 ## Artifact Correction of Raw Data
 | | | | |
 | --- | --- | --- | --- |
 |[LE_StartBackground](Artifact-Correction-Flags#le_startbackground)|[LE_PrestimEndBackground](Artifact-Correction-Flags#le_prestimendbackground)|||
+## Loading Raw Data
+| | | | |
+| --- | --- | --- | --- |
+| [view_labelColumns](Loading-data-flags#view_labelcolumns) | [view_loadExp](Loading-data-flags#view_loadExp)| |||
 ## Calculating Signals: 
 | | | | |
 | --- | --- | --- | --- |
