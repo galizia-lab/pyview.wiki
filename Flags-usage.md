@@ -13,7 +13,9 @@ Developmental versions might have minor changes in what the flags do. Please con
 ## Artifact Correction of Raw Data
 | | | | |
 | --- | --- | --- | --- |
-|[LE_StartBackground](Artifact-Correction-Flags#le_startbackground)|[LE_PrestimEndBackground](Artifact-Correction-Flags#le_prestimendbackground)|||
+|[LE_BleachCorrMethod](Artifact-Correction-Flags#le_bleachcorrmethod)|[LE_BleachCutBorder](Artifact-Correction-Flags#le_bleachcutborder)|[LE_BleachExcludeArea](Artifact-Correction-Flags#le_bleachexcludearea)|[LE_BleachExcludeStimulus](Artifact-Correction-Flags#le_bleachexcludestimulus)|
+|[LE_BleachStartFrame](Artifact-Correction-Flags#le_bleachstartframe)|[LE_LogExcludeSeconds](Artifact-Correction-Flags#le_logexcludeseconds)|[LE_LogInitialFactor](Artifact-Correction-Flags#le_loginitialfactor)||
+|[LE_ScatteredLightFactor](Artifact-Correction-Flags#le_scatteredlightfactor)|[LE_ScatteredLightRadius](Artifact-Correction-Flags#le_scatteredlightradius)|||
 ## Loading Raw Data
 | | | | |
 | --- | --- | --- | --- |
