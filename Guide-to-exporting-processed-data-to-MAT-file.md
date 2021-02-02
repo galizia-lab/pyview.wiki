@@ -27,3 +27,6 @@ python <full path of the script>
 
 ### Step 6:
 One or more MAT files will be created in your output folder according to [this](Output-structure) folder structure in the directory `ProcessedDataExported/MAT`. Have a look!
+
+### Step 7:
+[Here](Reading-exported-MAT-files) is a guide to reading the MAT files generated.
