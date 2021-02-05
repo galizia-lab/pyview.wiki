@@ -85,7 +85,13 @@ Although this plugin is supported, installation of this plugin takes a lot of ti
 ## Installing VIEW
 1. Open an Anaconda Powershell.
 2. Activate the environment created [above](#pre-installation), using `conda activate view`
-3. Install / update view `pip install -U git+ssh://git@gitlab.inf.uni-konstanz.de/ag-galizia/view.git@master`. This will install the latest developmental version of VIEW which might have minor issues. To install a particular release version, check the list of versions available [here](https://gitlab.inf.uni-konstanz.de/ag-galizia/view/-/tags) and install it using `pip install -U git+ssh://git@gitlab.inf.uni-konstanz.de/ag-galizia/view.git@<tag name>`
+3. [Recommended] Get the latest tag of VIEW from [here](https://gitlab.inf.uni-konstanz.de/ag-galizia/view/-/tags). Install view by typing the following (replace `<tag name>` with the latest tag, e.g.: 0.8.9)
+
+`pip install -U git+ssh://git@gitlab.inf.uni-konstanz.de/ag-galizia/view.git@<tag name>`
+
+  [Not recommended] You could also install the latest developmental version of VIEW which might have minor issues:
+
+`pip install -U git+ssh://git@gitlab.inf.uni-konstanz.de/ag-galizia/view.git@master`
 
 **NOTE**:In case you get an error like:
 
