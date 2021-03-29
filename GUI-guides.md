@@ -17,5 +17,5 @@ After loading data, click the tab "ILTIS" at the very top of VIEW-gui. Here, cli
 ## Save Coor/Area files
 1. Load data and import it into ILTIS ([guide](#transferring-data-to-iltis)). 
 2. Create ROIs by clicking on the data in the window "current frame". 
-3. (optional) The shape of ROI created can be changed by opening the Options dialog (<img src="uploads/87856184ecbd2dc644751d68a6d9e5bf/sliders.png" alt="drawing" width="25"/> button on the tool bar at the top), clicking on the "ROI" tab and selecting from the dropdown next to "ROI type".
+3. (optional) The shape of ROI created can be changed by opening the Options dialog (<img src="uploads/87856184ecbd2dc644751d68a6d9e5bf/sliders.png" alt="drawing" width="25"/> button on the tool bar at the top), clicking on the "ROI" tab and selecting from the dropdown next to "ROI type". If you chose the `ROI type` "polygon-multiclick" and are facing difficulty, 1 relevant [FAQ](FAQ) is available. 
 4. Click on the menu "VIEW-Related" in the top menu bar and select an appropriate option among: "Save circle ROIs as COORs for VIEW", "Save all ROI types as COORs for VIEW" and "Save polygonal ROIs as AREA for VIEW"
