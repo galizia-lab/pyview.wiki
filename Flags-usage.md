@@ -16,6 +16,8 @@ Developmental versions might have minor changes in what the flags do. Please con
 |[LE_BleachCorrMethod](Artifact-Correction-Flags#le_bleachcorrmethod)|[LE_BleachCutBorder](Artifact-Correction-Flags#le_bleachcutborder)|[LE_BleachExcludeArea](Artifact-Correction-Flags#le_bleachexcludearea)|[LE_BleachExcludeStimulus](Artifact-Correction-Flags#le_bleachexcludestimulus)|
 |[LE_BleachStartFrame](Artifact-Correction-Flags#le_bleachstartframe)|[LE_LogExcludeSeconds](Artifact-Correction-Flags#le_logexcludeseconds)|[LE_LogInitialFactor](Artifact-Correction-Flags#le_loginitialfactor)||
 |[LE_ScatteredLightFactor](Artifact-Correction-Flags#le_scatteredlightfactor)|[LE_ScatteredLightRadius](Artifact-Correction-Flags#le_scatteredlightradius)|||
+|[CSM_Median](Artifact-Correction-Flags#csm_median)|[CSM_Median_space](Artifact-Correction-Flags#csm_median_space)|[CSM_Median_time](Artifact-Correction-Flags#csm_median_time)||
+|[CSM_Mean](Artifact-Correction-Flags#csm_mean)|[CSM_Mean_space](Artifact-Correction-Flags#csm_mean_space)|[CSM_Mean_time](Artifact-Correction-Flags#csm_mean_time)||
 ## Loading Raw Data
 | | | | |
 | --- | --- | --- | --- |
