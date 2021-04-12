@@ -4,6 +4,8 @@
 |[LE_BleachCorrMethod](Artifact-Correction-Flags#le_bleachcorrmethod)|[LE_BleachCutBorder](Artifact-Correction-Flags#le_bleachcutborder)|[LE_BleachExcludeArea](Artifact-Correction-Flags#le_bleachexcludearea)|[LE_BleachExcludeStimulus](Artifact-Correction-Flags#le_bleachexcludestimulus)|
 |[LE_BleachStartFrame](Artifact-Correction-Flags#le_bleachstartframe)|[LE_LogExcludeSeconds](Artifact-Correction-Flags#le_logexcludeseconds)|[LE_LogInitialFactor](Artifact-Correction-Flags#le_loginitialfactor)||
 |[LE_ScatteredLightFactor](Artifact-Correction-Flags#le_scatteredlightfactor)|[LE_ScatteredLightRadius](Artifact-Correction-Flags#le_scatteredlightradius)|||
+|[CSM_Median](Artifact-Correction-Flags#csm_median)|[CSM_Median_space](Artifact-Correction-Flags#csm_median_space)|[CSM_Median_time](Artifact-Correction-Flags#csm_median_time)||
+|[CSM_Mean](Artifact-Correction-Flags#csm_mean)|[CSM_Mean_space](Artifact-Correction-Flags#csm_mean_space)|[CSM_Mean_time](Artifact-Correction-Flags#csm_mean_time)||
 
 # LE_BleachCorrMethod
 ### What does it do?
@@ -143,6 +145,104 @@ Float
 
 ### Are values expected to be in specific units?
 yes, in micrometers
+
+### Special Notes
+None
+
+# CSM_Median
+### What does it do?
+This flag indicates the way in which raw data should be filtered with a rolling window MEDIAN filter
+
+**Default value:** 0
+
+### What values can it take?
+One among the following integers:
+- 0: no filter
+- 1: filter in space with size 3, no time filter
+- 2: filter in time with size 3, no space filter
+- 3: filter in space and time, using flag values [CSM_Median_space](Artifact-Correction-Flags#csm_median_space) and [CSM_Median_time](Artifact-Correction-Flags#csm_median_time)
+
+### Are values expected to be in specific units?
+no
+
+### Special Notes
+None
+
+# CSM_Median_space
+### What does it do?
+This flag indicates the  width of the MEDIAN filter used for filtering values over SPACE. Only used if [CSM_Median](#csm_median) is set to 3.
+
+**Default value:** 3
+
+### What values can it take?
+Integers
+
+### Are values expected to be in specific units?
+yes, in number of pixels
+
+### Special Notes
+None
+
+# CSM_Median_time
+### What does it do?
+This flag indicates the  width of the MEDIAN filter used for filtering values over TIME. Only used if [CSM_Median](#csm_median) is set to 3.
+
+**Default value:** 3
+
+### What values can it take?
+Integers
+
+### Are values expected to be in specific units?
+yes, in number of frames
+
+### Special Notes
+None
+
+# CSM_Mean
+### What does it do?
+This flag indicates the way in which raw data should be filtered with a rolling window MEAN filter
+
+**Default value:** 0
+
+### What values can it take?
+One among the following integers:
+- 0: no filter
+- 1: filter in space with size 3, no time filter
+- 2: filter in time with size 3, no space filter
+- 3: filter in space and time, using flag values [CSM_Mean_space](Artifact-Correction-Flags#csm_mean_space) and [CSM_Mean_time](Artifact-Correction-Flags#csm_mean_time)
+
+### Are values expected to be in specific units?
+no
+
+### Special Notes
+None
+
+# CSM_Mean_space
+### What does it do?
+This flag indicates the  width of the MEAN filter used for filtering values over SPACE. Only used if [CSM_Mean](#csm_mean) is set to 3.
+
+**Default value:** 3
+
+### What values can it take?
+Integers
+
+### Are values expected to be in specific units?
+yes, in number of pixels
+
+### Special Notes
+None
+
+# CSM_Mean_time
+### What does it do?
+This flag indicates the  width of the MEAN filter used for filtering values over TIME. Only used if [CSM_Mean](#csm_mean) is set to 3.
+
+**Default value:** 3
+
+### What values can it take?
+Integers
+
+### Are values expected to be in specific units?
+yes, in number of frames
 
 ### Special Notes
 None
