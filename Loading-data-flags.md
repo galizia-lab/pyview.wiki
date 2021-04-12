@@ -6,7 +6,7 @@
 
 # view_labelColumns
 ### What does it do?
-Specified columns of the measurement list that will be concatenated to the internal label of measurements in VIEW
+Specified columns of the measurement list that will be concatenated to the internal label of measurements in VIEW. For possible column names, see the entries of the column "LST Name" in the file `view/flags_and_metadata_definitions/metadata_definition.csv` of the repository
 
 **Default value:** ('Measu',)
 
