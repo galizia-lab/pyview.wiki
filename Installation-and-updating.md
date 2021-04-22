@@ -113,12 +113,15 @@ You have installed VIEW!
 ## Updating VIEW
 1. Open an Anaconda Powershell.
 2. Activate the environment created [above](#pre-installation), using `conda activate view`
-3. Update tillvisionio `pip install -U git+ssh://git@gitlab.inf.uni-konstanz.de/ag-galizia/tillvisionio.git@master`
-4. Update iltis `pip install -U git+ssh://git@gitlab.inf.uni-konstanz.de/ag-galizia/iltis.git@master`
-5. Update VIEW:
-  - current development version: `pip install -U git+ssh://git@gitlab.inf.uni-konstanz.de/ag-galizia/view.git@master`  
-  - a version newly tagged: `pip install -U git+ssh://git@gitlab.inf.uni-konstanz.de/ag-galizia/view.git@<tag name>`
-6. You have updated VIEW to a new version!
+3. Update VIEW:
+ - latest released (tagged) version: `pip install -U git+ssh://git@gitlab.inf.uni-konstanz.de/ag-galizia/view.git@<tag name>` (check the list of available tags (here)[https://gitlab.inf.uni-konstanz.de/ag-galizia/view/-/tags])
+  - [advanced] current development version: `pip install -U git+ssh://git@gitlab.inf.uni-konstanz.de/ag-galizia/view.git@master`  
+```
+NOTE:
+---
+For VIEW version 0.8.11 and above, each version of VIEW is tied to particular versions of Tillvisionio and ILTIS that are installed during the upgrade even if you have newer version already installed. 
+```  
+4. You have updated VIEW to a new version!
 
 # Installing as a developer
 
