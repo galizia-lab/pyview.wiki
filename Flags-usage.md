@@ -37,7 +37,7 @@ Developmental versions might have minor changes in what the flags do. Please con
 |[CTV_scalebar](Report-generation-flags#ctv_scalebar) | [CTV_firstframe](Report-generation-flags#ctv_firstframe)| [CTV_lastframe](Report-generation-flags#ctv_lastframe)| [CTV_Method](Report-generation-flags#ctv_method)| 
 |[CTV_MethodFile](Report-generation-flags#ctv_methodfile)|[FilterSpaceFlag](Report-generation-flags#filterspaceflag)|[FilterSpaceSize](Report-generation-flags#filterspacesize) | [FilterTimeFlag](Report-generation-flags#filtertimeflag)|
 |[FilterTimeSize](Report-generation-flags#filtertimesize)|[scalemin](Report-generation-flags#scalemin) | [scalemax](Report-generation-flags#scalemax)|[RM_Radius](Report-generation-flags#rm_radius)|
-|[RM_ROITrace](Report-generation-flags#rm_roitrace) | | | |
+|[RM_ROITrace](Report-generation-flags#rm_roitrace) |[RM_ROIThreshold](Report-generation-flags#rm_roithreshold) | | |
 
 
 ## Overview
@@ -60,6 +60,3 @@ Developmental versions might have minor changes in what the flags do. Please con
 |[mv_scaleLegendFactor](Movie-flags#mv_scalelegendfactor)|[mv_SpeedFactor](Movie-flags#mv_speedfactor) |[mv_suppressMilliseconds](Movie-flags#mv_suppressmilliseconds) | [mv_thresholdOn](Movie-flags#mv_thresholdon)|
 |[mv_thresholdOnValue](Movie-flags#mv_thresholdonvalue) | [mv_thresholdScale](Movie-flags#mv_thresholdscale)|[mv_thresholdShowImage](Movie-flags#mv_thresholdshowimage) | [mv_upperThreshNegativeResps](Movie-flags#mv_upperthreshnegativeresps)|
 |[mv_withinArea](Movie-flags#mv_withinarea) |[mv_withinMask](Movie-flags#mv_withinmask) | [mv_xgap](Movie-flags#mv_xgap)|[mv_ygap](Movie-flags#mv_ygap) |
-
-
-
