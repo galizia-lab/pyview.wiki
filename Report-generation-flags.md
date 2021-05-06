@@ -235,12 +235,12 @@ Indicates the file from which component masks are sourced
 
 ### What values can it take?
 
-0 : read the .coor file
-1 : (not tested) read the .tif file (8-bit, value indicates the name of the glomerulus)
-2 : (not tested) read the .Area file (IDL format).
-3 : read the .roi file created in ILTIS
-4 : read the .roi.tif file created by a processing pipeline
-5 : read the .area.tif file created in ILTIS
+- 0 : read the .coor file
+- 1 : (not tested) read the .tif file (8-bit, value indicates the name of the glomerulus)
+- 2 : (not tested) read the .Area file (IDL format).
+- 3 : read the .roi file created in ILTIS
+- 4 : read the .roi.tif file created by a processing pipeline
+- 5 : read the .area.tif file created in ILTIS
 
 ### Are values expected to be in specific units?
 No
