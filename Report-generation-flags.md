@@ -242,6 +242,13 @@ Indicates the file from which component masks are sourced
 - 4 : read the .roi.tif file created by a processing pipeline
 - 5 : read the .area.tif file created in ILTIS
 
+### Where are the masks located?
+Information about units (e.g. glomeruli) are in folder STG_OdormaskPath (default: "05_COOR".)
+Formats are: .roi, .coor (legacy, not always working)
+
+Information about areas (e.g. "what is brain, what is not") are in folder STG_OdorAreaPath (default: "05_AREA"). Before STG_OdorAreaPath was introduced, .area files were in the OdormaskPath folder)
+Formats are: .Area (IDL legacy); .area.tif.roi; .area.tif
+
 ### Are values expected to be in specific units?
 No
 
