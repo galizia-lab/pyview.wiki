@@ -113,7 +113,7 @@ A float value. Possibilities:
 No
 
 ### Special Notes
-None
+Timing information is inserted in the frame below the movie. Therefore, mv_ygap needs to be sufficiently > 0. 
 
 # mv_exportFormat
 
@@ -277,7 +277,7 @@ An integer value among (0, 1, 2, 3)
 No
 
 ### Special Notes
-None
+Stimulus information is inserted in the frame above the movie. Therefore, mv_ygap needs to be sufficiently > 0. 
 
 # mv_minimumBrightness
 
@@ -583,10 +583,3 @@ Yes, Pixels.
 
 ### Special Notes
 None
-
-
-
-
-
-
-
