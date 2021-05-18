@@ -126,13 +126,10 @@ Specifies the type of movie output
 
 Can be one of the following:
 
-- an integer: for backward compatibility with IDL legacy code.
-- a string: can be on of the following values:
-    - single_tif: exports to single layer tif file
-    - stack_tif: exports to multi layer tif file
-    - <video_codec>: exports to a video file.
-
-Valid values for <video_codec> (with their video formats) are: libx264 (.mp4), mpeg4 (.mp4), rawvideo (.avi), png (.avi), libvorbis (.ogv), libvpx (.webm)
+- single_tif: exports to single layer tif file
+- stack_tif: exports to multi layer tif file
+- libx264: exports to a compressed MP4 file with H264 encoding (very little loss of quality).
+- ayuv: export to an uncompressed AVI file with AYUV encoding
 
 
 ### Are values expected to be in specific units?
