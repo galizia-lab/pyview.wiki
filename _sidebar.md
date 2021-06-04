@@ -1,3 +1,5 @@
+[View all pages](pages)
+
 [Installation and updating](Installation-and-updating)
 
 [Getting Started](Getting-Started)
@@ -11,5 +13,3 @@
 [FAQ](FAQ)
 
 [Glossary](Glossary)
-
-[View all pages](pages)
