@@ -10,7 +10,7 @@
 
 [Using CTVs](Using-CTVs)
 
-[User-Manual](User Manual)
+[User Manual](User-Manual)
 
 [FAQ](FAQ)
 
