@@ -28,4 +28,4 @@ In case you get an error, check the location of SSH installed by windows using t
 Start the ssh agent by typing `ssh-agent`. Then type `ssh-add <path to your key without any extension>` for the SSH key created in Step 3. It is by default in the folder ".ssh" in your home folder. When prompted enter your passphrase.
 ### Step 7: Done!
 
-**Your computer is now ready to seemlessly communicate with the Gitlab server at Uni-Konstanz!**
+**Your computer is now ready to seamlessly communicate with the Gitlab server at Uni-Konstanz!**
