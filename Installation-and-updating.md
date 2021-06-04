@@ -112,7 +112,7 @@ Each command will create a new folder called "view" or "iltis" or "tillvisionio"
 ### Step 3b: Installing ILTIS
 Repeat the procedure used to install tillvisionio, instead this time navigating into the folder containing the source code of ILTIS (iltis)
 
-## Step 5: Installing VIEW
+## Step 4: Installing VIEW
 Repeat the procedure used to install tillvisionio, instead this time navigating into the folder containing the source code of VIEW (view)
 
 ** You have successfully installed VIEW as a developer!**
