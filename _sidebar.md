@@ -1,1 +1,15 @@
 [Installation and updating](Installation-and-updating)
+
+[Getting Started](Getting-Started)
+
+[Flags usage](Flags-usage)
+
+[GUI-guides](GUI-guides)
+
+[Using CTVs](Using-CTVs)
+
+[FAQ](FAQ)
+
+[Glossary](Glossary)
+
+[View all pages](pages)
