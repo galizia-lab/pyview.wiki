@@ -1,4 +1,3 @@
-## Pre-Installation
 ### Step 1: Ensure git is installed and working
 Check if git is installed on your system by opening a terminal/Powershell and typing in `git --version`. Otherwise, install it from [here](https://git-scm.com/downloads) 
 ### Step 2: Ensure ssh is installed and working
@@ -28,4 +27,5 @@ In case you get an error, check the location of SSH installed by windows using t
 ### Step 6: Give your SSH key details to the agent
 Start the ssh agent by typing `ssh-agent`. Then type `ssh-add <path to your key without any extension>` for the SSH key created in Step 3. It is by default in the folder ".ssh" in your home folder. When prompted enter your passphrase.
 ### Step 7: Done!
-You are ready to move on to the next step!
+
+**Your computer is now ready to seemlessly communicate with the Gitlab server at Uni-Konstanz!**
