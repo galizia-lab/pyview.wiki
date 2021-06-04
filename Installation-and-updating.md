@@ -49,11 +49,11 @@ If the above command gets stuck at "Resolving ....", it could be because you hav
 2. Activate the environment created [above](#creating-a-python-environment-and-installing-caiman), using `conda activate view`
 3. [Recommended] Take note of the latest tag of VIEW from [here](https://gitlab.inf.uni-konstanz.de/ag-galizia/view/-/tags). Install view by typing the following (replace `<tag name>` with the latest tag, e.g.: 0.8.9)
 
-`pip install -U git+ssh://git@gitlab.inf.uni-konstanz.de/ag-galizia/view.git@<tag name>`
+`pip install git+ssh://git@gitlab.inf.uni-konstanz.de/ag-galizia/view.git@<tag name>`
 
   [advanced] You could also install the latest developmental version of VIEW which might have minor issues:
 
-`pip install -U git+ssh://git@gitlab.inf.uni-konstanz.de/ag-galizia/view.git@master`
+`pip install git+ssh://git@gitlab.inf.uni-konstanz.de/ag-galizia/view.git@master`
 
 **NOTE**:In case you get an error like:
 
