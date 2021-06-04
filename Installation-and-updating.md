@@ -42,10 +42,10 @@ If the above command gets stuck at "Resolving ....", it could be because you hav
  2. Then install each dependency from `conda_env.yml` **from the channel conda-forge**
 `conda install -c conda-forge caiman pyqtgraph ...`
 ```
-3. That's it!
+**You have successfully created a conda environment for VIEW**
 
 ## Installing VIEW
-1. Open an Anaconda Powershell.
+1. Open terminal or Anaconda Powershell.
 2. Activate the environment created [above](#creating-a-python-environment-and-installing-caiman), using `conda activate view`
 3. [Recommended] Get the latest tag of VIEW from [here](https://gitlab.inf.uni-konstanz.de/ag-galizia/view/-/tags). Install view by typing the following (replace `<tag name>` with the latest tag, e.g.: 0.8.9)
 
@@ -59,23 +59,22 @@ If the above command gets stuck at "Resolving ....", it could be because you hav
 
 `Command errored out with exit status 128: git clone -q 'ssh://****@gitlab.inf.uni-konstanz.de:ag-galizia/view.git' /tmp/pip-req-build-wg4mtskt Check the logs for full command output.`
 
-Your ssh-agent is not running or does not know your credentials. On Windows, repeat steps 4, 5 and 6 of [Pre-Installation](Preparing-your-computer-for-communication-with-the-Gitlab-Repository-of-Uni-Konstanz). On Linux and Mac, repeat step 6 of [Pre-Installation](Preparing-your-computer-for-communication-with-the-Gitlab-Repository-of-Uni-Konstanz). Now try the above commands again.
+Your ssh-agent is not running or does not know your credentials. On Windows, repeat steps 4, 5 and 6 [on this page](Preparing-your-computer-for-communication-with-the-Gitlab-Repository-of-Uni-Konstanz). On Linux and Mac, repeat step 6 [on this page](Preparing-your-computer-for-communication-with-the-Gitlab-Repository-of-Uni-Konstanz). Now try the above commands again.
 
-## Done
-You have installed VIEW!
+** You have successfully installed VIEW!**
 
 ## Updating VIEW
-1. Open an Anaconda Powershell.
+1. Open terminal or Anaconda Powershell.
 2. Activate the environment created [above](#creating-a-python-environment), using `conda activate view`
 3. Update VIEW:
- - latest released (tagged) version: `pip install -U git+ssh://git@gitlab.inf.uni-konstanz.de/ag-galizia/view.git@<tag name>` (check the list of available tags [here](https://gitlab.inf.uni-konstanz.de/ag-galizia/view/-/tags))
-  - [advanced] current development version: `pip install -U git+ssh://git@gitlab.inf.uni-konstanz.de/ag-galizia/view.git@master`  
+ - latest released (tagged) version: `pip install git+ssh://git@gitlab.inf.uni-konstanz.de/ag-galizia/view.git@<tag name>` (check the list of available tags [here](https://gitlab.inf.uni-konstanz.de/ag-galizia/view/-/tags))
+  - [advanced] current development version: `pip install git+ssh://git@gitlab.inf.uni-konstanz.de/ag-galizia/view.git@master`  
 ```
 NOTE:
 ---
 For VIEW version 0.8.11 and above, each version of VIEW is tied to particular versions of Tillvisionio and ILTIS. This means that if newer versions are installed, they will be downgraded to the version specified by VIEW. Take care!
 ```  
-4. You have updated VIEW to a new version!
+** You have updated successfully VIEW to a new version!**
 
 # Installing as a developer
 
@@ -83,8 +82,7 @@ For VIEW version 0.8.11 and above, each version of VIEW is tied to particular ve
 1. [Install Anaconda](install-anaconda)
 1. [Prepare your computer to communicate with the Gitlab code repository of Uni-Konstanz](Preparing-your-computer-for-communication-with-the-Gitlab-Repository-of-Uni-Konstanz)
 2. [Download the source code](#step-1-download-and-organize-source-code)
-2. [Install core dependencies](#step-3-installing-core-dependencies)
-3. [Optional] [Install plugins](#step-4-installing-plugins)
+3. [Install core dependencies](#step-3-installing-core-dependencies)
 4. [Install VIEW](#step-5-installing-view)
 5. You're done!
 
@@ -93,33 +91,16 @@ For VIEW version 0.8.11 and above, each version of VIEW is tied to particular ve
 2. Open a terminal/Powershell and navigate into the newly created folder and clone the source code of the following repositories:
 
 * VIEW: `git clone git@gitlab.inf.uni-konstanz.de:ag-galizia/view.git`
-* CaImAn: `git clone https://github.com/flatironinstitute/CaImAn`
 * Tillvision: `git clone git@gitlab.inf.uni-konstanz.de:ag-galizia/tillvisionio.git`
 * ILTIS: `git clone git@gitlab.inf.uni-konstanz.de:ag-galizia/iltis.git`
-* RNMF: `git clone git@gitlab.inf.uni-konstanz.de:ag-galizia/FUImaging.git`
 
 Each command will create a new folder called "view" or "iltis" or "tillvisionio". These folders contains the source code of different repositories.
 
 ## Step 3: Installing core dependencies
-1. [Install CaImAn](#step-3a-installing-caiman)
 1. [Install tilvisionio](#step-3b-installing-tillvisionio)
 2. [Install ILTIS](#step-3c-installing-iltis)
 
-### Step 3a: Installing CaImAn
-#### With Conda
-Create a new environment and install CaImAn as described [above](#creating-a-python-environment-and-installing-caiman). 
-
-#### Without Conda
-1. Open a terminal/Powershell.
-2. Create a new **Python 3.7** environment called `view` and activate it.
-3. Navigate to the folder containing the source code of CaImAn `cd <path/to/folder>`
-4. Install dependencies of CaImAn `pip install -r CaImAn/requirements_gpu.txt`
-5. Install CaImAn `pip install ./CaImAn/`
-6. Set some environment variables for CaImAn ([guide](https://caiman.readthedocs.io/en/master/Installation.html#setting-up-environment-variables)). Make sure to set only for your python environment and not globally.
-7. Setup caimanmanager ([guide](https://caiman.readthedocs.io/en/master/Installation.html#setting-up-caimanmanager))
-
-
-### Step 3b: Installing tillvisionio
+### Step 3a: Installing tillvisionio
 1. Open a terminal/Powershell.
 2. Activate the environment `view` created [above](#installing-caiman), for example using `conda activate <environment name>`
 3. Navigate into the folder containing the source code of tillvisionio. `cd <drag the folder 'tillvisionio' here from file explorer>`. This folder was created in Step 6 of "Pre-Installation" above. Check that this folder contains the file `setup.py`.
@@ -128,25 +109,21 @@ Create a new environment and install CaImAn as described [above](#creating-a-pyt
 6. Install tillvisionio: `pip install .` (Note the "." at the end)<br> (**NOTES:** (1) you might be prompted, multiple times, for your password associated with your ssh key for gitlab.inf.uni-konstanz.de (2) If you get an error at this stage saying **"failed to verify SSL certificate"**, try to do `pip install setuptools-scm` first and then `pip install .`)<br>
 7. Installation of tillvisionio done! You can install ILTIS next.
 
-### Step 3c: Installing ILTIS
+### Step 3b: Installing ILTIS
 Repeat the procedure used to install tillvisionio, instead this time navigating into the folder containing the source code of ILTIS (iltis)
-
-## Step 4: Installing plugins
-Install plugins if required using the guide [above](#installing-plugins)
 
 ## Step 5: Installing VIEW
 Repeat the procedure used to install tillvisionio, instead this time navigating into the folder containing the source code of VIEW (view)
 
-## Step 6: Done!
-You have installed VIEW as a developer!
+** You have successfully installed VIEW as a developer!**
 
 
 # Updating to latest version as a developer
 VIEW is being developed together with ILTIS and tillvisionio. Hence it is highly recommended to use VIEW with contemporary versions of ILTIS and tillvisionio. Hence it is recommended to update ILTIS and tillvisionio before updating VIEW.
 
 ### Updating ILTIS as a developer
-1. Activate the environment created [above](#pre-installation), for example using `conda activate <environment name>` or `pipenv shell`
-2. Navigate into the folder containing the source code. `cd <drag the folder 'iltis' here from file explorer>`. This folder was created in Step 6 of "Pre-Installation" above. Check that this folder contains the file `setup.py`.
+1. Activate the environment created [above](#creating-a-python-environment-and-installing-caiman), for example using `conda activate <environment name>` or `pipenv shell`
+2. Navigate into the folder containing the source code. `cd <drag the folder 'iltis' here from file explorer>`. This folder was created [above](#step-1-download-and-organize-source-code). Check that this folder contains the file `setup.py`.
 3. Checkout your master branch. `git checkout master`. This is required for the next step.
 4. Update your repository to changes from remote:
 `git pull origin master --tags`. If the output of this command is "Already up to date", no updates are available and you can skip the remaining steps.
@@ -156,7 +133,10 @@ VIEW is being developed together with ILTIS and tillvisionio. Hence it is highly
 `pip install -U ./`
 <br> **NOTE:** you might be prompted, multiple times, for your password associated with your ssh key for gitlab.inf.uni-konstanz.de
 ## Updating tillvisionio
-Repeat the same steps as for [updating ILTIS](#updating-iltis) above but by navgating into the folder "tillvisionio".
+Repeat the same steps as for [updating ILTIS](#updating-iltis) above but by navigating into the folder "tillvisionio".
+
+### Updating tillvisionio as as developer
+Repeat the same steps as for [updating ILTIS](#updating-iltis) above but by navigating into the folder "tillvisionio".
 
 ### Updating VIEW as a developer
-Repeat the same steps as for [updating ILTIS](#updating-iltis) above but by navgating into the folder "view".
+Repeat the same steps as for [updating ILTIS](#updating-iltis) above but by navigating into the folder "view".
