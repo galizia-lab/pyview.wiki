@@ -47,7 +47,7 @@ If the above command gets stuck at "Resolving ....", it could be because you hav
 ## Installing VIEW
 1. Open terminal or Anaconda Powershell.
 2. Activate the environment created [above](#creating-a-python-environment-and-installing-caiman), using `conda activate view`
-3. [Recommended] Get the latest tag of VIEW from [here](https://gitlab.inf.uni-konstanz.de/ag-galizia/view/-/tags). Install view by typing the following (replace `<tag name>` with the latest tag, e.g.: 0.8.9)
+3. [Recommended] Take note of the latest tag of VIEW from [here](https://gitlab.inf.uni-konstanz.de/ag-galizia/view/-/tags). Install view by typing the following (replace `<tag name>` with the latest tag, e.g.: 0.8.9)
 
 `pip install -U git+ssh://git@gitlab.inf.uni-konstanz.de/ag-galizia/view.git@<tag name>`
 
@@ -61,20 +61,20 @@ If the above command gets stuck at "Resolving ....", it could be because you hav
 
 Your ssh-agent is not running or does not know your credentials. On Windows, repeat steps 4, 5 and 6 [on this page](Preparing-your-computer-for-communication-with-the-Gitlab-Repository-of-Uni-Konstanz). On Linux and Mac, repeat step 6 [on this page](Preparing-your-computer-for-communication-with-the-Gitlab-Repository-of-Uni-Konstanz). Now try the above commands again.
 
-** You have successfully installed VIEW!**
+**You have successfully installed VIEW!**
 
 ## Updating VIEW
 1. Open terminal or Anaconda Powershell.
 2. Activate the environment created [above](#creating-a-python-environment), using `conda activate view`
-3. Update VIEW:
- - latest released (tagged) version: `pip install git+ssh://git@gitlab.inf.uni-konstanz.de/ag-galizia/view.git@<tag name>` (check the list of available tags [here](https://gitlab.inf.uni-konstanz.de/ag-galizia/view/-/tags))
-  - [advanced] current development version: `pip install git+ssh://git@gitlab.inf.uni-konstanz.de/ag-galizia/view.git@master`  
+3. Take note of the latest tag of VIEW from [here](https://gitlab.inf.uni-konstanz.de/ag-galizia/view/-/tags). Install view by typing the following (replace `<tag name>` with the latest tag, e.g.: 0.8.9)
+`pip install git+ssh://git@gitlab.inf.uni-konstanz.de/ag-galizia/view.git@<tag name>`
+[advanced] current development version: `pip install git+ssh://git@gitlab.inf.uni-konstanz.de/ag-galizia/view.git@master`  
 ```
 NOTE:
 ---
 For VIEW version 0.8.11 and above, each version of VIEW is tied to particular versions of Tillvisionio and ILTIS. This means that if newer versions are installed, they will be downgraded to the version specified by VIEW. Take care!
 ```  
-** You have updated successfully VIEW to a new version!**
+**You have updated successfully VIEW to a new version!**
 
 # Installing as a developer
 
@@ -115,7 +115,7 @@ Repeat the procedure used to install tillvisionio, instead this time navigating 
 ## Step 4: Installing VIEW
 Repeat the procedure used to install tillvisionio, instead this time navigating into the folder containing the source code of VIEW (view)
 
-** You have successfully installed VIEW as a developer!**
+**You have successfully installed VIEW as a developer!**
 
 
 # Updating to latest version as a developer
