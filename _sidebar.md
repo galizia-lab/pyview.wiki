@@ -6,7 +6,7 @@
 
 [Flags usage](Flags-usage)
 
-[GUI-guides](GUI-guides)
+[GUI guides](GUI-guides)
 
 [Using CTVs](Using-CTVs)
 
