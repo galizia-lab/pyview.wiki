@@ -1,0 +1,1 @@
+Use this [link](https://www.anaconda.com/products/individual). It might already be installed, check for the programs "Anaconda PowerShell" or "Anaconda Navigator".
