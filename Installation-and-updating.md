@@ -12,7 +12,7 @@ This page contains information about installing and updating VIEW. There are two
 
 ## In Short
 1. [Install Anaconda](install-anaconda)
-1. [Prepare your computer to work with Uni-Konstanz GITLAB code repository](#gitlab-prereq)
+1. [Prepare your computer to work with Uni-Konstanz GITLAB code repository](#Gitlab-Prereq)
 2. [Create an environment and install CaImAn](#creating-a-python-environment-and-installing-caiman)
 3. [Optional] [Install plugins](#installing-plugins)
 4. [Install VIEW](#installing-view)
