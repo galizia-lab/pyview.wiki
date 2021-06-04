@@ -13,11 +13,11 @@ This page contains information about installing and updating VIEW. There are two
 ## In Short
 1. [Install Anaconda](install-anaconda)
 1. [Prepare your computer to communicate with the Gitlab code repository of Uni-Konstanz](Preparing-your-computer-for-communication-with-the-Gitlab-Repository-of-Uni-Konstanz)
-2. [Create an environment and install CaImAn](#creating-a-python-environment-and-installing-caiman)
+2. [Create an environment](#creating-a-python-environment)
 4. [Install VIEW](#installing-view)
 5. You're done!
 
-## Creating a Python environment and installing Caiman
+## Creating a Python environment
 ### Step 1: Download the environment file for conda 
 Download the file `conda_env.yml` from [here](https://gitlab.inf.uni-konstanz.de/ag-galizia/view/-/blob/master/conda_env.yml)
 
@@ -46,7 +46,7 @@ If the above command gets stuck at "Resolving ....", it could be because you hav
 
 ## Installing VIEW
 1. Open an Anaconda Powershell.
-2. Activate the environment created [above](#pre-installation), using `conda activate view`
+2. Activate the environment created [above](#creating-a-python-environment-and-installing-caiman), using `conda activate view`
 3. [Recommended] Get the latest tag of VIEW from [here](https://gitlab.inf.uni-konstanz.de/ag-galizia/view/-/tags). Install view by typing the following (replace `<tag name>` with the latest tag, e.g.: 0.8.9)
 
 `pip install -U git+ssh://git@gitlab.inf.uni-konstanz.de/ag-galizia/view.git@<tag name>`
@@ -59,28 +59,29 @@ If the above command gets stuck at "Resolving ....", it could be because you hav
 
 `Command errored out with exit status 128: git clone -q 'ssh://****@gitlab.inf.uni-konstanz.de:ag-galizia/view.git' /tmp/pip-req-build-wg4mtskt Check the logs for full command output.`
 
-Your ssh-agent is not running or does not know your credentials. On Windows, repeat steps 4, 5 and 6 of [Pre-Installation](#pre-installation). On Linux and Mac, repeat step 6 of [Pre-Installation](#pre-installation). Now try the above commands again.
+Your ssh-agent is not running or does not know your credentials. On Windows, repeat steps 4, 5 and 6 of [Pre-Installation](Preparing-your-computer-for-communication-with-the-Gitlab-Repository-of-Uni-Konstanz). On Linux and Mac, repeat step 6 of [Pre-Installation](Preparing-your-computer-for-communication-with-the-Gitlab-Repository-of-Uni-Konstanz). Now try the above commands again.
 
 ## Done
 You have installed VIEW!
 
 ## Updating VIEW
 1. Open an Anaconda Powershell.
-2. Activate the environment created [above](#pre-installation), using `conda activate view`
+2. Activate the environment created [above](#creating-a-python-environment), using `conda activate view`
 3. Update VIEW:
  - latest released (tagged) version: `pip install -U git+ssh://git@gitlab.inf.uni-konstanz.de/ag-galizia/view.git@<tag name>` (check the list of available tags [here](https://gitlab.inf.uni-konstanz.de/ag-galizia/view/-/tags))
   - [advanced] current development version: `pip install -U git+ssh://git@gitlab.inf.uni-konstanz.de/ag-galizia/view.git@master`  
 ```
 NOTE:
 ---
-For VIEW version 0.8.11 and above, each version of VIEW is tied to particular versions of Tillvisionio and ILTIS that are installed during the upgrade even if you have newer version already installed. 
+For VIEW version 0.8.11 and above, each version of VIEW is tied to particular versions of Tillvisionio and ILTIS. This means that if newer versions are installed, they will be downgraded to the version specified by VIEW. Take care!
 ```  
 4. You have updated VIEW to a new version!
 
 # Installing as a developer
 
 ## In Short
-1. [Prepare your computer for installing VIEW](#pre-installation)
+1. [Install Anaconda](install-anaconda)
+1. [Prepare your computer to communicate with the Gitlab code repository of Uni-Konstanz](Preparing-your-computer-for-communication-with-the-Gitlab-Repository-of-Uni-Konstanz)
 2. [Download the source code](#step-1-download-and-organize-source-code)
 2. [Install core dependencies](#step-3-installing-core-dependencies)
 3. [Optional] [Install plugins](#step-4-installing-plugins)
