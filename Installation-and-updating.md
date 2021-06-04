@@ -12,9 +12,8 @@ This page contains information about installing and updating VIEW. There are two
 
 ## In Short
 1. [Install Anaconda](install-anaconda)
-1. [Prepare your computer to communicate with the Gitlab code repository of Uni-Konstanz](Preparing-your-computer-for-communicate-with-the-Gitlab-Repository-of-Uni-Konstanz)
+1. [Prepare your computer to communicate with the Gitlab code repository of Uni-Konstanz](Preparing-your-computer-for-communication-with-the-Gitlab-Repository-of-Uni-Konstanz)
 2. [Create an environment and install CaImAn](#creating-a-python-environment-and-installing-caiman)
-3. [Optional] [Install plugins](#installing-plugins)
 4. [Install VIEW](#installing-view)
 5. You're done!
 
@@ -22,7 +21,7 @@ This page contains information about installing and updating VIEW. There are two
 ### Step 1: Download the environment file for conda 
 Download the file `conda_env.yml` from [here](https://gitlab.inf.uni-konstanz.de/ag-galizia/view/-/blob/master/conda_env.yml)
 
-**NOTE**: If you have previously created an environment for VIEW without installing CaImAn, please delete the environment (`conda remove --name <environment_name> --all`).
+**NOTE**: If you have previously created an environment for VIEW, please delete the environment (`conda remove --name <environment_name> --all`).
 
 ### Step 2: Create the conda environment
 0. [Windows only] If you have a Powershell open in administrator mode, please close it.
@@ -44,18 +43,6 @@ If the above command gets stuck at "Resolving ....", it could be because you hav
 `conda install -c conda-forge caiman pyqtgraph ...`
 ```
 3. That's it!
-
-### Step 3: Setup CaImAn manager
-Setup CaImAn manager using this ([guide](https://caiman.readthedocs.io/en/master/Installation.html#setting-up-caimanmanager))
-
-## Installing plugins
-**NOTE:** These plugins are not required when using basic features of VIEW. They can be installed later as and when required.
-### RNMF
-Repeat the same procedure as above, instead cloning from [this](https://gitlab.inf.uni-konstanz.de/ag-galizia/FUImaging) repository and navigating into the cloned folder.
-
-### SimpleElastix
-Although this plugin is supported, installation of this plugin takes a lot of time and is often tricky. [Here](https://simpleelastix.readthedocs.io/GettingStarted.html) is a guide.
-
 
 ## Installing VIEW
 1. Open an Anaconda Powershell.
