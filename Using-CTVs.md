@@ -37,10 +37,10 @@ A - B, where<br>A=average of four frames starting at [CTV_lastframe](Report-gene
 
 ## [CTV_Method](Report-generation-flags#ctv_method) = 35
 ### Definition
-A - B, where<br>A=three-frame-average around the maximum response in an interval of 3 seconds after the onset of the first stimulus<br>B=mean of 3 frames before the onset of the first stimulus
-### Illustration
-![ctv35_1](uploads/1b2019952e3222757e77d24c34385a38/ctv35_1.png)
-![ctv35_2](uploads/321458459530efb9289507447de604ae/ctv35_2.png)
+A - B, where<br>A=three-frame-average around the maximum response in an interval of 3 seconds after the onset of stimulus<br>B=mean of 3 frames that are <LE_PrestimEndBackground> frames before the onset of stimulus
+### Illustration (for stimulus 1)
+![ctv35_1](uploads/d7c951fb1ac46e2e2b0c566f2d8a8cab/ctv35_1.png)
+![ctv35_2](uploads/786873e544825bfa66ba8298bd8d217f/ctv35_2.png)
 
 ## [CTV_Method](Report-generation-flags#ctv_method) = 300
 ### Definition
