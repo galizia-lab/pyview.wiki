@@ -47,4 +47,5 @@ Legend: :white_check_mark: specified; :x: not specified, :o: irrelevant for curr
 
 ### Features affected:
 1. If StimON, StimOFF, Stim2ON and Stim2OFF are specified in the measurement list, then they are automatically filled in the dialog for transferring data to ILTIS. ILTIS will subsequently highlight these time periods when plotting ROI traces.
-2. When generating movies, the flag [mv_markStimulus](Movie-flags#mv_markstimulus) can be used to add annotations indicating stimulus application. These  are added based on the values specified in the measurement list columns above.
+2. When visualizing time traces of components in view-GUI using the button "Visualize GDM traces", periods of stimulus are highlighted in the background of the traces.
+3. When generating movies, the flag [mv_markStimulus](Movie-flags#mv_markstimulus) can be used to add annotations indicating stimulus application. These  are added based on the values specified in the measurement list columns above.
