@@ -20,8 +20,8 @@ Legend: :white_check_mark: specified; :x: not specified, :o: irrelevant for curr
 | :white_check_mark: | :x:                  | :o:                  |  :o:                   |                      Stimulus onset taken from 'StimON'          |
 | :x:                | :white_check_mark:   | :o:                  |  :o:                   |                      Stimulus onset taken from 'StimONms' |
 | :white_check_mark: | :white_check_mark:   | :o:                  |  :o:                   |                      Stimulus onset taken from 'StimON' only when both refer to the same point in time, when interpreted using data sampling period specified in the column 'Cycle'. Otherwise an error is raised|
-| :o:                | :o:                  | :x:                  |  :white_check_mark:    |                    Stimulus offset taken from 'StimOFF'|
-| :o:                | :o:                  | :white_check_mark:   |  :x:                   |                      Stimulus offset taken from 'StimLen'|
+| :o:                | :o:                  | :x:                  |  :white_check_mark:    |                    Stimulus offset taken from 'StimLen'|
+| :o:                | :o:                  | :white_check_mark:   |  :x:                   |                      Stimulus offset taken from 'StimOFF'|
 | :o:                | :o:                  | :white_check_mark:   |  :white_check_mark:    |                      Stimulus offset taken from 'StimOFF' and value from 'StimLen' is ignored|
 
 # Multi-stimulus
