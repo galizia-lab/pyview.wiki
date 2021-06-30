@@ -1,3 +1,5 @@
+A measurement list is a (Excel) table that lists, one row each, all measurements, and adds (one column each) information about the measurements, such as stimulus, concentration, timing, etc. 
+
 1. Locate the source code of VIEW created during steps 5 and 6 of [Pre-Installation](Installation-and-updating#pre-installation). Copy the script "create_measurement_list_template.py" from the folder "VIEWtemplates" of the source code to the directory "progs" of your project.
 2. Rename the file by removing "_template". You could rename the file further if you choose.
 3. Open the script in a Python editor like Spyder and read the script once thoroughly up to the line `if __name__ == "__main__"`.
