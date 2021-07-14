@@ -1,0 +1,10 @@
+# replace everything within <...>
+# flags descriptions are available here: https://gitlab.inf.uni-konstanz.de/ag-galizia/view/-/wikis/Flags-usage
+MotherOfAllFolders: <entername of the project directory>
+view_loadExp: 3 # use 4 for FURA, look at flag description for more info
+view_CalcMethod: 3  # use 4 for FURA, look at flag description for more info
+STG_Datapath: data # change as required
+STG_OdorInfoPath: lists # change as required
+STG_OdormaskPath: coor # change as required
+STG_OdorReportPath: output # change as required
+# add more flags here
