@@ -23,3 +23,6 @@ Choose the project YML file from the dropdown menu in the box "The YML file" in 
 
 ### Step 3
 Load one or measurement data from a measurement files by clicking on "Load from new list file".
+
+### Step 4 
+The data should be loaded and shown in the Data manager table on the right half of VIEW-gui.
