@@ -1,10 +1,10 @@
 ## Direct Load (no pre-requirements)
 ### Step 1
-Choose your setup from the dropdown menu in the box "Choose your setup" in the tab "Direct load (no pre-requirements)"
+Choose your setup from the dropdown menu in the box "Choose your setup"
 ### Step 2
 [Optional] Choose a method for calculating signals from raw data ([more info](What-happens-during-signal-calculation%3F) about signal calculation)
 ### Step 3 
-Choose raw data file(s) from the drop down menus. Note that for FURA recordings ("Till Photonics, Dual Wavelength (view_loadExp=4)"), you need to select both files for the data to load.
+Select the tab "Data Load (no pre-requirements)". Choose raw data file(s) from the drop down menus. Note that for FURA recordings ("Till Photonics, Dual Wavelength (view_loadExp=4)"), you need to select both files for the data to load.
 ### Step 4 
 The data should be loaded and shown in the Data manager table on the right half of VIEW-gui.
 
@@ -16,7 +16,10 @@ The data should be loaded and shown in the Data manager table on the right half 
 3. Creation of a YML file for the project ([guide](Data-organization-and-preparation#creating-yml-files))
 
 ### Step 1
-Choose the project YML file from the dropdown menu in the box "The YML file" in the tab "Load load (pre-requirements: .....)
+Select the tab "List load (pre-requirements: YML File, folder structure, measurement list files)"
 
 ### Step 2
+Choose the project YML file from the dropdown menu in the box "The YML file" in the tab "Load load (pre-requirements: .....)
+
+### Step 3
 Load one or measurement data from a measurement files by clicking on "Load from new list file".
