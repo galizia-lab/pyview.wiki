@@ -518,7 +518,7 @@ Related flags: [mv_thresholdOn](Movie-flags#mv_thresholdon), [mv_upperThreshNega
 # mv_withinArea
 
 ### What does it do?
-Loads a mask from an external .Area/.area.tif file. All pixels outside the mask are defocussed/colored in gray scale according to [mv_thresholdShowImage](Movie-flags#mv_thresholdshowimage), [mv_thresholdScale](Movie-flags#mv_thresholdscale). Pixels inside the mask are focussed/defocussed depending on [mv_thresholdOn](Movie-flags#mv_thresholdon), [mv_thresholdOnValue](Movie-flags#mv_thresholdonvalue).
+Uses pixel-masking information in the external file .Area/.area.tif. All pixels outside the mask are defocussed/colored in gray scale according to [mv_thresholdShowImage](Movie-flags#mv_thresholdshowimage), [mv_thresholdScale](Movie-flags#mv_thresholdscale). Pixels inside the mask are focussed/defocussed depending on [mv_thresholdOn](Movie-flags#mv_thresholdon), [mv_thresholdOnValue](Movie-flags#mv_thresholdonvalue) and colored according to the flag [colortable](System-flags#colortable).
 
 
 **Default value:** 0
