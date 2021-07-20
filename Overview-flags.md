@@ -416,7 +416,7 @@ Related flags: [SO_thresholdOn](Overview-flags#so_thresholdon), [SO_lowerThreshP
 # SO_withinArea
 
 ### What does it do?
-indicates whether data colorization in movies focuses in an area indicated by the `.area/.area.tif` file for this measurement/animal
+indicates whether colortable-based data colorization in overviews is restricted to an area indicated by the `.area/.area.tif` file for this measurement/animal
 
 **Default value:** False
 
