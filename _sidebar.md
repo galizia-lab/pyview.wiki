@@ -14,4 +14,6 @@
 
 [FAQ](FAQ)
 
+[Developer Guide](Developer-Guide)
+
 [Glossary](Glossary)
