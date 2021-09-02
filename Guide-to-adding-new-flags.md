@@ -1,4 +1,4 @@
-Add a new row to the CSV file "view/flags_and_metadata_definitions/view_flags_definition.csv". Here is a description of the columns:
+It's a very simple one step process! Just add a new row to the CSV file "view/flags_and_metadata_definitions/view_flags_definition.csv". Here is a description of the columns:
 
 - **Flag Name:** Name of the flag. Please check if such a flag already exists
 - **Flag Subgroup:** Name of the subgroup. Look at other rows for subgroups
