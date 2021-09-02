@@ -1,7 +1,7 @@
 # List of Flags
 | | | | |
 | --- | --- | --- | --- |
-| [view_labelColumns](Loading-data-flags#view_labelcolumns) | [view_loadExp](Loading-data-flags#view_loadExp)| |||
+| [view_labelColumns](Loading-data-flags#view_labelcolumns) | [view_loadExp](Loading-data-flags#view_loadexp)| |||
 
 
 # view_labelColumns
