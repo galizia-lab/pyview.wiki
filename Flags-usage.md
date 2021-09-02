@@ -21,7 +21,7 @@ Developmental versions might have minor changes in what the flags do. Please con
 ## Loading Raw Data
 | | | | |
 | --- | --- | --- | --- |
-| [view_labelColumns](Loading-data-flags#view_labelcolumns) | [view_loadExp](Loading-data-flags#view_loadExp)| |||
+| [view_labelColumns](Loading-data-flags#view_labelcolumns) | [view_loadExp](Loading-data-flags#view_loadexp)| |||
 ## Calculating Signals: 
 | | | | |
 | --- | --- | --- | --- |
