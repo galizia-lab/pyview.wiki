@@ -16,7 +16,7 @@ Integer values.
 * 0: sig1 = raw1 / 1000
 * 1: sig1 = raw2 / 1000
 * 3: sig1 = deltaF/F 
-* 4: sig1 = raw1/raw2 - background raw1/raw2
+* 4: sig1 = raw1/raw2 - (raw1/raw2 averaged over the background)
 
 ### Are values expected to be in specific units?
 No.
