@@ -14,6 +14,7 @@ This flags indicates the procedure VIEW uses to calculate signals (E.g.: delta F
 Integer values.
 
 * 0: sig1 = raw1 / 1000
+* 1: sig1 = raw2 / 1000
 * 3: sig1 = deltaF/F 
 * 4: sig1 = raw1/raw2 - background raw1/raw2
 
