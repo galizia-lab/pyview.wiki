@@ -18,7 +18,7 @@ In the file "view/python_core/p1_class/\_\_init\_\_.py", create a new P1-class f
    - Subclass "P1DualWavelengthTIFSingleFile"
    - Override the methods "get_extensions" and "read_data"
 - Notes:
-   - Please pay attention to the documentation strings of the methods you are overriding. Methods having the same name might have slightly different return values. E.g.: The method "read_data" of "P1SingleWavelengthAbstract" and "P1DualWavelengthTIFTwoFiles" takes a single filename and returns a single numpy ndarray of format XYT containing raw data. In contract, the method "read_data" of "P1DualWavelengthTIFSingleFile" takes a single filename and returns a tuple of two numpy ndarrays of format XYT, for 340nm and 380nm data.
+   - Please pay attention to the documentation strings of the methods you are overriding. Methods having the same name might have slightly different return values. E.g.: The method "read_data" of "P1SingleWavelengthAbstract" and "P1DualWavelengthTIFTwoFiles" takes a single filename and returns a single numpy ndarray of format XYT containing raw data. In contrast, the method "read_data" of "P1DualWavelengthTIFSingleFile" takes a single filename and returns a tuple of two numpy ndarrays of format XYT, for 340nm and 380nm data.
    
 
 # Step 4
