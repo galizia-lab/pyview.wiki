@@ -19,7 +19,8 @@ This page contains information about installing and updating VIEW. There are two
 ## Installing VIEW
 1. Open terminal or Anaconda Powershell.
 2. Activate the environment created [above](#creating-a-python-environment-and-installing-caiman), using `conda activate view`
-3. [Recommended] Take note of the latest tag of VIEW from [here](https://github.com/galizia-lab/pyview/tags). Install view by typing the following (replace `<tag name>` with the latest tag, e.g.: 0.8.9)
+3. [Recommended] Take note of the latest tag of VIEW from [here](https://github.com/galizia-lab/pyview/tags). 
+4. Install view by typing the following (replace `<tag name>` with the latest tag, e.g.: 0.8.9)
 
 `pip install git+https://git@github.com/galizia-lab/pyview.git@<tag name>`
 
