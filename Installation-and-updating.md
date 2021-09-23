@@ -12,7 +12,6 @@ This page contains information about installing and updating VIEW. There are two
 
 ## In Short
 1. [Install Anaconda](install-anaconda)
-2. [Prepare your computer to communicate with the Gitlab code repository of Uni-Konstanz](Preparing-your-computer-for-communication-with-the-Gitlab-Repository-of-Uni-Konstanz)
 3. [Create an environment](Creating-a-python-environment)
 4. [Install VIEW](#installing-view)
 5. You're done!
@@ -47,7 +46,6 @@ For VIEW version 0.8.11 and above, each version of VIEW is tied to particular ve
 
 ## In Short
 1. [Install Anaconda](install-anaconda)
-2. [Prepare your computer to communicate with the Gitlab code repository of Uni-Konstanz](Preparing-your-computer-for-communication-with-the-Gitlab-Repository-of-Uni-Konstanz)
 2. [Download the source code](#step-1-download-and-organize-source-code)
 3. [Create an environment](#step-2-creating-a-python-environment)
 4. [Install VIEW](#step-3-installing-view)
