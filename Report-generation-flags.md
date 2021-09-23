@@ -2,8 +2,8 @@
 | | | | |
 | --- | --- | --- | --- |
 |[CTV_scalebar](Report-generation-flags#ctv_scalebar) | [CTV_firstframe](Report-generation-flags#ctv_firstframe)| [CTV_lastframe](Report-generation-flags#ctv_lastframe)| [CTV_Method](Report-generation-flags#ctv_method)| 
-|[CTV_MethodFile](Report-generation-flags#ctv_methodfile)|[FilterSpaceFlag](Report-generation-flags#filterspaceflag)|[FilterSpaceSize](Report-generation-flags#filterspacesize) | [FilterTimeFlag](Report-generation-flags#filtertimeflag)|
-|[FilterTimeSize](Report-generation-flags#filtertimesize)|[scalemin](Report-generation-flags#scalemin) | [scalemax](Report-generation-flags#scalemax)|[RM_Radius](Report-generation-flags#rm_radius) |
+|[CTV_MethodFile](Report-generation-flags#ctv_methodfile)|[Signal_FilterSpaceFlag](Report-generation-flags#filterspaceflag)|[Signal_FilterSpaceSize](Report-generation-flags#filterspacesize) | [Signal_FilterTimeFlag](Report-generation-flags#filtertimeflag)|
+|[Signal_FilterTimeSize](Report-generation-flags#filtertimesize)|[SO_MV_scalemin](Report-generation-flags#SO_MV_scalemin) | [SO_MV_scalemax](Report-generation-flags#SO_MV_scalemax)|[RM_Radius](Report-generation-flags#rm_radius) |
 |[RM_ROITrace](Report-generation-flags#rm_roitrace) | [RM_ROIThreshold](Report-generation-flags#rm_roithreshold)| | |
 
 
@@ -98,7 +98,7 @@ No
 Related flag: [CTV_Method](Report-generation-flags#ctv_method)
 
 
-# FilterSpaceFlag
+# Signal_FilterSpaceFlag
 
 ### What does it do?
 Toggles on/off the spatial filter applied to sig1 before generating overview frames or movies
@@ -116,10 +116,10 @@ No
 ### Special Notes
 None
 
-# FilterSpaceSize
+# Signal_FilterSpaceSize
 
 ### What does it do?
-Specifies the standard deviation of the spatial gaussian filter applied to sig1 before creating overviews/movies. Only used if 'FilterSpaceFlag' is True
+Specifies the standard deviation of the spatial gaussian filter applied to sig1 before creating overviews/movies. Only used if 'Signal_FilterSpaceFlag' is True
 
 **Default value:** 3
 
@@ -134,7 +134,7 @@ No
 ### Special Notes
 None
 
-# FilterTimeFlag
+# Signal_FilterTimeFlag
 
 ### What does it do?
 Toggles on/off the temporal filter applied to sig1 before generating overview frames or movies
@@ -152,10 +152,10 @@ No
 ### Special Notes
 None
 
-# FilterTimeSize
+# Signal_FilterTimeSize
 
 ### What does it do?
-Specifies the standard deviation of the temporal gaussian filter applied to sig1 before creating movies. Only used if 'FilterTimeFlag' is True
+Specifies the standard deviation of the temporal gaussian filter applied to sig1 before creating movies. Only used if 'Signal_FilterTimeFlag' is True
 
 **Default value:** 3
 
@@ -170,7 +170,7 @@ No
 ### Special Notes
 None
 
-# scalemin
+# SO_MV_scalemin
 
 ### What does it do?
 Specifies the lower limit for the data range used when generating overviews or exporting movies
@@ -186,10 +186,10 @@ Any number
 No
 
 ### Special Notes
-Related flags: [scalemax](Report-generation-flags#scalemax), [mv_individualScale](Movie-flags#mv_individualscale), [SO_indivdualScale](Overview-flags#so_individualscale)
+Related flags: [SO_MV_scalemax](Report-generation-flags#SO_MV_scalemax), [mv_individualScale](Movie-flags#mv_individualscale), [SO_indivdualScale](Overview-flags#so_individualscale)
 
 
-# scalemax
+# SO_MV_scalemax
 
 ### What does it do?
 Specifies the upper limit for the data range used when generating overviews or exporting movies
@@ -205,7 +205,7 @@ Any number
 No
 
 ### Special Notes
-Related flags: [scalemin](Report-generation-flags#scalemin), [mv_individualScale](Movie-flags#mv_individualscale), [SO_indivdualScale](Overview-flags#so_individualscale)
+Related flags: [SO_MV_scalemin](Report-generation-flags#SO_MV_scalemin), [mv_individualScale](Movie-flags#mv_individualscale), [SO_indivdualScale](Overview-flags#so_individualscale)
 
 # RM_Radius
 

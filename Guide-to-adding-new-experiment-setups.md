@@ -1,9 +1,9 @@
 # Step 1
-Decide a value of view_loadExp to use. See [here](Loading-data-flags#view_loadexp) for existing values.
+Decide a value of LE_loadExp to use. See [here](Loading-data-flags#view_loadexp) for existing values.
 
 # Step 2
 - Add this value and a short description to the documentation of the flag [here](Loading-data-flags#view_loadexp).
-- Also add the same to the column "Selectable Options" for the flag "view_loadExp" in the file "view/flags_and_metadata_definitions/view_flags_definition.csv"
+- Also add the same to the column "Selectable Options" for the flag "LE_loadExp" in the file "view/flags_and_metadata_definitions/view_flags_definition.csv"
 
 # Step 3
 In the file "view/python_core/p1_class/\_\_init\_\_.py", create a new P1-class for your experimental setup. Depending on the format in which your data is stored, you have to subclass particular classes and override (reimplement) particular methods
@@ -22,7 +22,7 @@ In the file "view/python_core/p1_class/\_\_init\_\_.py", create a new P1-class f
    
 
 # Step 4
-Add the value of "view_loadExp" for your setup and the newly created P1-Class to the if-else ladder in the method "view/python_core/p1_class/\_\_init\_\_.py/get_empty_p1"
+Add the value of "LE_loadExp" for your setup and the newly created P1-Class to the if-else ladder in the method "view/python_core/p1_class/\_\_init\_\_.py/get_empty_p1"
 
 # Step 5
 Congrats, you are done!

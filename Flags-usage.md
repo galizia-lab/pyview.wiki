@@ -1,11 +1,11 @@
 **This resource provides a detailed information about flags and their usage**
 
-Developmental versions might have minor changes in what the flags do. Please consult [this](https://gitlab.inf.uni-konstanz.de/ag-galizia/view/-/blob/master/view/flags_and_metadata_definitions/view_flags_definition.csv) internal csv file for the most up-to-date information.
+Developmental versions might have minor changes in what the flags do. Please consult [this](https://github.com/galizia-lab/pyview/blob/master/view/flags_and_metadata_definitions/view_flags_definition.csv) internal csv file for the most up-to-date information.
 
 ## System
 | | | | |
 | --- | --- | --- | --- |
-| [batchmode](System-flags#batchmode)| [colortable](System-flags#colortable)|||
+| [VIEW_batchmode](System-flags#VIEW_batchmode)| [SO_MV_colortable](System-flags#SO_MV_colortable)|||
 ## Background frames
 | | | | |
 | --- | --- | --- | --- |
@@ -14,29 +14,29 @@ Developmental versions might have minor changes in what the flags do. Please con
 | | | | |
 | --- | --- | --- | --- |
 |[LE_BleachCorrMethod](Artifact-Correction-Flags#le_bleachcorrmethod)|[LE_BleachCutBorder](Artifact-Correction-Flags#le_bleachcutborder)|[LE_BleachExcludeArea](Artifact-Correction-Flags#le_bleachexcludearea)|[LE_BleachExcludeStimulus](Artifact-Correction-Flags#le_bleachexcludestimulus)|
-|[LE_BleachStartFrame](Artifact-Correction-Flags#le_bleachstartframe)|[LE_LogExcludeSeconds](Artifact-Correction-Flags#le_logexcludeseconds)|[LE_LogInitialFactor](Artifact-Correction-Flags#le_loginitialfactor)||
+|[LE_BleachStartFrame](Artifact-Correction-Flags#le_bleachstartframe)|[LELog_ExcludeSeconds](Artifact-Correction-Flags#le_logexcludeseconds)|[LELog_InitialFactor](Artifact-Correction-Flags#le_loginitialfactor)||
 |[LE_ScatteredLightFactor](Artifact-Correction-Flags#le_scatteredlightfactor)|[LE_ScatteredLightRadius](Artifact-Correction-Flags#le_scatteredlightradius)|||
-|[CSM_Median](Artifact-Correction-Flags#csm_median)|[CSM_Median_space](Artifact-Correction-Flags#csm_median_space)|[CSM_Median_time](Artifact-Correction-Flags#csm_median_time)||
-|[CSM_Mean](Artifact-Correction-Flags#csm_mean)|[CSM_Mean_space](Artifact-Correction-Flags#csm_mean_space)|[CSM_Mean_time](Artifact-Correction-Flags#csm_mean_time)||
+|[Data_Median_Filter](Artifact-Correction-Flags#csm_median)|[Data_Median_Filter_space](Artifact-Correction-Flags#csm_median_space)|[Data_Median_Filter_time](Artifact-Correction-Flags#csm_median_time)||
+|[Data_Mean_Filter](Artifact-Correction-Flags#csm_mean)|[Data_Mean_Filter_space](Artifact-Correction-Flags#csm_mean_space)|[Data_Mean_Filter_time](Artifact-Correction-Flags#csm_mean_time)||
 ## Loading Raw Data
 | | | | |
 | --- | --- | --- | --- |
-| [view_labelColumns](Loading-data-flags#view_labelcolumns) | [view_loadExp](Loading-data-flags#view_loadexp)| |||
+| [LE_labelColumns](Loading-data-flags#view_labelcolumns) | [LE_loadExp](Loading-data-flags#view_loadexp)| |||
 ## Calculating Signals: 
 | | | | |
 | --- | --- | --- | --- |
-|[view_CalcMethod](Signal-calculation-Flags#view_calcmethod)||||
+|[LE_CalcMethod](Signal-calculation-Flags#view_calcmethod)||||
 ## Paths
 | | | | |
 | --- | --- | --- | --- |
-|[MotherOfAllFolders](Paths-flags#Motherofallfolders)|[STG_Datapath](Paths-flags#stg_datapath)|[STG_OdorInfoPath](Paths-flags#stg_odorinfopath)|[STG_OdormaskPath](Paths-flags#stg_odormaskpath)|
+|[STG_MotherOfAllFolders](Paths-flags#Motherofallfolders)|[STG_Datapath](Paths-flags#stg_datapath)|[STG_OdorInfoPath](Paths-flags#stg_odorinfopath)|[STG_OdormaskPath](Paths-flags#stg_odormaskpath)|
 |[STG_OdorReportPath](Paths-flags#stg_odorreportpath) |[STG_TempArchivePath](Paths-flags#stg_temparchivepath)|[STG_ProcessedDataPath](Paths-flags#stg_processeddatapath) ||
 ## Report Generation Flags
 | | | | |
 | --- | --- | --- | --- |
 |[CTV_scalebar](Report-generation-flags#ctv_scalebar) | [CTV_firstframe](Report-generation-flags#ctv_firstframe)| [CTV_lastframe](Report-generation-flags#ctv_lastframe)| [CTV_Method](Report-generation-flags#ctv_method)| 
-|[CTV_MethodFile](Report-generation-flags#ctv_methodfile)|[FilterSpaceFlag](Report-generation-flags#filterspaceflag)|[FilterSpaceSize](Report-generation-flags#filterspacesize) | [FilterTimeFlag](Report-generation-flags#filtertimeflag)|
-|[FilterTimeSize](Report-generation-flags#filtertimesize)|[scalemin](Report-generation-flags#scalemin) | [scalemax](Report-generation-flags#scalemax)|[RM_Radius](Report-generation-flags#rm_radius)|
+|[CTV_MethodFile](Report-generation-flags#ctv_methodfile)|[Signal_FilterSpaceFlag](Report-generation-flags#filterspaceflag)|[Signal_FilterSpaceSize](Report-generation-flags#filterspacesize) | [Signal_FilterTimeFlag](Report-generation-flags#filtertimeflag)|
+|[Signal_FilterTimeSize](Report-generation-flags#filtertimesize)|[SO_MV_scalemin](Report-generation-flags#SO_MV_scalemin) | [SO_MV_scalemax](Report-generation-flags#SO_MV_scalemax)|[RM_Radius](Report-generation-flags#rm_radius)|
 |[RM_ROITrace](Report-generation-flags#rm_roitrace) |[RM_ROIThreshold](Report-generation-flags#rm_roithreshold) | | |
 
 

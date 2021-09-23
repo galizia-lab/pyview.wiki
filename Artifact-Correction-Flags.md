@@ -2,10 +2,10 @@
 | | | | |
 | --- | --- | --- | --- |
 |[LE_BleachCorrMethod](Artifact-Correction-Flags#le_bleachcorrmethod)|[LE_BleachCutBorder](Artifact-Correction-Flags#le_bleachcutborder)|[LE_BleachExcludeArea](Artifact-Correction-Flags#le_bleachexcludearea)|[LE_BleachExcludeStimulus](Artifact-Correction-Flags#le_bleachexcludestimulus)|
-|[LE_BleachStartFrame](Artifact-Correction-Flags#le_bleachstartframe)|[LE_LogExcludeSeconds](Artifact-Correction-Flags#le_logexcludeseconds)|[LE_LogInitialFactor](Artifact-Correction-Flags#le_loginitialfactor)||
+|[LE_BleachStartFrame](Artifact-Correction-Flags#le_bleachstartframe)|[LELog_ExcludeSeconds](Artifact-Correction-Flags#le_logexcludeseconds)|[LELog_InitialFactor](Artifact-Correction-Flags#le_loginitialfactor)||
 |[LE_ScatteredLightFactor](Artifact-Correction-Flags#le_scatteredlightfactor)|[LE_ScatteredLightRadius](Artifact-Correction-Flags#le_scatteredlightradius)|||
-|[CSM_Median](Artifact-Correction-Flags#csm_median)|[CSM_Median_space](Artifact-Correction-Flags#csm_median_space)|[CSM_Median_time](Artifact-Correction-Flags#csm_median_time)||
-|[CSM_Mean](Artifact-Correction-Flags#csm_mean)|[CSM_Mean_space](Artifact-Correction-Flags#csm_mean_space)|[CSM_Mean_time](Artifact-Correction-Flags#csm_mean_time)||
+|[Data_Median_Filter](Artifact-Correction-Flags#csm_median)|[Data_Median_Filter_space](Artifact-Correction-Flags#csm_median_space)|[Data_Median_Filter_time](Artifact-Correction-Flags#csm_median_time)||
+|[Data_Mean_Filter](Artifact-Correction-Flags#csm_mean)|[Data_Mean_Filter_space](Artifact-Correction-Flags#csm_mean_space)|[Data_Mean_Filter_time](Artifact-Correction-Flags#csm_mean_time)||
 
 # LE_BleachCorrMethod
 ### What does it do?
@@ -58,7 +58,7 @@ None
 
 # LE_BleachExcludeStimulus
 ### What does it do?
-If True, function fitting for bleach correction will exclude stimulus frames. Stimulus frames are defined to begin at the end of background and they end based on [LE_LogExcludeSeconds](Artifact-Correction-Flags#le_logexcludeseconds).
+If True, function fitting for bleach correction will exclude stimulus frames. Stimulus frames are defined to begin at the end of background and they end based on [LELog_ExcludeSeconds](Artifact-Correction-Flags#le_logexcludeseconds).
 
 **Default value:** True
 
@@ -86,7 +86,7 @@ Yes, number of frames
 ### Special Notes
 None
 
-# LE_LogExcludeSeconds
+# LELog_ExcludeSeconds
 ### What does it do?
 This flag indicates the number of seconds after the end of background to exclude when fitting functions for bleach correction
 
@@ -101,7 +101,7 @@ Yes, number of frames
 ### Special Notes
 None
 
-# LE_LogInitialFactor
+# LELog_InitialFactor
 ### What does it do?
 This flag indicates factor by which all frames up to the end of background are up-weighted when fitting functions for bleach correction
 
@@ -149,7 +149,7 @@ yes, in micrometers
 ### Special Notes
 None
 
-# CSM_Median
+# Data_Median_Filter
 ### What does it do?
 This flag indicates the way in which raw data should be filtered with a rolling window MEDIAN filter
 
@@ -160,7 +160,7 @@ One among the following integers:
 - 0: no filter
 - 1: filter in space with size 3, no time filter
 - 2: filter in time with size 3, no space filter
-- 3: filter in space and time, using flag values [CSM_Median_space](Artifact-Correction-Flags#csm_median_space) and [CSM_Median_time](Artifact-Correction-Flags#csm_median_time)
+- 3: filter in space and time, using flag values [Data_Median_Filter_space](Artifact-Correction-Flags#csm_median_space) and [Data_Median_Filter_time](Artifact-Correction-Flags#csm_median_time)
 
 ### Are values expected to be in specific units?
 no
@@ -168,9 +168,9 @@ no
 ### Special Notes
 None
 
-# CSM_Median_space
+# Data_Median_Filter_space
 ### What does it do?
-This flag indicates the  width of the MEDIAN filter used for filtering values over SPACE. Only used if [CSM_Median](#csm_median) is set to 3.
+This flag indicates the  width of the MEDIAN filter used for filtering values over SPACE. Only used if [Data_Median_Filter](#csm_median) is set to 3.
 
 **Default value:** 3
 
@@ -183,9 +183,9 @@ yes, in number of pixels
 ### Special Notes
 None
 
-# CSM_Median_time
+# Data_Median_Filter_time
 ### What does it do?
-This flag indicates the  width of the MEDIAN filter used for filtering values over TIME. Only used if [CSM_Median](#csm_median) is set to 3.
+This flag indicates the  width of the MEDIAN filter used for filtering values over TIME. Only used if [Data_Median_Filter](#csm_median) is set to 3.
 
 **Default value:** 3
 
@@ -198,7 +198,7 @@ yes, in number of frames
 ### Special Notes
 None
 
-# CSM_Mean
+# Data_Mean_Filter
 ### What does it do?
 This flag indicates the way in which raw data should be filtered with a rolling window MEAN filter
 
@@ -209,7 +209,7 @@ One among the following integers:
 - 0: no filter
 - 1: filter in space with size 3, no time filter
 - 2: filter in time with size 3, no space filter
-- 3: filter in space and time, using flag values [CSM_Mean_space](Artifact-Correction-Flags#csm_mean_space) and [CSM_Mean_time](Artifact-Correction-Flags#csm_mean_time)
+- 3: filter in space and time, using flag values [Data_Mean_Filter_space](Artifact-Correction-Flags#csm_mean_space) and [Data_Mean_Filter_time](Artifact-Correction-Flags#csm_mean_time)
 
 ### Are values expected to be in specific units?
 no
@@ -217,9 +217,9 @@ no
 ### Special Notes
 None
 
-# CSM_Mean_space
+# Data_Mean_Filter_space
 ### What does it do?
-This flag indicates the  width of the MEAN filter used for filtering values over SPACE. Only used if [CSM_Mean](#csm_mean) is set to 3.
+This flag indicates the  width of the MEAN filter used for filtering values over SPACE. Only used if [Data_Mean_Filter](#csm_mean) is set to 3.
 
 **Default value:** 3
 
@@ -232,9 +232,9 @@ yes, in number of pixels
 ### Special Notes
 None
 
-# CSM_Mean_time
+# Data_Mean_Filter_time
 ### What does it do?
-This flag indicates the  width of the MEAN filter used for filtering values over TIME. Only used if [CSM_Mean](#csm_mean) is set to 3.
+This flag indicates the  width of the MEAN filter used for filtering values over TIME. Only used if [Data_Mean_Filter](#csm_mean) is set to 3.
 
 **Default value:** 3
 

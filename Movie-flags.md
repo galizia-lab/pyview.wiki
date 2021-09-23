@@ -13,7 +13,7 @@
 # mv_bgColor
 
 ### What does it do?
-Specifies the color of annotation frame of the output movie. This is only used when the flag "colortable" is a string value specifying a matplotlib colormap. When it is an integer, the color of the annotation frame is the bottom-most color of the corresponding IDL colortable.
+Specifies the color of annotation frame of the output movie. This is only used when the flag "SO_MV_colortable" is a string value specifying a matplotlib colormap. When it is an integer, the color of the annotation frame is the bottom-most color of the corresponding IDL SO_MV_colortable.
 
 **Default value:** k
 
@@ -24,7 +24,7 @@ A string value. Valid values are those which can be interpreted as [matplotlib c
 No
 
 ### Special Notes
-Related flags: [colortable](system-flags#colortable), [mv_fgColor](#mv_fgcolor)
+Related flags: [SO_MV_colortable](system-flags#SO_MV_colortable), [mv_fgColor](#mv_fgcolor)
 
 # mv_bitrate
 
@@ -45,7 +45,7 @@ Related flags: [mv_exportFormat](#mv_exportformat)
 # mv_fgColor
 
 ### What does it do?
-Specifies the color of the text/patterns printed on the annotation frame of the output movie. This is only used when the flag "colortable" is a string value specifying a matplotlib colormap. When it is an integer, the color of text/patterns is the top-most color of the corresponding IDL colortable.
+Specifies the color of the text/patterns printed on the annotation frame of the output movie. This is only used when the flag "SO_MV_colortable" is a string value specifying a matplotlib colormap. When it is an integer, the color of text/patterns is the top-most color of the corresponding IDL SO_MV_colortable.
 
 **Default value:** w
 
@@ -56,7 +56,7 @@ A string value. Valid values are those which can be interpreted as [matplotlib c
 No
 
 ### Special Notes
-Related flags: [colortable](system-flags#colortable), [mv_bgColor](#mv_bgcolor)
+Related flags: [SO_MV_colortable](system-flags#SO_MV_colortable), [mv_bgColor](#mv_bgcolor)
 
 
 
@@ -200,12 +200,12 @@ Specifies the upper and lower limits of movie data. In other words, specifies th
 
 ### What values can it take?
 An integer value in either `x` or `yx` format (0-6, 10-16, 20-26). Valid values for `x` are:
-- 0 or 1: lower end is set to the value of the flag "scalemin" and the upper end to the value of the flag "scalemax"
+- 0 or 1: lower end is set to the value of the flag "SO_MV_scalemin" and the upper end to the value of the flag "SO_MV_scalemax"
 - 2: lower end is set to the minimum value of the entire movie, where "minimum" is interpreted based on the the flag [mv_percentileScale](Movie-flags#mv_percentilescale). Similarly, the upper end is set to the maximum value of the entire movie.
 - 3: Similar to when 2, but the minimum and maximum values are calculated using a central region of the movie defined by the flag [mv_indiScale3factor](Movie-flags#mv_indiscale3factor)
-- 4: lower end is set to the flag [scalemin](Report-generation-flags#scalemin), upper end is set as when 2.
+- 4: lower end is set to the flag [SO_MV_scalemin](Report-generation-flags#SO_MV_scalemin), upper end is set as when 2.
 - 5: lower end is set to the minimum of the region defined by the mask contained in the associated ".Area" or ".area.tif" file in the folder "Coor". Similarly the upper end is set to the maximum of the region.
-- 6: lower end is set to the value of the flag [scalemin](Report-generation-flags#scalemin), the upper end is set as in when 5.
+- 6: lower end is set to the value of the flag [SO_MV_scalemin](Report-generation-flags#SO_MV_scalemin), the upper end is set as in when 5.
 
 Valid values for `y` are:
 1:scale minimum to 0 and 0 to maximum separatedly into lower and upper half range
@@ -518,7 +518,7 @@ Related flags: [mv_thresholdOn](Movie-flags#mv_thresholdon), [mv_upperThreshNega
 # mv_withinArea
 
 ### What does it do?
-Uses pixel-masking information in the external file .Area/.area.tif. All pixels outside the mask are defocussed/colored in gray scale according to [mv_thresholdShowImage](Movie-flags#mv_thresholdshowimage), [mv_thresholdScale](Movie-flags#mv_thresholdscale). Pixels inside the mask are focussed/defocussed depending on [mv_thresholdOn](Movie-flags#mv_thresholdon), [mv_thresholdOnValue](Movie-flags#mv_thresholdonvalue) and colored according to the flag [colortable](System-flags#colortable).
+Uses pixel-masking information in the external file .Area/.area.tif. All pixels outside the mask are defocussed/colored in gray scale according to [mv_thresholdShowImage](Movie-flags#mv_thresholdshowimage), [mv_thresholdScale](Movie-flags#mv_thresholdscale). Pixels inside the mask are focussed/defocussed depending on [mv_thresholdOn](Movie-flags#mv_thresholdon), [mv_thresholdOnValue](Movie-flags#mv_thresholdonvalue) and colored according to the flag [SO_MV_colortable](System-flags#SO_MV_colortable).
 
 
 **Default value:** 0

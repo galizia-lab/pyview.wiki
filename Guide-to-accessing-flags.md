@@ -25,7 +25,7 @@ if isinstance(local_flags, dict):
 vo.initialize_animal(animal=animal)
 
 # access flags
-print("view_loadExp=", vo.flags["view_loadExp"])
+print("LE_loadExp=", vo.flags["LE_loadExp"])
 
 # iterate over measurements of this animal
 for measu in vo.get_measus_for_current_animal(analyze_values_to_use=(1, 2)):

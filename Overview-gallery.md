@@ -49,7 +49,7 @@ This page illustrates the effect of different [Overview flags](Overview-flags) o
 ## Scale data between maximum and minimum of all data
 |![FakeData_raw666_00_defaults](uploads/16797ea899e20b2894201f50f9de78ef/FakeData_raw666_00_defaults.png)|![FakeData_raw666_00SO_individualScale2](uploads/b828521572b57767abd7d889255a387b/FakeData_raw666_00SO_individualScale2.png)|
 |----------|-------|
-|[SO_xgap](Overview-flags#so_xgap)=30, [SO_individualScale](Overview-flags#so_individualscale)=0, [CTV_scalebar](Report-generation-flags#ctv_scalebar)=1, [scalemin](Report-generation-flags#scalemin)=0, [scalemax](Report-generation-flags#scalemax)=1|[SO_xgap](Overview-flags#so_xgap)=30, [SO_individualScale](Overview-flags#so_individualscale)=2, [CTV_scalebar](Report-generation-flags#ctv_scalebar)=1,[scalemin](Report-generation-flags#scalemin)=0, [scalemax](Report-generation-flags#scalemax)=1|
+|[SO_xgap](Overview-flags#so_xgap)=30, [SO_individualScale](Overview-flags#so_individualscale)=0, [CTV_scalebar](Report-generation-flags#ctv_scalebar)=1, [SO_MV_scalemin](Report-generation-flags#SO_MV_scalemin)=0, [SO_MV_scalemax](Report-generation-flags#SO_MV_scalemax)=1|[SO_xgap](Overview-flags#so_xgap)=30, [SO_individualScale](Overview-flags#so_individualscale)=2, [CTV_scalebar](Report-generation-flags#ctv_scalebar)=1,[SO_MV_scalemin](Report-generation-flags#SO_MV_scalemin)=0, [SO_MV_scalemax](Report-generation-flags#SO_MV_scalemax)=1|
 
 ## Scale data between 20th percentile and 80th percentile of all data
 |![FakeData_raw666_00_defaults](uploads/16797ea899e20b2894201f50f9de78ef/FakeData_raw666_00_defaults.png)|![FakeData_raw666_00SO_individualScale2_percentileValue20](uploads/10a16f5f950e627500aea14ac1c95da1/FakeData_raw666_00SO_individualScale2_percentileValue20.png)|
@@ -66,7 +66,7 @@ This page illustrates the effect of different [Overview flags](Overview-flags) o
 ## Scale data between user-specified lower limit and data dependent upper limit
 |![FakeData_raw666_00_defaults](uploads/16797ea899e20b2894201f50f9de78ef/FakeData_raw666_00_defaults.png)|![FakeData_raw666_00SO_individualScale4](uploads/246f7233652f18cf7ebed87d4f672207/FakeData_raw666_00SO_individualScale4.png)|
 |----------|-------|
-|[SO_xgap](Overview-flags#so_xgap)=30, [SO_individualScale](Overview-flags#so_individualscale)=0, [CTV_scalebar](Report-generation-flags#ctv_scalebar)=1,[scalemin](Report-generation-flags#scalemin)=0|[SO_xgap](Overview-flags#so_xgap)=30, [SO_individualScale](Overview-flags#so_individualscale)=4, [CTV_scalebar](Report-generation-flags#ctv_scalebar)=1,[scalemin](Report-generation-flags#scalemin)=0|
+|[SO_xgap](Overview-flags#so_xgap)=30, [SO_individualScale](Overview-flags#so_individualscale)=0, [CTV_scalebar](Report-generation-flags#ctv_scalebar)=1,[SO_MV_scalemin](Report-generation-flags#SO_MV_scalemin)=0|[SO_xgap](Overview-flags#so_xgap)=30, [SO_individualScale](Overview-flags#so_individualscale)=4, [CTV_scalebar](Report-generation-flags#ctv_scalebar)=1,[SO_MV_scalemin](Report-generation-flags#SO_MV_scalemin)=0|
 
 ## Others
 Lower and upper limits for data scaling can be restricted to be with an area specified by a `.area` or `.area.tif` file by setting the flag [SO_individualScale](Overview-flags#so_individualscale) to 5 and 6. Please click on the flag name in the previous sentence for more info. 
@@ -91,7 +91,7 @@ have the same effect relative to [SO_individualScale](Overview-flags#so_individu
 ## Apply spatial filter
 |![FakeData_raw666_00SO_individualScale3_factor0p25](uploads/11673dad7984f1b5e44c4f4ef8cd9a84/FakeData_raw666_00SO_individualScale3_factor0p25.png)|![FakeData_raw666_00space_filter_3](uploads/e578854b509db49b354adb23cc902ff9/FakeData_raw666_00space_filter_3.png)|
 |----------|-------|
-|[SO_xgap](Overview-flags#so_xgap)=30, [SO_individualScale](Overview-flags#so_individualscale)=3, [CTV_scalebar](Report-generation-flags#ctv_scalebar)=1, [SO_indiScale3factor](Overview-flags#so_indiscale3factor)=0.25, [FilterSpaceFlag](Report-generation-flags#filterspaceflag)=0, [FilterSpaceSize](Report-generation-flags#filterspacesize)=3|[SO_xgap](Overview-flags#so_xgap)=30, [SO_individualScale](Overview-flags#so_individualscale)=3, [CTV_scalebar](Report-generation-flags#ctv_scalebar)=1, [SO_indiScale3factor](Overview-flags#so_indiscale3factor)=0.25, [FilterSpaceFlag](Report-generation-flags#filterspaceflag)=1, [FilterSpaceSize](Report-generation-flags#filterspacesize)=3|
+|[SO_xgap](Overview-flags#so_xgap)=30, [SO_individualScale](Overview-flags#so_individualscale)=3, [CTV_scalebar](Report-generation-flags#ctv_scalebar)=1, [SO_indiScale3factor](Overview-flags#so_indiscale3factor)=0.25, [Signal_FilterSpaceFlag](Report-generation-flags#filterspaceflag)=0, [Signal_FilterSpaceSize](Report-generation-flags#filterspacesize)=3|[SO_xgap](Overview-flags#so_xgap)=30, [SO_individualScale](Overview-flags#so_individualscale)=3, [CTV_scalebar](Report-generation-flags#ctv_scalebar)=1, [SO_indiScale3factor](Overview-flags#so_indiscale3factor)=0.25, [Signal_FilterSpaceFlag](Report-generation-flags#filterspaceflag)=1, [Signal_FilterSpaceSize](Report-generation-flags#filterspacesize)=3|
 
 # Exclusion Flags
 ## Exclude pixel from all sides of the movie frame

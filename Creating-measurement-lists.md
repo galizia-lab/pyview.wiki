@@ -3,7 +3,7 @@ A measurement list is a (Excel) table that lists, one row each, all measurements
 1. Locate the source code of VIEW created during steps 5 and 6 of [Pre-Installation](Installation-and-updating#pre-installation). Copy the script "create_measurement_list_template.py" from the folder "VIEWtemplates" of the source code to the directory "progs" of your project.
 2. Rename the file by removing "_template". You could rename the file further if you choose.
 3. Open the script in a Python editor like Spyder and read the script once thoroughly up to the line `if __name__ == "__main__"`.
-4. Set the variables `view_loadExp`, `MotherOfAllFolders`, `STG_Datapath` and `STG_OdorInfoPath` values according to your project and folder structure.
+4. Set the variables `LE_loadExp`, `STG_MotherOfAllFolders`, `STG_Datapath` and `STG_OdorInfoPath` values according to your project and folder structure.
 5. Set default values for flags in the block beginning with `# ------- A dictionary containing default values for metadata.---`. Uncomment lines to include additional flags.
 5. Save the script.
 6. Open a terminal/Powershell and activate the environment created for VIEW during [Pre-Installation](Installation-and-updating#pre-installation), for example using `conda activate <environment name>` or `pipenv shell`

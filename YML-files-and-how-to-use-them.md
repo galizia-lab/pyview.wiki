@@ -2,10 +2,10 @@
 The first thing required for running VIEW is a YML flags file. YML files are meant to contain useful combinatinos of VIEW settings. They are formatted in [YAML](https://en.wikipedia.org/wiki/YAML) and contains one flag per line as follows:
 
 ```
-batchmode: False
-view_loadExp: 3
+VIEW_batchmode: False
+LE_loadExp: 3
 # e.g. 3 for single wavelength TILL, 4 for FURA TILL, 20 for confocal ZEISS
-view_CalcMethod: 3900
+LE_CalcMethod: 3900
 ......
 ......
 ```

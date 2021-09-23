@@ -20,28 +20,22 @@ This page contains information about installing and updating VIEW. There are two
 ## Installing VIEW
 1. Open terminal or Anaconda Powershell.
 2. Activate the environment created [above](#creating-a-python-environment-and-installing-caiman), using `conda activate view`
-3. [Recommended] Take note of the latest tag of VIEW from [here](https://gitlab.inf.uni-konstanz.de/ag-galizia/view/-/tags). Install view by typing the following (replace `<tag name>` with the latest tag, e.g.: 0.8.9)
+3. [Recommended] Take note of the latest tag of VIEW from [here](https://github.com/galizia-lab/pyview/tags). Install view by typing the following (replace `<tag name>` with the latest tag, e.g.: 0.8.9)
 
-`pip install git+ssh://git@gitlab.inf.uni-konstanz.de/ag-galizia/view.git@<tag name>`
+`pip install git+https://git@github.com/galizia-lab/pyview.git@<tag name>`
 
   [advanced] You could also install the latest developmental version of VIEW which might have minor issues:
 
-`pip install git+ssh://git@gitlab.inf.uni-konstanz.de/ag-galizia/view.git@master`
-
-**NOTE**:In case you get an error like:
-
-`Command errored out with exit status 128: git clone -q 'ssh://****@gitlab.inf.uni-konstanz.de:ag-galizia/view.git' /tmp/pip-req-build-wg4mtskt Check the logs for full command output.`
-
-Your ssh-agent is not running or does not know your credentials. On Windows, repeat steps 4, 5 and 6 [on this page](Preparing-your-computer-for-communication-with-the-Gitlab-Repository-of-Uni-Konstanz). On Linux and Mac, repeat step 6 [on this page](Preparing-your-computer-for-communication-with-the-Gitlab-Repository-of-Uni-Konstanz). Now try the above commands again.
+`pip install git+https://git@github.com/galizia-lab/pyview.git@master`
 
 **You have successfully installed VIEW!**
 
 ## Updating VIEW
 1. Open terminal or Anaconda Powershell.
 2. Activate the environment created [above](#creating-a-python-environment), using `conda activate view`
-3. Take note of the latest tag of VIEW from [here](https://gitlab.inf.uni-konstanz.de/ag-galizia/view/-/tags). Install view by typing the following (replace `<tag name>` with the latest tag, e.g.: 0.8.9)
-`pip install git+ssh://git@gitlab.inf.uni-konstanz.de/ag-galizia/view.git@<tag name>`
-[advanced] current development version: `pip install git+ssh://git@gitlab.inf.uni-konstanz.de/ag-galizia/view.git@master`  
+3. Take note of the latest tag of VIEW from [here](https://github.com/galizia-lab/pyview/tags). Install view by typing the following (replace `<tag name>` with the latest tag, e.g.: 0.8.9)
+`pip install git+https://git@github.com/galizia-lab/pyview.git@<tag name>`
+[advanced] current development version: `pip install git+https://git@github.com/galizia-lab/pyview.git@master`  
 ```
 NOTE:
 ---
@@ -64,9 +58,9 @@ For VIEW version 0.8.11 and above, each version of VIEW is tied to particular ve
 1. Create a folder for organizing the source code of VIEW and projects on which it depends.
 2. Open a terminal/Powershell and navigate into the newly created folder and clone the source code of the following repositories:
 
-* VIEW: `git clone git@gitlab.inf.uni-konstanz.de:ag-galizia/view.git`
-* Tillvision: `git clone git@gitlab.inf.uni-konstanz.de:ag-galizia/tillvisionio.git`
-* ILTIS: `git clone git@gitlab.inf.uni-konstanz.de:ag-galizia/iltis.git`
+* VIEW: `git clone git@github.com/galizia-lab/pyview.git`
+* Tillvision: `git clone git@github.com:galizia-lab/tillvisionio.git`
+* ILTIS: `git clone git@github.com:galizia-lab/ILTIS.git`
 
 Each command will create a new folder called "view" or "iltis" or "tillvisionio". These folders contains the source code of different repositories.
 

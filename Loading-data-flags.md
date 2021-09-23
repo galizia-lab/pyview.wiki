@@ -1,10 +1,10 @@
 # List of Flags
 | | | | |
 | --- | --- | --- | --- |
-| [view_labelColumns](Loading-data-flags#view_labelcolumns) | [view_loadExp](Loading-data-flags#view_loadexp)| |||
+| [LE_labelColumns](Loading-data-flags#view_labelcolumns) | [LE_loadExp](Loading-data-flags#view_loadexp)| |||
 
 
-# view_labelColumns
+# LE_labelColumns
 ### What does it do?
 Specified columns of the measurement list that will be concatenated to the internal label of measurements in VIEW. For possible column names, see the entries of the column "LST Name" in the file `view/flags_and_metadata_definitions/metadata_definition.csv` of the repository
 
@@ -19,7 +19,7 @@ No.
 ### Special Notes
 The resulting label will be used as the default label when transferring data to ILTIS, for window titles for overviews created from the GUI and as movie and trace names when exported.
 
-# view_loadExp
+# LE_loadExp
 ### What does it do?
 This flags indicates the setup and recording procedure of the measurement
 

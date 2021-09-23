@@ -68,7 +68,7 @@ Note: frame time is printed by default
 ## Scale data between maximum and minimum of all data
 |![with_colorbar](uploads/9a874c064bac5c595ea423d7c6828769/with_colorbar.png)|![indiscale2](uploads/6fd40a75d4bb7af8f4d69564cb5b9a4a/indiscale2.png)|
 |----------|-------|
-|[mv_xgap](Movie-flags#mv_xgap)=30, [mv_ygap](Movie-flags#mv_ygap)=30, [mv_individualScale](Movie-flags#mv_individualscale)=0, [CTV_scalebar](Report-generation-flags#ctv_scalebar)=1, [scalemin](Report-generation-flags#scalemin)=0, [scalemax](Report-generation-flags#scalemax)=1|[mv_xgap](Movie-flags#mv_xgap)=30, [mv_ygap](Movie-flags#mv_ygap)=30, [mv_individualScale](Movie-flags#mv_individualscale)=2, [CTV_scalebar](Report-generation-flags#ctv_scalebar)=1,[scalemin](Report-generation-flags#scalemin)=0, [scalemax](Report-generation-flags#scalemax)=1|
+|[mv_xgap](Movie-flags#mv_xgap)=30, [mv_ygap](Movie-flags#mv_ygap)=30, [mv_individualScale](Movie-flags#mv_individualscale)=0, [CTV_scalebar](Report-generation-flags#ctv_scalebar)=1, [SO_MV_scalemin](Report-generation-flags#SO_MV_scalemin)=0, [SO_MV_scalemax](Report-generation-flags#SO_MV_scalemax)=1|[mv_xgap](Movie-flags#mv_xgap)=30, [mv_ygap](Movie-flags#mv_ygap)=30, [mv_individualScale](Movie-flags#mv_individualscale)=2, [CTV_scalebar](Report-generation-flags#ctv_scalebar)=1,[SO_MV_scalemin](Report-generation-flags#SO_MV_scalemin)=0, [SO_MV_scalemax](Report-generation-flags#SO_MV_scalemax)=1|
 
 ## Scale data between 20th percentile and 80th percentile of all data
 |![with_colorbar](uploads/9a874c064bac5c595ea423d7c6828769/with_colorbar.png)|![indiscale2pc20](uploads/3581f0f5ee2ee2f93200c560ff524cb0/indiscale2pc20.png)|
@@ -85,7 +85,7 @@ Note: frame time is printed by default
 ## Scale data between user-specified lower limit and data dependent upper limit
 |![with_colorbar](uploads/9a874c064bac5c595ea423d7c6828769/with_colorbar.png)|![indiscale4](uploads/b6800d8b8ab8152c5717f3f6058d7570/indiscale4.png)|
 |----------|-------|
-|[mv_xgap](Movie-flags#mv_xgap)=30, [mv_ygap](Movie-flags#mv_ygap)=30, [mv_individualScale](Movie-flags#mv_individualscale)=0, [CTV_scalebar](Report-generation-flags#ctv_scalebar)=1,[scalemin](Report-generation-flags#scalemin)=0|[mv_xgap](Movie-flags#mv_xgap)=30, [mv_ygap](Movie-flags#mv_ygap)=30, [mv_individualScale](Movie-flags#mv_individualscale)=4, [CTV_scalebar](Report-generation-flags#ctv_scalebar)=1,[scalemin](Report-generation-flags#scalemin)=-0.1|
+|[mv_xgap](Movie-flags#mv_xgap)=30, [mv_ygap](Movie-flags#mv_ygap)=30, [mv_individualScale](Movie-flags#mv_individualscale)=0, [CTV_scalebar](Report-generation-flags#ctv_scalebar)=1,[SO_MV_scalemin](Report-generation-flags#SO_MV_scalemin)=0|[mv_xgap](Movie-flags#mv_xgap)=30, [mv_ygap](Movie-flags#mv_ygap)=30, [mv_individualScale](Movie-flags#mv_individualscale)=4, [CTV_scalebar](Report-generation-flags#ctv_scalebar)=1,[SO_MV_scalemin](Report-generation-flags#SO_MV_scalemin)=-0.1|
 
 ## Others
 Lower and upper limits for data scaling can be restricted to be with an area specified by a `.area` or `.area.tif` file by setting the flag [mv_individualScale](Movie-flags#mv_individualscale) to 5 and 6. Please click on the flag name in the previous sentence for more info. 
@@ -94,10 +94,10 @@ Lower and upper limits for data scaling can be restricted to be with an area spe
 ## Apply spatial filter
 |![indiscale3factor20](uploads/e12077185f455284de655d0370cbf0ee/indiscale3factor20.png)|![spaceFilter3](uploads/2d903e6bf4702554df016684c3772613/spaceFilter3.png)|
 |----------|-------|
-|[mv_xgap](Movie-flags#mv_xgap)=30, [mv_ygap](Movie-flags#mv_ygap)=30, [mv_individualScale](Movie-flags#mv_individualscale)=3, [CTV_scalebar](Report-generation-flags#ctv_scalebar)=1, [mv_indiScale3factor](Movie-flags#mv_indiscale3factor)=0.2, [FilterSpaceFlag](Report-generation-flags#filterspaceflag)=0, [FilterSpaceSize](Report-generation-flags#filterspacesize)=3|[mv_xgap](Movie-flags#mv_xgap)=30, [mv_ygap](Movie-flags#mv_ygap)=30, [mv_individualScale](Movie-flags#mv_individualscale)=3, [CTV_scalebar](Report-generation-flags#ctv_scalebar)=1, [mv_indiScale3factor](Movie-flags#mv_indiscale3factor)=0.2, [FilterSpaceFlag](Report-generation-flags#filterspaceflag)=1, [FilterSpaceSize](Report-generation-flags#filterspacesize)=3|
+|[mv_xgap](Movie-flags#mv_xgap)=30, [mv_ygap](Movie-flags#mv_ygap)=30, [mv_individualScale](Movie-flags#mv_individualscale)=3, [CTV_scalebar](Report-generation-flags#ctv_scalebar)=1, [mv_indiScale3factor](Movie-flags#mv_indiscale3factor)=0.2, [Signal_FilterSpaceFlag](Report-generation-flags#filterspaceflag)=0, [Signal_FilterSpaceSize](Report-generation-flags#filterspacesize)=3|[mv_xgap](Movie-flags#mv_xgap)=30, [mv_ygap](Movie-flags#mv_ygap)=30, [mv_individualScale](Movie-flags#mv_individualscale)=3, [CTV_scalebar](Report-generation-flags#ctv_scalebar)=1, [mv_indiScale3factor](Movie-flags#mv_indiscale3factor)=0.2, [Signal_FilterSpaceFlag](Report-generation-flags#filterspaceflag)=1, [Signal_FilterSpaceSize](Report-generation-flags#filterspacesize)=3|
 
 ## Apply temporal filter
-A temporal filter can be applied to sig1 data before exporting movie using the flags [FilterTimeFlag](Report-generation-flags#filtertimeflag), [FilterTimeSize](Report-generation-flags#filtertimesize). Please click on the flag names in the previous sentence for more info.
+A temporal filter can be applied to sig1 data before exporting movie using the flags [Signal_FilterTimeFlag](Report-generation-flags#filtertimeflag), [Signal_FilterTimeSize](Report-generation-flags#filtertimesize). Please click on the flag names in the previous sentence for more info.
 
 # Exclusion Flags
 ## Exclude pixel from all sides of the movie frame

@@ -1,7 +1,7 @@
 Based on typical VIEW workflows, the following folder structure is recommended. This would be the structure for a project and leads to easier reproducibility and archiving:
 
 ```
-project directory (name is flexible, referred in VIEW as: MotherOfAllFolders)
+project directory (name is flexible, referred in VIEW as: STG_MotherOfAllFolders)
 │   
 |    analysis1.yml
 |    analysis2.yml

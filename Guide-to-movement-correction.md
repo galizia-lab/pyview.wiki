@@ -20,7 +20,7 @@
 [Load data](Loading-data-in-View-gui) of one or more measurements :arrow_forward: [Transfer data to ILTIS](GUI-guides#transferring-data-to-iltis) :arrow_forward: Check if movement artifacts exist within and between measurements. Additionally, try to gauge the kind of movement artifacts present, for example, translations, rotations, slow/fast movements, rigid/non-rigid movements
 
 ## Step 2: Create folder for movement correction related files
-Create a folder for storing files related to movement correction. It is recommended that this folder is within the "MotherOfAllFolders" folder. Set the flag [STG_MoveCorrPath](Paths-flags#stg_movecorrpath) in your project YAML file to indicate this folder (absolute path or path of the folder relative to "MotherOfAllFolders"). This folder will be referred to as the "MoveCorr" folder in the rest of this guide.
+Create a folder for storing files related to movement correction. It is recommended that this folder is within the "STG_MotherOfAllFolders" folder. Set the flag [STG_MoveCorrPath](Paths-flags#stg_movecorrpath) in your project YAML file to indicate this folder (absolute path or path of the folder relative to "STG_MotherOfAllFolders"). This folder will be referred to as the "MoveCorr" folder in the rest of this guide.
 
 ## Step 3: Configure background flags
 Shift correction tries to correct movements between measurements and does this using a background image created from each measurement. This background image is created in one of two ways:
@@ -86,7 +86,7 @@ This is a [tapestry](Glossary#tapestry)-style HTML, is named "shift_corr_report.
 * All columns except the last column contain images.
 * The method by which the image was calculated is indicated on the bottom to the right of the image.
 * The data from which an image was calculated is encoded in the label below the image. This label contains several tags separated by underscores.
-* All tags except the last one contain metadata about the measurement: animal, measu and any other metadata specified in the flag [view_labelColumns](Loading-data-flags#view_labelcolumns).
+* All tags except the last one contain metadata about the measurement: animal, measu and any other metadata specified in the flag [LE_labelColumns](Loading-data-flags#view_labelcolumns).
 * The last tag is either "Original" or the name of an experiment. This indicates the data from which the image was derived.
 * Note that the first column contains images from original data. Columns other than the first and last column each contain images calculated from data resulting from the application of **shift correction** as specified by an experiment.
 ### Plots
@@ -110,7 +110,7 @@ This is a [tapestry](Glossary#tapestry)-style HTML, is named "shift_move_corr_re
 * All columns except the last column contain images.
 * The method by which the image was calculated is indicated on the bottom to the right of the image.
 * The data from which an image was calculated is encoded in the label below the image. This label contains several tags separated by underscores.
-* All tags except the last one contain metadata about the measurement: animal, measu and any other metadata specified in the flag [view_labelColumns](Loading-data-flags#view_labelcolumns).
+* All tags except the last one contain metadata about the measurement: animal, measu and any other metadata specified in the flag [LE_labelColumns](Loading-data-flags#view_labelcolumns).
 * The last tag is either "Original" or the name of an experiment. This indicates the data from which the image was derived.
 * Note that the first column contains images from original data. Columns other than the first and last column each contain images calculated from data resulting from the application of **shift and movement correction** as specified by an experiment.
 * More crisp the image is, i.e., more sharp the borders between brightly lit spots and dark areas are, weaker is the movement artifact present. This should also be reflected in the plots in the last column.

@@ -130,12 +130,12 @@ Specifies the method for choosing the upper and lower limit of values of the ove
 ### What values can it take?
 
 An integer value in either `x` or `yx` format (0-6, 10-16, 20-26). Valid values for `x` are:
-- 0 or 1: lower end is set to the value of the flag "scalemin" and the upper end to the value of the flag "scalemax"
+- 0 or 1: lower end is set to the value of the flag "SO_MV_scalemin" and the upper end to the value of the flag "SO_MV_scalemax"
 - 2: lower end is set to the minimum value of the entire movie, where "minimum" is interpreted based on the the flag [SO_percentileScale](Overview-flags#so_percentilescale). Similarly, the upper end is set to the maximum value of the entire movie.
 - 3: Similar to when 2, but the minimum and maximum values are calculated using a central region of the movie defined by the flag [SO_indiScale3factor](Overview-flags#so_indiscale3factor)
-- 4: lower end is set to the flag [scalemin](Report-generation-flags#scalemin), upper end is set as when 2.
+- 4: lower end is set to the flag [SO_MV_scalemin](Report-generation-flags#SO_MV_scalemin), upper end is set as when 2.
 - 5: lower end is set to the minimum of the region defined by the mask contained in the associated ".Area" or ".area.tif" file in the folder "Coor". Similarly the upper end is set to the maximum of the region.
-- 6: lower end is set to the value of the flag [scalemin](Report-generation-flags#scalemin), the upper end is set as in when 5.
+- 6: lower end is set to the value of the flag [SO_MV_scalemin](Report-generation-flags#SO_MV_scalemin), the upper end is set as in when 5.
 
 Valid values for `y` are:
 1:scale minimum to 0 and 0 to maximum separatedly into lower and upper half range
@@ -416,7 +416,7 @@ Related flags: [SO_thresholdOn](Overview-flags#so_thresholdon), [SO_lowerThreshP
 # SO_withinArea
 
 ### What does it do?
-indicates whether colortable-based data colorization in overviews is restricted to an area indicated by the `.area/.area.tif` file for this measurement/animal
+indicates whether SO_MV_colortable-based data colorization in overviews is restricted to an area indicated by the `.area/.area.tif` file for this measurement/animal
 
 **Default value:** False
 

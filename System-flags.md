@@ -1,11 +1,11 @@
 # List of Flags
 | | | | |
 | --- | --- | --- | --- |
-| [batchmode](System-flags#batchmode)| [colortable](System-flags#colortable)|||
+| [VIEW_batchmode](System-flags#VIEW_batchmode)| [SO_MV_colortable](System-flags#SO_MV_colortable)|||
 
-# batchmode
+# VIEW_batchmode
 ### What does it do?
-This flags indicates a choice between interactive mode and batchmode. 
+This flags indicates a choice between interactive mode and VIEW_batchmode. 
 
 ### What values can it take?
 True/False. Valid values for True are: ("TRUE", "True", "true", "1") and valid values for False are: ("False", "FALSE", "false", "0").
@@ -16,7 +16,7 @@ No.
 ### Special Notes
 None
 
-# colortable
+# SO_MV_colortable
 ### What does it do?
 This flags indicates the colormap VIEW will use to colorize images or movies.
 
@@ -31,4 +31,4 @@ Please have a look at the tutorial in matplotlib to understand the difference be
 No.
 
 ### Special Notes
-When integer, the top-most and bottom-most colors in the corresponding IDL colortable are used VIEW as foreground and background colors respectively, when annotations to images and movies. When colortable is an integer, these values will override values specified by [mv_bgColor](movie-flags#mv_bgcolor) and [mv_fgColor](movie-flags#mv_fgcolor).
+When integer, the top-most and bottom-most colors in the corresponding IDL SO_MV_colortable are used VIEW as foreground and background colors respectively, when annotations to images and movies. When SO_MV_colortable is an integer, these values will override values specified by [mv_bgColor](movie-flags#mv_bgcolor) and [mv_fgColor](movie-flags#mv_fgcolor).
