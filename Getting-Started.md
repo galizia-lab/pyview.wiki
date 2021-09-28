@@ -11,7 +11,7 @@ Please consult [this](Installation-and-updating) page.
 3. [Load data](Loading-data-in-View-gui) of one or more measurements :arrow_forward: [Transfer data to ILTIS](GUI-guides#transferring-data-to-iltis) :arrow_forward: Browse data
 4. [Load data](Loading-data-in-View-gui) of one or more measurements :arrow_forward: [Transfer data to ILTIS](GUI-guides#transferring-data-to-iltis) :arrow_forward: [Save Coor/Area files](GUI-guides#save-coorarea-files) for an animal or for a measurement
 
-# Example workflows with VIEW-off
+# Example workflows with VIEW-scripting
 **NOTE**: All these workflows require raw datasets to be organized in the recommended folder structure([guide](Data-organization-and-preparation#preparing-folder-structure-and-organizing-data)), measurement lists be created for each dataset ([guide](Creating-measurement-lists)) and a YML file created for the project ([guide](Data-organization-and-preparation#creating-yml-files))
 
 1. **Analysis pipelines:** Apply multiple combinations of movement correction and component segmentation algorithms ([guide](Analysis-pipelines-HOWTO)) and compare their results using the reports generated ([guide](Analysis-pipelines-reports)). Once the pipeline to use has been decided, copy spatial footprints and temporal traces of components back into project directory ([guide](Analysis-pipelines-finalization)) and optionally name the components ([guide](Analysis-pipelines-component-renaming)).
