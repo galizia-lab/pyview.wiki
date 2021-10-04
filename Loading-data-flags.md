@@ -1,7 +1,7 @@
 # List of Flags
 | | | | |
 | --- | --- | --- | --- |
-| [LE_labelColumns](Loading-data-flags#view_labelcolumns) | [LE_loadExp](Loading-data-flags#view_loadexp)| |||
+| [LE_labelColumns](Loading-data-flags#le_labelcolumns) | [LE_loadExp](Loading-data-flags#le_loadexp)| |||
 
 
 # LE_labelColumns
