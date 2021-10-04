@@ -1,8 +1,8 @@
 # Step 1
-Decide a value of LE_loadExp to use. See [here](Loading-data-flags#view_loadexp) for existing values.
+Decide a value of LE_loadExp to use. See [here](Loading-data-flags#le_loadexp) for existing values.
 
 # Step 2
-- Add this value and a short description to the documentation of the flag [here](Loading-data-flags#view_loadexp).
+- Add this value and a short description to the documentation of the flag [here](Loading-data-flags#le_loadexp).
 - Also add the same to the column "Selectable Options" for the flag "LE_loadExp" in the file "view/flags_and_metadata_definitions/view_flags_definition.csv"
 
 # Step 3
