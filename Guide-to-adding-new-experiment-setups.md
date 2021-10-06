@@ -1,8 +1,8 @@
 # Step 1: Preparation
 1. Decide a value of LE_loadExp to use. See [here](Loading-data-flags#le_loadexp) for existing values.
 2. Add this value and a short description to the documentation of the flag [here](Loading-data-flags#le_loadexp).
-3. Also add the same to the column "Selectable Options" for the flag "LE_loadExp" in the file "view/flags_and_metadata_definitions/view_flags_definition.csv"
-4. Also add this entry to the setup definitions file "view/flags_and_metadata_definitions/setup_definitions.csv". Note that this file is used only by the direct load module of VIEW-GUI.
+3. Also add the same to the column "Selectable Options" for the flag "LE_loadExp" in the file "view/flags_and_metadata_definitions/view_flags_definition.csv" (If you used MS-Excel/Libreoffice to edit the CSV file, please open the file after saving in a text editor and make sure the format is COMMA-separated. Sometimes, MS-Excel/Libreoffice saves data in TAB or SEMICOLON separated)
+4. Also add this entry to the setup definitions file "view/flags_and_metadata_definitions/setup_definitions.csv". Note that this file is used only by the direct load module of VIEW-GUI. (If you used MS-Excel/Libreoffice to edit the CSV file, please open the file after saving in a text editor and make sure the format is COMMA-separated. Sometimes, MS-Excel/Libreoffice saves data in TAB or SEMICOLON separated)
 
 # Step 2: Create new class for data (skip if an existing class works)
 In the file "view/python_core/p1_class/\_\_init\_\_.py", create a new P1-class for your experimental setup. Depending on the format in which your data is stored, you have to subclass particular classes and override (re-implement) particular methods
