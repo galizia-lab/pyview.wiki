@@ -37,3 +37,7 @@ python <full path of the script>
 
 ### Step 6:
 One or more CSV files will be created in your output folder according to [this](Output-structure) folder structure. Have a look!
+
+Some useful info about CSV files:
+1. All columns to the right of the column with header "PlaceHolder" are traces values, one frame per column
+2. All columns to the left of the column with header "PlaceHolder" are metadata values. Please see [this file](https://github.com/galizia-lab/pyview/blob/master/view/flags_and_metadata_definitions/glodatamix_columns_doc.csv) for the description of metadata.
