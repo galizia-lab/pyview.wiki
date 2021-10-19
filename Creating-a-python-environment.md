@@ -1,6 +1,6 @@
 ## Creating a Python environment
 ### Step 1: Download the environment file for conda 
-Download the file `conda_env.yml` from [here](https://github.com/galizia-lab/pyview/blob/master/conda_env.yml)
+Download the file `conda_env.yml` from [here](https://github.com/galizia-lab/pyview/blob/master/conda_env.yml) (right click on the the link and choose "Save link as")
 
 **NOTE**: If you have previously created an environment for VIEW, please delete the environment (`conda remove --name <environment_name> --all`).
 
