@@ -28,7 +28,7 @@ In the file "view/python_core/measurement_list/importers.py", create a new class
    3. `get_animal_tag_raw_data_mapping`: See documentation string of this method in `BaseImporter`.
    4. `get_path_relative_to_data_dir`: See documentation string of this method in `BaseImporter`.
 
-# [Optional] Step 5: Create a new class for the "Direct Load" module of the GUI for your new setup
+# [Optional] Step 3a: Create a new class for the "Direct Load" module of the GUI for your new setup
 In the file "view/gui/direct_load.py", create a new "Interface" class for your setup.
 - We already have some class for different setups (`VIEWTIFFLoaderInterface`, `TillSingleLoaderInterface`, `TillDualLoaderInterface`, `ZeissSingleLoaderInterface`, `OmeFuraTiffInterface`)
 - You need to create a subclass of `BaseLoaderInterface` and override/re-implement the following methods:
