@@ -4,8 +4,8 @@
 |[LE_BleachCorrMethod](Artifact-Correction-Flags#le_bleachcorrmethod)|[LE_BleachCutBorder](Artifact-Correction-Flags#le_bleachcutborder)|[LE_BleachExcludeArea](Artifact-Correction-Flags#le_bleachexcludearea)|[LE_BleachExcludeStimulus](Artifact-Correction-Flags#le_bleachexcludestimulus)|
 |[LE_BleachStartFrame](Artifact-Correction-Flags#le_bleachstartframe)|[LELog_ExcludeSeconds](Artifact-Correction-Flags#le_logexcludeseconds)|[LELog_InitialFactor](Artifact-Correction-Flags#le_loginitialfactor)||
 |[LE_ScatteredLightFactor](Artifact-Correction-Flags#le_scatteredlightfactor)|[LE_ScatteredLightRadius](Artifact-Correction-Flags#le_scatteredlightradius)|||
-|[Data_Median_Filter](Artifact-Correction-Flags#csm_median)|[Data_Median_Filter_space](Artifact-Correction-Flags#csm_median_space)|[Data_Median_Filter_time](Artifact-Correction-Flags#csm_median_time)||
-|[Data_Mean_Filter](Artifact-Correction-Flags#csm_mean)|[Data_Mean_Filter_space](Artifact-Correction-Flags#csm_mean_space)|[Data_Mean_Filter_time](Artifact-Correction-Flags#csm_mean_time)||
+|[Data_Median_Filter](Artifact-Correction-Flags#data_median_filter)|[Data_Median_Filter_space](Artifact-Correction-Flags#data_median_filter_space)|[Data_Median_Filter_time](Artifact-Correction-Flags#data_median_filter_time)||
+|[Data_Mean_Filter](Artifact-Correction-Flags#data_mean_filter)|[Data_Mean_Filter_space](Artifact-Correction-Flags#data_mean_filter_space)|[Data_Mean_Filter_time](Artifact-Correction-Flags#data_mean_filter_time)|[Data_ReplaceInitFrames](Artifact-Correction-Flags#data_replaceinitframes)|
 
 # LE_BleachCorrMethod
 ### What does it do?
@@ -240,6 +240,21 @@ This flag indicates the  width of the MEAN filter used for filtering values over
 
 ### What values can it take?
 Integers
+
+### Are values expected to be in specific units?
+yes, in number of frames
+
+### Special Notes
+None
+
+# Data_ReplaceInitFrames
+### What does it do?
+When it is 2, the first two frames are replaced by the third right after reading data from file
+
+**Default value:** 0 (no effect)
+
+### What values can it take?
+Non negative Integers
 
 ### Are values expected to be in specific units?
 yes, in number of frames
