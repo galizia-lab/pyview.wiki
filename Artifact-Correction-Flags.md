@@ -17,9 +17,9 @@ This flag indicates the method for correcting bleaching artifacts.
 String values, Possible values:
 
  - None: bleaching artifacts are not corrected
- - log_uniform: fluorescence relative to background is assumed to follow the same exponential function for all pixels (all pixels of the image, or of the area given in an area file, depends on Flag LE_BleachExcludeArea).
- - log_pixelwise_1cpu: fluorescence relative to background is assumed to follow different exponential functions for different pixels. Correction is done using only on CPU core
- - log_lixelwise_parallel: the same as `log_pixelwise_1cpu`, except correction is done in parallel using all CPU cores
+ - log_uniform: fluorescence relative to background is assumed to follow the same exponential function for all pixels (all pixels of the image, or of the area given in an area file, depends on Flag [LE_BleachExcludeArea](Artifact-Correction-Flags#le_bleachexcludearea)).
+ - log_pixelwise_1cpu: fluorescence relative to background is assumed to follow different exponential functions for different pixels. Correction is done using only one CPU core
+ - log_pixelwise_parallel: the same as `log_pixelwise_1cpu`, except correction is done in parallel using all CPU cores (currently fails with an error on Windows, works on Linux/Mac)
 
 ### Are values expected to be in specific units?
 No
