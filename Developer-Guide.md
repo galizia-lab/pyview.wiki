@@ -8,3 +8,4 @@ This page contains some resources for developers trying to extend VIEW or incorp
 5. [How to load data in VIEW and calculate signals](How-to-load-data-in-VIEW-and-calculate-signals)
 5. [How to add modules for segmentation to VIEW](How-to-add-modules-for-segmentation-to-VIEW)
 6. [How to add modules for movement correction to VIEW](How-to-add-modules-for-movement-correction-to-VIEW)
+7. [How to run unit tests on VIEW](Unit-Testing)
