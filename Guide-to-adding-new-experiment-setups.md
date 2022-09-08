@@ -8,7 +8,7 @@
 In the file "view/python_core/p1_class/\_\_init\_\_.py", create a new P1-class for your experimental setup. Depending on the format in which your data is stored, you have to subclass particular classes and override (re-implement) particular methods
 ## Single Wavelength data: 
    1. Subclass "P1SingleWavelengthAbstract"
-   2. Override the methods "get_extensions" and "read_data", for example, as  in the classes P1SingleWavelengthTIF and P1SingleWavelengthTIF.
+   2. Override the methods "get_extensions" and "read_data", for example, as  in the classes P1SingleWavelengthTIF.
    3. Optionally, override the method "get_p1_metadata_from_filenames", for example, as in the class P1SingleWavelengthLSM
 ## Dual Wavelength data in two separate files:
    1. Subclass "P1DualWavelengthTIFTwoFiles"
