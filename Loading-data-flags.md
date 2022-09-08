@@ -34,6 +34,7 @@ Integer indicating the setup used for acquiring data. Valid values are:
 - 4: TILL photonics dual wavelength (FURA)
 - 20: ZEISS multiphoton data
 - 21: Leica LIF files
+- 32: Generic single wavelength TIF (YX formatted data, single file for each frame, sequential naming)
 - 33: Generic single wavelength TIF (TYX formatted data)
 - 34: Dual wavelength TIF in two separate files (TYX formatted data)
 - 35: Dual wavelength TIF in two separate files (TWYX formatted data; W=wavelength)
