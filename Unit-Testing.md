@@ -1,7 +1,7 @@
 # Summary:
 
-1. Create test environment
-2. Download and initialise test data
+1. [Create test environment](Create-test-environment)
+2. [Download and initialise test data](Download-and-initialize-test-data)
 3. Download source code: git clone …….
 4. Open a terminal or Windows Powershell
 5. Activate test environment: conda activate <environment_name>
