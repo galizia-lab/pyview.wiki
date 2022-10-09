@@ -1,11 +1,8 @@
-# Summary:
-
-1. [Create test environment](Create-test-environment)
-2. [Download and initialise test data](Download-and-initialize-test-data)
-3. Download source code: git clone …….
-4. Open a terminal or Windows Powershell
-5. Activate test environment: conda activate <environment_name>
-6. Change directory to the root of the source code directory: cd pyview
+1. Create a development environment and install PyView for development as described [here](Installation-and-updating#step-2-creating-a-python-environment)
+2. [Download and register test data](Download-and-register-test-data)
+4. Open a terminal or Windows Powershell (might be open from before)
+5. Activate test environment: `conda activate view_dev`
+6. Change directory to the root of the source code directory: `cd pyview`
 7. Run individual tests or all tests as below:
    
    1. **All tests**: `nosetests -v`
