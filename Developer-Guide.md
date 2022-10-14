@@ -1,4 +1,4 @@
-This page contains some resources for developers trying to extend VIEW or incorporate it into another framework
+This page contains some resources for developers trying to extend PyView or incorporate it into another framework
 
 1. [How to add new flags](Guide-to-adding-new-flags)
 2. [How to access flags](Guide-to-accessing-flags)
@@ -6,6 +6,6 @@ This page contains some resources for developers trying to extend VIEW or incorp
 3. [How to add new signal calculation methods](Guide-to-adding-new-signal-calculation-methods)
 4. [How to add a filter to raw data pre-processing](Guide-to-adding-a-filter-to-raw-data-pre-processing)
 5. [How to load data in VIEW and calculate signals](How-to-load-data-in-VIEW-and-calculate-signals)
-5. [How to add modules for segmentation to VIEW](How-to-add-modules-for-segmentation-to-VIEW)
+5. [How to add modules for segmentation to PyView](How-to-add-modules-for-segmentation-to-VIEW)
 6. [How to add modules for movement correction to VIEW](How-to-add-modules-for-movement-correction-to-VIEW)
-7. [How to run unit tests on VIEW](Unit-Testing)
+7. [How to run unit tests on PyView](Unit-Testing)
