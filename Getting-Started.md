@@ -1,17 +1,17 @@
 # Installation and Updating
 Please consult [this](Installation-and-updating) page.
 
-# Starting VIEW-gui
+# Starting PyView-gui
 1. Open a terminal/Powershell and activate the environment created for VIEW). For example `conda activate view`
-2. Try launching VIEW with the command "view".
+2. Try launching PyView with the command "view".
 
-# Example workflows with VIEW-gui
+# Example workflows with PyView-gui
 1. [Load data](Loading-data-in-View-gui) of one or more measurements :arrow_forward: [Select data](GUI-guides#selecting-data) :arrow_forward: [Generate Overview](GUI-guides#generating-an-overview)
 2. [Load data](Loading-data-in-View-gui) of one or more measurements :arrow_forward: [Select data](GUI-guides#selecting-data) :arrow_forward: [Generate Movie](GUI-guides#generating-a-movie)
 3. [Load data](Loading-data-in-View-gui) of one or more measurements :arrow_forward: [Transfer data to ILTIS](GUI-guides#transferring-data-to-iltis) :arrow_forward: Browse data
 4. [Load data](Loading-data-in-View-gui) of one or more measurements :arrow_forward: [Transfer data to ILTIS](GUI-guides#transferring-data-to-iltis) :arrow_forward: [Save Coor/Area files](GUI-guides#save-coorarea-files) for an animal or for a measurement
 
-# Example workflows with VIEW-scripting
+# Example workflows with PyView-scripting
 **NOTE**: All these workflows require raw datasets to be organized in the recommended folder structure([guide](Data-organization-and-preparation#preparing-folder-structure-and-organizing-data)), measurement lists be created for each dataset ([guide](Creating-measurement-lists)) and a YML file created for the project ([guide](Data-organization-and-preparation#creating-yml-files))
 
 1. **Tapestries:** Create and arrange summary images for one or more animals in a grid ([guide](Guide-to-creating-tapestries)) for visual comparison ([FAQs](FAQs-about-viewing-tapestries)).
@@ -21,7 +21,7 @@ Please consult [this](Installation-and-updating) page.
 
 
 # User Manual
-[Here](User-manual) is a collection of pages and resources about using VIEW.
+[Here](User-manual) is a collection of pages and resources about using PyView.
 
 
 
