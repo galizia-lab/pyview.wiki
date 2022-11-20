@@ -2,7 +2,7 @@
 Please consult [this](Installation-and-updating) page.
 
 # Starting PyView-gui
-1. Open a terminal/Powershell and activate the environment created for VIEW). For example `conda activate view`
+1. Open a terminal/Powershell and activate the environment created for VIEW). For example `conda activate view_py310`
 2. Try launching PyView with the command "view".
 
 # Example workflows with PyView-gui
