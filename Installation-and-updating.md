@@ -18,7 +18,7 @@ This page contains information about installing and updating VIEW. There are two
 
 ## Installing VIEW
 1. Open terminal or Anaconda Powershell.
-2. Activate the environment created [above](#creating-a-python-environment-and-installing-caiman), using `conda activate view`
+2. Activate the environment created [above](#creating-a-python-environment-and-installing-caiman), using `conda activate view_py310`
 3. [Recommended] Take note of the latest tag of VIEW from [here](https://github.com/galizia-lab/pyview/tags). 
 4. Install view by typing the following (replace `<tag name>` with the latest tag, e.g.: 0.8.9)
 
@@ -32,7 +32,7 @@ This page contains information about installing and updating VIEW. There are two
 
 ## Updating VIEW
 1. Open terminal or Anaconda Powershell.
-2. Activate the environment created [above](#creating-a-python-environment), using `conda activate view`
+2. Activate the environment created [above](#creating-a-python-environment), using `conda activate view_py310`
 3. Take note of the latest tag of VIEW from [here](https://github.com/galizia-lab/pyview/tags). Install view by typing the following (replace `<tag name>` with the latest tag, e.g.: 0.8.9)
 `pip install git+https://git@github.com/galizia-lab/pyview.git@<tag name>`
 [advanced] current development version: `pip install git+https://git@github.com/galizia-lab/pyview.git@master`  
@@ -64,7 +64,7 @@ For VIEW version 0.8.11 and above, each version of VIEW is tied to particular ve
 Each command will create a new folder called "view" or "iltis" or "tillvisionio". These folders contains the source code of different repositories.
 
 ## Step 2: Creating a python environment
-Follow instructions [here](Creating-a-python-environment), but instead using the conda file "conda_env_development.yml"
+Follow instructions [here](Creating-a-python-environment), but instead using the conda file "conda_env_development_py310.yml"
 
 ### Step 3: Installing view
 1. Open a terminal/Powershell.
