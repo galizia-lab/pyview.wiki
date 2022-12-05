@@ -9,6 +9,7 @@ Please consult [this](Installation-and-updating) page.
 We have published a collection of example datasets for PyView, which can be downloaded by following steps 1 and 2 from [here](https://github.com/galizia-lab/pyview/wiki/Download-and-register-test-data). This contains datasets from many different experimental setups and contains data in many formats, as has been detailed in the file "pyview_test_data/Readme.md" (or better, view it [here](https://gin.g-node.org/doi/pyview_test_data) as a well-formatted markdown version). Each dataset also contains YML and list files needed to load associated raw data. Try the following GUI/scripting workflows with them! 
 
 # Example workflows with PyView-gui
+(click on links to find guides for corresponding steps)
 1. [Load data](Loading-data-in-View-gui) of one or more measurements :arrow_forward: [Select data](GUI-guides#selecting-data) :arrow_forward: [Generate Overview](GUI-guides#generating-an-overview)
 2. [Load data](Loading-data-in-View-gui) of one or more measurements :arrow_forward: [Select data](GUI-guides#selecting-data) :arrow_forward: [Generate Movie](GUI-guides#generating-a-movie)
 3. [Load data](Loading-data-in-View-gui) of one or more measurements :arrow_forward: [Transfer data to ILTIS](GUI-guides#transferring-data-to-iltis) :arrow_forward: Browse data
