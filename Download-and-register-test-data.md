@@ -1,4 +1,4 @@
-1. **Download data as ZIP (~3GB):** Download a ZIP file containing PyView test data from https://doi.org/10.12751/g-node.4c44i5 by clicking on the green button that says "Download Archive"
+1. **Download data as ZIP (~3GB):** Download a ZIP file containing PyView example/test data from https://doi.org/10.12751/g-node.4c44i5 by clicking on the green button that says "Download Archive"
 2. **Extract data from ZIP file:** Extract zip file into a drive/folder with sufficient free space.
 3. **Open a terminal/Powershell**
 5. **Activate the conda python environment that was created for development:** `conda activate view_dev_py310`
