@@ -1,3 +1,4 @@
+Data can be loaded into PyView either directly or using a list file as described below:
 ## Direct Load (no pre-requirements)
 ### Step 1
 Choose your setup from the dropdown menu in the box "Choose your setup"
