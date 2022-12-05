@@ -6,14 +6,14 @@ Please consult [this](Installation-and-updating) page.
 2. Try launching PyView with the command "view".
 
 # Exploring PyView using Example datasets
-We have published a collection of example datasets for PyView, which can be downloaded by following steps 1 and 2 from [here](https://github.com/galizia-lab/pyview/wiki/Download-and-register-test-data). This contains datasets from many different experimental setups and contains data in many formats, as has been detailed in the file "pyview_test_data/Readme.md" (or better, view it [here](https://gin.g-node.org/doi/pyview_test_data) as a well-formatted markdown version). Each dataset also contains YML and list files needed to load associated raw data. Try the following GUI/scripting workflows with them! 
+We have published a collection of example datasets for PyView, which can be downloaded by following steps 1 and 2 from [here](Download-and-register-test-data). This contains datasets from many different experimental setups and contains data in many formats, as has been detailed in the file "pyview_test_data/Readme.md" (or better, view it [here](https://gin.g-node.org/doi/pyview_test_data) as a well-formatted markdown version). Each dataset also contains YML and list files needed to load associated raw data. Try the following GUI/scripting workflows with them! 
 
 # Example workflows with PyView-gui
 (click on links to find guides for corresponding steps)
-1. [Load data](Loading-data-in-View-gui) of one or more measurements :arrow_forward: [Select data](GUI-guides#selecting-data) :arrow_forward: [Generate Overview](GUI-guides#generating-an-overview)
-2. [Load data](Loading-data-in-View-gui) of one or more measurements :arrow_forward: [Select data](GUI-guides#selecting-data) :arrow_forward: [Generate Movie](GUI-guides#generating-a-movie)
-3. [Load data](Loading-data-in-View-gui) of one or more measurements :arrow_forward: [Transfer data to ILTIS](GUI-guides#transferring-data-to-iltis) :arrow_forward: Browse data
-4. [Load data](Loading-data-in-View-gui) of one or more measurements :arrow_forward: [Transfer data to ILTIS](GUI-guides#transferring-data-to-iltis) :arrow_forward: [Save Coor/Area files](GUI-guides#save-coorarea-files) for an animal or for a measurement
+1. [Load data](Loading-data-in-PyView-GUI) of one or more measurements :arrow_forward: [Select data](GUI-guides#selecting-data) :arrow_forward: [Generate Overview](GUI-guides#generating-an-overview)
+2. [Load data](Loading-data-in-PyView-GUI) of one or more measurements :arrow_forward: [Select data](GUI-guides#selecting-data) :arrow_forward: [Generate Movie](GUI-guides#generating-a-movie)
+3. [Load data](Loading-data-in-PyView-GUI) of one or more measurements :arrow_forward: [Transfer data to ILTIS](GUI-guides#transferring-data-to-iltis) :arrow_forward: Browse data
+4. [Load data](Loading-data-in-PyView-GUI) of one or more measurements :arrow_forward: [Transfer data to ILTIS](GUI-guides#transferring-data-to-iltis) :arrow_forward: [Save Coor/Area files](GUI-guides#save-coorarea-files) for an animal or for a measurement
 
 # Example workflows with PyView-scripting
 **NOTE**: All these workflows require raw datasets to be organized in the recommended folder structure([guide](Data-organization-and-preparation#preparing-folder-structure-and-organizing-data)), measurement lists be created for each dataset ([guide](Creating-measurement-lists)) and a YML file created for the project ([guide](Data-organization-and-preparation#creating-yml-files))
