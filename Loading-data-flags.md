@@ -36,8 +36,8 @@ Integer indicating the setup used for acquiring data. Valid values are:
 - 21: Leica LIF files
 - 32: Generic single wavelength TIF (YX formatted data, single file for each frame, sequential naming)
 - 33: Generic single wavelength TIF (TYX formatted data)
-- 34: Dual wavelength TIF in two separate files (TYX formatted data)
-- 35: Dual wavelength TIF in two separate files (TWYX formatted data; W=wavelength)
+- 34: Dual wavelength TIF in two separate files (one file per wavelength with TYX formatted data)
+- 35: Dual wavelength TIF in a single file (TWYX formatted data; W=wavelength)
 - 665: generate test data(1)
 - 666: generate test data(2)
 - 667: generate test data(3)
