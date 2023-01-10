@@ -64,7 +64,7 @@ For VIEW version 0.8.11 and above, each version of VIEW is tied to particular ve
 Each command will create a new folder called "view" or "iltis" or "tillvisionio". These folders contains the source code of different repositories.
 
 ## Step 2: Creating a python environment
-Follow instructions [here](Creating-a-python-environment), but instead using the conda file "conda_env_development_py310.yml"
+Follow instructions [here](Creating-a-python-environment), but instead using the conda file "conda_py310_dev_***.yml"
 
 ### Step 3: Installing view
 1. Open a terminal/Powershell.
