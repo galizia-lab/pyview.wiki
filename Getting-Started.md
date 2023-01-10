@@ -6,7 +6,7 @@
 - Install PyView using `pip install git+https://git@github.com/galizia-lab/pyview.git@<tag name>`
 
 ## Detailed guide
-Please consult [this page](Installation-and-updating) on our wiki for a more detailed guide on installation and updating.
+Please consult [this page](Installation-and-updating) on our wiki for detailed guides on installation and updating as normal users and as developers.
 
 # Starting PyView-gui
 1. Open a terminal/Powershell and activate the environment created for VIEW). For example `conda activate view_py310`
