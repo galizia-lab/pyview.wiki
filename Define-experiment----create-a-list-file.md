@@ -18,3 +18,8 @@ measurement. Columns include a label for the animal, cycle (this is ms for each 
 The file `view/flags_and_metadata_definitions/metadata_definition.csv` in the repository contains all possible column names that are used in
 VIEW. This includes information about more complex stimulus timing settings, treatments with pharmacological substances, absolute time of
 measurement, time of measurement relative to beginning of the experiment, size of pixels, age or sex of the animal, and many more.
+
+
+|Previous page| Contents|Next page|
+|:------------|---------|---------:|
+|[Hands-on Tutorial with synthetic data](Hands-on-Tutorial-with-synthetic-data)|[Contents](Tutorial/Contents)|[Introduction](Introduction)|
