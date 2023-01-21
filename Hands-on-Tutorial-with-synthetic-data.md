@@ -1,0 +1,7 @@
+View contains an option to create synthetic data, which mimics real data (including bleaching, broken pixels on the CCD chip, axial movement,
+lateral movement...). You can use that dataset to test and practice many of the flags, settings, and options in VIEW. We will guide you through the process. Please take 10-30 minutes for this process, afterwards using VIEW with your own data will be much easier.
+You can find all the example files in the folder `synthetic_data` in the repository. Please copy that folder into your own DATA folder before using it. It contains a suitable list file and a corresponding .yml file, allowing you to start right away.
+
+|Previous page| Contents|Next page|
+|:------------|---------|---------:|
+|[Philosophy of the program](Philosophy-of-the-program)|[Contents](Tutorial/Contents)|[Introduction](Introduction)|
