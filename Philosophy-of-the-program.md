@@ -54,4 +54,4 @@ same settings. Off-line movie creation is feasible even with a slow computer –
 
 |Previous page| Contents|Next page|
 |:------------|---------|---------:|
-|[Introduction](Introduction)|[Contents](Tutorial#contents)|Hands-on tutorial|
+|[Introduction](Introduction)|[Contents](Tutorial#contents)|[Hands-on tutorial with synthetic data](Hands-on-Tutorial-with-synthetic-data)|
