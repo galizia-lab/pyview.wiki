@@ -5,3 +5,8 @@ expressed in flags, and there are so many of them, that keeping track is difficu
 
 This tutorial is hands-on: after a short introduction about the philosophy of the program, you will be guided through a synthetic data set,
 and learn about the possibilities of VIEW.
+
+
+|Previous page| Contents|Next page|
+|:------------|---------|---------:|
+|[Welcome](Tutorial)|[Contents](Contents)||
