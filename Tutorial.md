@@ -4,7 +4,7 @@ This tutorial provides a quick introduction to the philosophy and concepts under
 
 |Previous page| Contents|Next page|
 |:------------|---------|---------:|
-||[Contents](Contents)|[Introduction](Introduction)|
+||[Contents](#contents)|[Introduction](Introduction)|
 
 # Contents
 [Introduction](Introduction)
