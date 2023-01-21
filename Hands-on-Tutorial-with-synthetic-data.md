@@ -4,4 +4,4 @@ You can find all the example files in the folder `synthetic_data` in the reposit
 
 |Previous page| Contents|Next page|
 |:------------|---------|---------:|
-|[Philosophy of the program](Philosophy-of-the-program)|[Contents](Tutorial/Contents)|[Introduction](Introduction)|
+|[Philosophy of the program](Philosophy-of-the-program)|[Contents](Tutorial/Contents)|[Define experiment -> create a list file](Define-experiment----create-a-list-file)|
