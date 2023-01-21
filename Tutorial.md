@@ -5,3 +5,7 @@ This tutorial provides a quick introduction to the philosophy and concepts under
 |Previous page| Contents|Next page|
 |:------------|---------|---------:|
 ||[Contents](Contents)|[Introduction](Introduction)|
+
+# Contents
+[Introduction](Introduction)
+[Philosophy of the program](Philosophy-of-the-program)
