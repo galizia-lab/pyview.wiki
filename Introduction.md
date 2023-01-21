@@ -9,4 +9,4 @@ and learn about the possibilities of VIEW.
 
 |Previous page| Contents|Next page|
 |:------------|---------|---------:|
-|[Welcome](Tutorial)|[Contents](Contents)||
+|[Welcome](Tutorial)|[Contents](Contents)|[Philosophy of the program](Philosophy-of-the-program)|
