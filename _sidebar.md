@@ -2,6 +2,8 @@
 
 [Getting Started](Getting-Started)
 
+[Tutorial](Tutorial)
+
 [Flags usage](Flags-usage)
 
 [GUI guides](GUI-guides)
