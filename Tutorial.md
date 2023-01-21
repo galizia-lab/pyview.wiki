@@ -8,4 +8,7 @@ This tutorial provides a quick introduction to the philosophy and concepts under
 
 # Contents
 [Introduction](Introduction)
+
 [Philosophy of the program](Philosophy-of-the-program)
+
+[Hands-on Tutorial with synthetic data](Hands-on-Tutorial-with-synthetic-data)
