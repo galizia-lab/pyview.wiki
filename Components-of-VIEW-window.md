@@ -24,4 +24,4 @@ measurements can be deleted.
 
 |Previous page| Contents|Next page|
 |:------------|---------|---------:|
-|[Run VIEW -> load data using YML file](https://github.com/galizia-lab/pyview/wiki/Run-VIEW:-load-data-using-YML-file)|[Contents](#contents)|[Introduction](Introduction)|
+|[Run VIEW -> load data using YML file](https://github.com/galizia-lab/pyview/wiki/Run-VIEW:-load-data-using-YML-file)|[Contents](#contents)|[Transfer Data to ILTIS](Transfer-Data-to-ILTIS)|
