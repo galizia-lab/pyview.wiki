@@ -38,4 +38,4 @@ file). In the tapestry the increasing responses with increasing concentrations a
 
 |Previous page| Contents|Next page|
 |:------------|---------|---------:|
-|[Batch analysis: movies](https://github.com/galizia-lab/pyview/wiki/Batch-analysis:-movies)|[Contents](#contents)|[Introduction](Introduction)|
+|[Batch analysis: movies](https://github.com/galizia-lab/pyview/wiki/Batch-analysis:-movies)|[Contents](#contents)|[Batch analysis: traces](https://github.com/galizia-lab/pyview/wiki/Batch-analysis:-traces)|
