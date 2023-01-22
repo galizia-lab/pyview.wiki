@@ -13,3 +13,4 @@ This tutorial provides a quick introduction to the philosophy and concepts under
 
 - [Hands-on Tutorial with synthetic data](Hands-on-Tutorial-with-synthetic-data)
    - [Define experiment -> create a list file](https://github.com/galizia-lab/pyview/wiki/Define-experiment-:-----create-a-list-file)
+   - [Define experimental settings -> create a .yml file](https://github.com/galizia-lab/pyview/wiki/Define-experimental-settings:-create-a-.yml-file)
