@@ -22,4 +22,4 @@ measurement, time of measurement relative to beginning of the experiment, size o
 
 |Previous page| Contents|Next page|
 |:------------|---------|---------:|
-|[Hands-on Tutorial with synthetic data](Hands-on-Tutorial-with-synthetic-data)|[Contents](Tutorial/Contents)|[Introduction](Introduction)|
+|[Hands-on Tutorial with synthetic data](Hands-on-Tutorial-with-synthetic-data)|[Contents](Tutorial/Contents)|[Define experimental settings -> create a .yml file](https://github.com/galizia-lab/pyview/wiki/Define-experimental-settings:-create-a-.yml-file)|
