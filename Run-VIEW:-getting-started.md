@@ -5,7 +5,8 @@ Here we assume that:
 - You have started VIEW within its python environment ([quick guide](Getting-Started#starting-pyview-gui))
 
 You will see this (details and graphical look depend on your operating system):
-![image10](https://user-images.githubusercontent.com/5683202/213938445-c593c184-8349-4cb6-8b9f-9b0132fa0f6a.png)
+<img width="800" alt="Screenshot 2023-01-15 at 13 16 17" src="https://user-images.githubusercontent.com/5683202/213939346-2c590a58-515e-4a19-8c7d-edb0617847f7.png">
 |Previous page| Contents|Next page|
 |:------------|---------|---------:|
 |[Define experimental settings -> create a .yml file](https://github.com/galizia-lab/pyview/wiki/Define-experimental-settings:-create-a-.yml-file)|[Contents](Tutorial#contents)|[Philosophy of the program](Philosophy-of-the-program)|
+
