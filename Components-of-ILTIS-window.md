@@ -18,4 +18,4 @@ tutorial, select measurement 7), and in the “ROI label” panel select all ROI
 
 |Previous page| Contents|Next page|
 |:------------|---------|---------:|
-|[Transfer Data to ILTIS](Transfer-Data-to-ILTIS)|[Contents](#contents)|[Introduction](Introduction)|
+|[Transfer Data to ILTIS](Transfer-Data-to-ILTIS)|[Contents](#contents)|[ILTIS: ROIs and traces](https://github.com/galizia-lab/pyview/wiki/ILTIS:-ROIs-and-traces)|
