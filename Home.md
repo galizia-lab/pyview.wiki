@@ -21,6 +21,7 @@ PyView is based on a previous version (VIEW) written in IDL, mostly by Giovanni 
 
 # Contents
 - [Getting Started (Installation and basic usage)](Getting-Started)
+- [Tutorial](Tutorial)
 - [User Manual](User-Manual)
 - [FAQ](FAQ)
 
