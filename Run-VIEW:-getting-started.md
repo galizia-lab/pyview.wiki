@@ -8,5 +8,5 @@ You will see this (details and graphical look depend on your operating system):
 <img width="800" alt="Screenshot 2023-01-15 at 13 16 17" src="https://user-images.githubusercontent.com/5683202/213939346-2c590a58-515e-4a19-8c7d-edb0617847f7.png">
 |Previous page| Contents|Next page|
 |:------------|---------|---------:|
-|[Define experimental settings -> create a .yml file](https://github.com/galizia-lab/pyview/wiki/Define-experimental-settings:-create-a-.yml-file)|[Contents](Tutorial#contents)|[Philosophy of the program](Philosophy-of-the-program)|
+|[Define experimental settings -> create a .yml file](https://github.com/galizia-lab/pyview/wiki/Define-experimental-settings:-create-a-.yml-file)|[Contents](Tutorial#contents)|[Run VIEW -> load data using YML file](https://github.com/galizia-lab/pyview/wiki/Run-VIEW:-load-data-using-YML-file)|
 
