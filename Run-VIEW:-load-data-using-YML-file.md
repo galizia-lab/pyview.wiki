@@ -17,4 +17,4 @@ A window opens, and you can select to load one or several single measurements fr
 
 |Previous page| Contents|Next page|
 |:------------|---------|---------:|
-|[Run VIEW -> getting started](https://github.com/galizia-lab/pyview/wiki/Run-VIEW:-getting-started)|[Contents](Tutorial#contents)||
+|[Run VIEW -> getting started](https://github.com/galizia-lab/pyview/wiki/Run-VIEW:-getting-started)|[Contents](Tutorial#contents)|[Components of VIEW window](Components-of-VIEW-window)|
