@@ -1,0 +1,11 @@
+### Let's return to the VIEW tab, to create overviews (interactive analysis mode)
+
+<img width="916" alt="Screenshot 2023-01-15 at 13 19 17" src="https://user-images.githubusercontent.com/5683202/213943131-5a904257-57c5-46f9-9a8d-913d0817afea.png">
+
+An overview is a false-color coded display of response patterns. How to calculate responses? That is given by the CTV-Method (in the blue
+box ![blue](https://user-images.githubusercontent.com/5683202/213941285-06161987-0ace-4d48-a7ff-3ffe64d9d737.png)). Method 22 calculates the difference between two time points: **CTV_lastframe** – **CTV_firstframe** (average of three frames each). Here, frame 20 is well before the stimulus, frame 30 is in the middle of the stimulus. Which measurement is used is selected in “Data Manager”
+(orange box ![orange](https://user-images.githubusercontent.com/5683202/213941332-1f2cd015-ec2b-4ffe-b2b0-cbcf80f7bb1f.png)). Click on Generate(new) to get the false-color coded image – shown here to the right. Many settings allow for fine tuning (see green box ![green](https://user-images.githubusercontent.com/5683202/213941164-fd312441-f485-47be-ac8d-6de13289fa83.png), most in the section “output”). Play with the flags – for example, try the difference between frames 45 and 25. Most important: **Signal_FilterSpaceFlag** and **Signal_FilterSpaceSize** (for filtering); **SO_individualScale** (value 3 for min/max taken from image, value 0 for min/max taken from flags **SO_MV_scalemax** and **SO_MV_scalemin**). When you have created too many overviews and you are confused, close all windows (red box ![red](https://user-images.githubusercontent.com/5683202/213941247-85b1c3cb-210d-40b5-a81a-8773062e55a4.png)). (Many flags have names with ‘SO_’ at the beginning, for ‘Show Overviews’. ‘LE_’ stands for ‘Load Experiment’ related flags. ‘CTV_’ stands for ‘Curve to Value’, since a time trace/curve is converted to a single value to show, for example, response strength). If you played around too much with flags, and want to go back to the initial flag settings, you can always reload the .yml file (arrow)
+
+|Previous page| Contents|Next page|
+|:------------|---------|---------:|
+|[ILTIS: ROIs and traces](https://github.com/galizia-lab/pyview/wiki/ILTIS:-ROIs-and-traces)|[Contents](#contents)|[Introduction](Introduction)|
