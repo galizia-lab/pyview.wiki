@@ -17,3 +17,8 @@ structure defined by these flags is created when VIEW is used, if those folders 
 Other flags include which filters to be used, etc.
 
 In this hands-on handbook we do not go through all flag settings: use the Wiki instead.
+
+
+|Previous page| Contents|Next page|
+|:------------|---------|---------:|
+|[Define experiment -> create a list file](https://github.com/galizia-lab/pyview/wiki/Define-experiment-:-----create-a-list-file)|[Contents](Tutorial#contents)|[Philosophy of the program](Philosophy-of-the-program)|
