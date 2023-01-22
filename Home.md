@@ -17,7 +17,7 @@ Each of these steps offers a variety of options controlled by "flags" (e.g. diff
  
 Dimension two - data analysis process: the user has interactive access to the data in order to evaluate it, and interactive access to all flag values, allowing the user to select the appropriate settings. Once the flags are chosen, the user generates a list of all measurements to be evaluated, and thus analyzes the entire dataset with identical settings, allowing for powerful (and correct) statistical analysis. 
 
-PyView is based on a previous version (VIEW) written in IDL, mostly by Giovanni Galizia (1996-2015) with the help of many people, and is now written in Python, mostly by Ajay Kumaraswamy (2019), again with the help of many people, and including modules from various sources.
+PyView is based on a previous version (VIEW) written in IDL, mostly by Giovanni Galizia (1996-2015) with the help of many people, and is now written in Python, mostly by AjayRama Kumaraswamy (2019-2021), again with the help of many people, and including modules from various sources.
 
 # Contents
 - [Getting Started (Installation and basic usage)](Getting-Started)
