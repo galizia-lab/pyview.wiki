@@ -11,7 +11,7 @@ measurements can be deleted.
 - ![yellow](https://user-images.githubusercontent.com/5683202/213941345-baa33bdb-da1a-493b-a227-526016752f20.png) Log window reporting about events/calculations/errors. (Please check also the terminal window for error reports from python).
 
 
-### More about the PyView-GUI window:
+### More about the VIEW window:
 
 <img width="606" alt="Screenshot 2023-01-15 at 13 17 37" src="https://user-images.githubusercontent.com/5683202/213940001-fcf4545b-f225-4a65-abbe-7316cf6744dd.png">
 
