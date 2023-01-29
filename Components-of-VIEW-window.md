@@ -1,4 +1,4 @@
-### Let’s have a look at the components of the PyView-GUI window now:
+### Let’s have a look at the components of the VIEW window now:
 
 <img width="606" alt="Screenshot 2023-01-15 at 13 17 27" src="https://user-images.githubusercontent.com/5683202/213939996-bf082ec6-04f5-46e4-86f6-b0ea9ed38ae4.png">
 
