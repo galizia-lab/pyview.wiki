@@ -1,6 +1,6 @@
 ## Switch tab to ILTIS
 
-So, the data is loaded. Now, the next step in data analysis, is to look at the data interactively. For this purpose, change into the ILTIS section of VIEW.
+So, the data is loaded. Now, the next step in data analysis, is to look at the data interactively. For this purpose, change into the ILTIS section of PyView.
 
 <img width="670" alt="Screenshot 2023-01-15 at 13 17 49" src="https://user-images.githubusercontent.com/5683202/213941761-3378677f-aa70-4043-a0cd-581b49f4725a.png">
 
