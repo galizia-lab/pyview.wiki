@@ -6,7 +6,7 @@ Traces are created in “Visualize GDM traces” (purple box ![purple](https://u
 settings defined (green box ![green](https://user-images.githubusercontent.com/5683202/213941164-fd312441-f485-47be-ac8d-6de13289fa83.png)). The flag RM_ROITrace selects which format traces are stored in. In our case, that is “3”.
 
 Click on “Visualize GDM Traces” to open the appropriate window. In this window, you can display traces for up to three areas. This view is
-different from the view in ILTIS in that it uses the same code to be generated that is used for batch analysis (see #TODO).
+different from the view in ILTIS in that it uses the same code to be generated that is used for batch analysis (see [Batch analysis: traces](https://github.com/galizia-lab/pyview/wiki/Batch-analysis:-traces)).
 
 |Previous page| Contents|Next page|
 |:------------|---------|---------:|
