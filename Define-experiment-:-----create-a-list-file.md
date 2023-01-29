@@ -16,7 +16,7 @@ This mimics 9 measurements (lines) in a single animal (file). Each measurements 
 measurement. Columns include a label for the animal, cycle (this is ms for each frame), DBB1 (location of the file with the data, in the case of synthetic data no file), OConc (concentration of the stimulus – in this particular case used to create fictive responses of different size and polarity), Odour (nature of the stimulus), StimON-StimOFF (given here as frame numbers).
 
 The file `view/flags_and_metadata_definitions/metadata_definition.csv` in the repository contains all possible column names that are used in
-VIEW. This includes information about more complex stimulus timing settings, treatments with pharmacological substances, absolute time of
+PyView. This includes information about more complex stimulus timing settings, treatments with pharmacological substances, absolute time of
 measurement, time of measurement relative to beginning of the experiment, size of pixels, age or sex of the animal, and many more.
 
 
