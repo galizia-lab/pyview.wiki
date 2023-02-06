@@ -32,4 +32,4 @@ Running the program will create movies for each measurement in subfolders of 04_
 
 |Previous page| Contents|Next page|
 |:------------|---------|---------:|
-|[Generating Movies](Generating-Movies)|[Contents](#contents)|[Batch analysis: tapestries](https://github.com/galizia-lab/pyview/wiki/Batch-analysis:-tapestries)|
+|[Generating Movies](Generating-Movies)|[Contents](Tutorial#contents)|[Batch analysis: tapestries](https://github.com/galizia-lab/pyview/wiki/Batch-analysis:-tapestries)|
