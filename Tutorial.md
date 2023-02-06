@@ -1,6 +1,6 @@
 # Welcome to the tutorial of PyView!
 
-This tutorial provides a quick introduction to the philosophy and concepts underlying the tools, as well as a hands-on tour of its GUI and batch processing capabilities. Please take 10-30 minutes to complete this tutorial, afterwards using VIEW with your own data will be much easier.
+This tutorial provides a quick introduction to the philosophy and concepts underlying the tools, as well as a hands-on tour of its GUI and batch processing capabilities. Please take some time to complete this tutorial, afterwards using VIEW with your own data will be much easier (we estimate one hour, or two if you dig deep).
 
 # Contents
 - [Introduction](Introduction)
