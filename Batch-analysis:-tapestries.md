@@ -12,8 +12,8 @@ You can run this file directly in python (command line, or calling it from a pyt
 You should adapt this file to your own data. Most importantly, for each animal, you have to create a layout (the order of images in the
 tapestry). And you need to specify flags, in particular for the limits of false-color coding. Therefore, **each animal needs its own `tapestry_animal.yml` file**. In the file `create_tapestry_synthetic.py`, you will then list all tapestry .yml files
 
-- Specify which animals/.yml combinations are to be evaluated (here it is “04_PROGS/tapestry_ctv22_individual.yml”, and a second
-tapestry “04_PROGS/tapestry_ctv22_global.yml”)
+- Specify which animals/.yml combinations are to be evaluated (here it is “06_PROGS/tapestry_ctv22_individual.yml”, and a second
+tapestry “06_PROGS/tapestry_ctv22_global.yml”)
 - You can add options for additional text to be written next to the overviews.
 
 Run the python program – it will create a folder “04_OUTPUT/tapestries/”. In that folder, we copied all relevant files (the python program and
@@ -30,7 +30,7 @@ lower concentrations the effect of noise is more visible. There is a negative pa
 
 
 ## Example 2
-In our example, tapestry_ctv22_global (flag: SO_individualScale: 0) has limits of -0.2 and 0.2 (in the “04_PROGS/tapestry_ctv22_global.yml”
+In our example, tapestry_ctv22_global (flag: SO_individualScale: 0) has limits of -0.2 and 0.2 (in the “06_PROGS/tapestry_ctv22_global.yml”
 file). In the tapestry the increasing responses with increasing concentrations are clearly visible.
 
 
