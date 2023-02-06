@@ -14,7 +14,7 @@ We would need to save the ROIs next, in order to work with them later. We illust
 
 <img width="622" alt="Screenshot 2023-01-15 at 13 19 03" src="https://user-images.githubusercontent.com/5683202/213942956-722a5080-3524-4c45-aedf-f755d07bc17c.png">
 
-Here the view in “current frame” is: all measurements overlayed, each with its own color as indicated in the “select data” frame, traces shown
+Here the view in “current frame” is: all measurements overlayed (just select all measurements in the select data window, by using the shift button while clicking on measurements), each with its own color as indicated in the “select data” frame, traces shown
 for ROI 5, as indicated in the “ROI label” window, colors of the traces as for the frames from “select data”. The frame shown is indicated by the vertical line in the traces window (frame 34). The ROIs are shown in the frame view. (BTW: you can change ROI position and size any time
 using the mouse).
 
