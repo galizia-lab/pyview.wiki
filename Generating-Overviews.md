@@ -8,4 +8,4 @@ box ![blue](https://user-images.githubusercontent.com/5683202/213941285-06161987
 
 |Previous page| Contents|Next page|
 |:------------|---------|---------:|
-|[ILTIS: ROIs and traces](https://github.com/galizia-lab/pyview/wiki/ILTIS:-ROIs-and-traces)|[Contents](#contents)|[Generating Traces](Generating-Traces)|
+|[ILTIS: ROIs and traces](https://github.com/galizia-lab/pyview/wiki/ILTIS:-ROIs-and-traces)|[Contents](Tutorial#contents)|[Generating Traces](Generating-Traces)|
