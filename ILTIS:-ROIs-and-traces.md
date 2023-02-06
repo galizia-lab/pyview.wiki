@@ -28,4 +28,4 @@ Where are ROIs saved? That is stated in the .yml file, in the flag **STG_Odormas
 
 |Previous page| Contents|Next page|
 |:------------|---------|---------:|
-|[Components of ILTIS window](Components-of-ILTIS-window)|[Contents](#contents)|[Generating Overviews](Generating-Overviews)|
+|[Components of ILTIS window](Components-of-ILTIS-window)|[Contents](Tutorial#contents)|[Generating Overviews](Generating-Overviews)|
