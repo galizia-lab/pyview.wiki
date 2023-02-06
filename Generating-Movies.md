@@ -12,4 +12,4 @@ All work in interactive analysis mode leads to selecting the right flags values.
 
 |Previous page| Contents|Next page|
 |:------------|---------|---------:|
-|[Generating Traces](Generating-Traces)|[Contents](#contents)|[Batch analysis: movies](https://github.com/galizia-lab/pyview/wiki/Batch-analysis:-movies)|
+|[Generating Traces](Generating-Traces)|[Contents](Tutorial#contents)|[Batch analysis: movies](https://github.com/galizia-lab/pyview/wiki/Batch-analysis:-movies)|
