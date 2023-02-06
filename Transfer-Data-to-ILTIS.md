@@ -14,4 +14,4 @@ measurement that is shown in the window, select “Selectively import data from 
 
 |Previous page| Contents|Next page|
 |:------------|---------|---------:|
-|[Components of PyView window](Components-of-PyView-window)|[Contents](Tutorial#contents)|[Components of ILTIS window](Components-of-ILTIS-window)|
+|[Components of VIEW window](Components-of-VIEW-window)|[Contents](Tutorial#contents)|[Components of ILTIS window](Components-of-ILTIS-window)|
