@@ -8,6 +8,8 @@ The ILTIS panel allows to visualize single frames, time traces, and to select ar
 - ![green](https://user-images.githubusercontent.com/5683202/213941164-fd312441-f485-47be-ac8d-6de13289fa83.png) List of measurements. The names are created from columns in the .list file, and can be adjusted (flag: LE_labelColumns).
 
 <img width="711" alt="Screenshot 2023-01-15 at 13 18 21" src="https://user-images.githubusercontent.com/5683202/213942150-26f253e3-25b1-4a94-98be-6aa42cb2a9de.png">
+<img width="667" alt="Screenshot 2023-01-15 at 13 18 37" src="https://user-images.githubusercontent.com/10669170/216993489-c8499fa4-528e-4427-9b3c-cee6ffcdf0fe.png">
+
 
 - ![orange](https://user-images.githubusercontent.com/5683202/213941332-1f2cd015-ec2b-4ffe-b2b0-cbcf80f7bb1f.png) Area to show time traces. Here, multiple measurements are chosen, and one ROI, showing the responses to different stimuli in one location.
 - ![purple](https://user-images.githubusercontent.com/5683202/213941310-ac3ebeff-0f5a-4101-8a8e-5ccb240ffd69.png) Area to select ROIs. Change the name of the ROI here.
