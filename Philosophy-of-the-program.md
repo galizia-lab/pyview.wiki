@@ -1,4 +1,5 @@
 PyView is organized in a series of separate steps/sections, each with its own flags (settings).
+(Tltr? Just read the headers and jump a page ahead to “Hands on handbook” – you can always come back here!)
 
 ## Define experiment -> create a list file
 An experiment consists of multiple measurements in one animal (or preparation). For example, we record odor-evoked activity patterns in the
