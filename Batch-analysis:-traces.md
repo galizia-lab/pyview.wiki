@@ -27,5 +27,5 @@ Playing with the traces file in Excel:
 
 |Previous page| Contents|Next page|
 |:------------|---------|---------:|
-|[Batch analysis: tapestries](https://github.com/galizia-lab/pyview/wiki/Batch-analysis:-tapestries)|[Contents](#contents)||
+|[Batch analysis: tapestries](https://github.com/galizia-lab/pyview/wiki/Batch-analysis:-tapestries)|[Contents](Tutorial#contents)||
 
