@@ -11,7 +11,7 @@ In this tutorial, let’s first export movies.
 Batch analysis is done by running a python script.
 In the folder “06_PROGS”, you will find the file export_movies_synthetic.py.
 
-You can run this file directly in python, remember that you need to be in the environment created for view (e.g. conda activate view_py310, if view_py310 was the name you have given to the environment. You might have to change directory to this 06_PROGS folder (e.g., in windows, type “cd ” in the command line and then drag and drop the 06_PROGS folder and press enter). Once you are in the right folder, in the right environment, you call the program on the command line:  ‘python export_movies_synthetic.py’, or you call it from within a python editor. 
+You can run this file directly in python, remember that you need to be in the environment created for view (e.g. conda activate view_py310, if view_py310 was the name you have given to the environment. You might have to change directory to this 06_PROGS folder (e.g., in windows, type “cd ” in the command line and then drag and drop the 06_PROGS folder and press enter). Once you are in the right folder, and in the right environment, you can call the program on the command line:  ‘python export_movies_synthetic.py’. Alternatively, you can run the program from within a python editor. 
 
 Please adapt this file to your own data/settings. Note the following most important things:
 - Within each animal, specify which measurements are to be evaluated (in column “Analyze” of the animal.list file, i.e. the file
