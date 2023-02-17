@@ -5,6 +5,7 @@ difference between 45 and 25, using CTV 22 (as experimented in VIEW, see above).
 
 Similar to the situation for movies, do the following:
 In the folder “06_PROGS”, you will find the file `create_tapestry_synthetic.py`.
+(For Windows: make sure you use the latest version of [create_tapestry_synthetic.py](https://github.com/galizia-lab/pyview/blob/master/synthetic_data/06_PROGS/create_tapestry_synthetic.py)')
 
 You can run this file directly in python (command line, or calling it from a python editor), within the right environment.
 
