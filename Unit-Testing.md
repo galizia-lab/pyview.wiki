@@ -5,5 +5,5 @@
 6. Change directory to the root of the source code directory: `cd pyview`
 7. Run individual tests or all tests as below:
    
-   1. **All tests**: `nosetests -v`
-   2. **Individual test**: `nosetests -v tests/<test_file>.py`
+   1. **All tests**: `pytest -v`
+   2. **Individual test**: `pytest -v tests/<test_file>.py`
