@@ -83,7 +83,7 @@ Repeat the same procedure as you did above for install VIEW, except, by navigati
 VIEW is being developed together with ILTIS and tillvisionio. Please update ILTIS and tillvisionio whenever you update VIEW, so as to avoid issues due to compatibility.
 
 ### Updating VIEW as a developer
-1. Activate the environment created [above](#creating-a-python-environment-and-installing-caiman), for example using `conda activate <environment name>` or `pipenv shell`
+1. Activate the environment created [above](#step-2-creating-a-python-environment), for example using `conda activate <environment name>` or `pipenv shell`
 2. Navigate into the folder containing the source code. `cd <drag the folder 'pyview' here from file explorer>`. This folder was created [above](#step-1-download-and-organize-source-code). Check that this folder contains the file `pyproject.toml`.
 3. Sync metadata details (essentially metadata of changes) from the remote repository: `git fetch`
 4. Checkout the branch from which you want to update ("master" or "dev"), e.g.: `git checkout master`. This is required for the next step.
