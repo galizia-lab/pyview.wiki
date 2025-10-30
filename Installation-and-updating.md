@@ -82,22 +82,21 @@ Repeat the same procedure as you did above for install VIEW, except, by navigati
 # Updating to latest version as a developer
 VIEW is being developed together with ILTIS and tillvisionio. Please update ILTIS and tillvisionio whenever you update VIEW, so as to avoid issues due to compatibility.
 
-### Updating ILTIS as a developer
+### Updating VIEW as a developer
 1. Activate the environment created [above](#creating-a-python-environment-and-installing-caiman), for example using `conda activate <environment name>` or `pipenv shell`
-2. Navigate into the folder containing the source code. `cd <drag the folder 'iltis' here from file explorer>`. This folder was created [above](#step-1-download-and-organize-source-code). Check that this folder contains the file `setup.py`.
-3. Checkout your master branch. `git checkout master`. This is required for the next step.
-4. Update your repository to changes from remote:
-`git pull origin master --tags`. If the output of this command is "Already up to date", no updates are available and you can skip the remaining steps.
-5. Check the available tags either by checking "Repository"->"Tags" (on the left panel) or using the command `git tag` in Powershell.
-6. Checkout a version you want to install using the command `git checkout <tag-name>`. Using the latest tag is recommended. You have successfully switched to the latest tag if you see the output `Note: switching to ..... Head is now at ......`(**If no tags exist,** checkout the master using `git checkout master`.)
-7. Update the installation of ILTIS in your environment
-`pip install -U ./`
+2. Navigate into the folder containing the source code. `cd <drag the folder 'pyview' here from file explorer>`. This folder was created [above](#step-1-download-and-organize-source-code). Check that this folder contains the file `pyproject.toml`.
+3. Sync metadata details (essentially metadata of changes) from the remote repository: `git fetch`
+4. Checkout the branch from which you want to update ("master" or "dev"), e.g.: `git checkout master`. This is required for the next step.
+5. [Optional, skip if not installing a tag] Check the available tags either here on GitHub (https://github.com/galizia-lab/pyview/tags)
+6. Update your local repository with changes from remote:
+`git pull --tags`. If the output of this command is "Already up to date", no updates are available and you can skip the remaining steps.
+7. [Optional, skip if not installing a tag] Checkout a version you want to install using the command `git checkout <tag-name>`. Using the latest tag is recommended. You have successfully switched to the latest tag if you see the output `Note: switching to ..... Head is now at ......`(**If no tags exist,** checkout as branch directly, for example using `git checkout master`.)
+8. Update the installation of VIEW in your environment
+`pip install -e ./`
 <br> **NOTE:** you might be prompted, multiple times, for your password associated with your ssh key for gitlab.inf.uni-konstanz.de
-## Updating tillvisionio
-Repeat the same steps as for [updating ILTIS](#updating-iltis) above but by navigating into the folder "tillvisionio".
+
+## Updating ILTIS
+Repeat the same steps as for [updating View](#updating-view-as-a-developer) above but by navigating into the folder "tillvisionio".
 
 ### Updating tillvisionio as as developer
-Repeat the same steps as for [updating ILTIS](#updating-iltis) above but by navigating into the folder "tillvisionio".
-
-### Updating VIEW as a developer
-Repeat the same steps as for [updating ILTIS](#updating-iltis) above but by navigating into the folder "view".
+Repeat the same steps as for [updating View](#updating-view-as-a-developer) above but by navigating into the folder "tillvisionio".
