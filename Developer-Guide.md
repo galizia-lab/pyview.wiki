@@ -2,7 +2,7 @@ This page contains some resources for developers trying to extend PyView or inco
 
 # Dev Environment set up and unit testing
 - Setting up dev environment in conda: [Installation-and-updating](Installation-and-updating)
-- Unit Testing: [Unit-Testing](Unit-Testing)
+- Unit and Feature Testing: [Unit-and-Feature-Testing](Unit-and-Feature-Testing)
 
 # Guides
 1. [How to add new flags](Guide-to-adding-new-flags)
