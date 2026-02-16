@@ -69,14 +69,14 @@ Follow instructions [here](Creating-a-python-environment), but instead using the
 ### Step 3: Installing view
 1. Open a terminal/Powershell.
 2. Activate the environment `view` created [above](#step-2-creating-a-python-environment), for example using `conda activate <environment name>`
-3. Navigate into the folder containing the source code of view (for example: `cd <drag the folder 'tillvisionio' here from file explorer>`). This folder was created in Step 1 [above](#step-1-download-and-organize-source-code). Check that this folder contains the file `setup.py` by typing "ls" and then pressing enter.
+3. Navigate into the folder containing the source code of view (for example: `cd <drag the folder 'pyview' here from file explorer>`). This folder was created in Step 1 [above](#step-1-download-and-organize-source-code). Check that this folder contains the file `pyproject.toml` by typing "ls" and then pressing enter.
 4. Check the available tags either by checking "Repository"->"Tags" (on the left panel) or using the command `git tag` in Powershell.
 5. Checkout a version you want to install using the command `git checkout <tag-name>`. Using the latest tag is recommended. You have successfully switched to the latest tag if you see the output `Note: switching to ..... Head is now at ......`(**If no tags exist,** checkout the master using `git checkout master`.)
-6. Install view in developer mode: `pip install -e .` (Note the "." at the end)<br> (**NOTES:** (1) you might be prompted, multiple times, for your password associated with your ssh key for gitlab.inf.uni-konstanz.de (2) If you get an error at this stage saying **"failed to verify SSL certificate"**, try to do `pip install setuptools-scm` first and then `pip install .`)<br>
+6. Install view in developer mode: `pip install -e "./[dev]"` (Note the "." at the end)<br> (**NOTES:** (1) you might be prompted, multiple times, for your password associated with your ssh key for gitlab.inf.uni-konstanz.de (2) If you get an error at this stage saying **"failed to verify SSL certificate"**, try to do `pip install setuptools-scm` first and then `pip install -e "./[dev]"`)<br>
 7. You have successfully installed view in developer mode!
 
 ### Step 4: Install ILTIS and tillvisionio in developer mode
-Repeat the same procedure as you did above for install VIEW, except, by navigating into the folder "iltis"  or "tillvisio". It is important to install these two in developer mode (i.e., using `pip install -e .`) after VIEW as view will automatically download and install versions of ILTIS and tillvisionio specified in its `setup.py` during installation, 
+Repeat the same procedure as you did above for install VIEW, except, by navigating into the folder "iltis"  or "tillvisio". Note that the commands to use here are `pip install -e "./"` as there are no specific development dependencies specified for "iltis" and "tillvisionio", in contrast to "view". It is important to install these two in developer mode (i.e., using `pip install -e .`), as installing view will automatically download and install versions of ILTIS and tillvisionio specified in its `pyproject.toml`. 
 
 
 # Updating to latest version as a developer
@@ -92,11 +92,11 @@ VIEW is being developed together with ILTIS and tillvisionio. Please update ILTI
 `git pull --tags`. If the output of this command is "Already up to date", no updates are available and you can skip the remaining steps.
 7. [Optional, skip if not installing a tag] Checkout a version you want to install using the command `git checkout <tag-name>`. Using the latest tag is recommended. You have successfully switched to the latest tag if you see the output `Note: switching to ..... Head is now at ......`(**If no tags exist,** checkout as branch directly, for example using `git checkout master`.)
 8. Update the installation of VIEW in your environment
-`pip install -e ./`
-<br> **NOTE:** you might be prompted, multiple times, for your password associated with your ssh key for gitlab.inf.uni-konstanz.de
+`pip install -e "./[dev]"`
+<br> **NOTE:** you might be prompted, multiple times, for your password associated with your ssh key for github
 
 ## Updating ILTIS
-Repeat the same steps as for [updating View](#updating-view-as-a-developer) above but by navigating into the folder "tillvisionio".
+Repeat the same steps as for [updating View](#updating-view-as-a-developer) above but by navigating into the folder "tillvisionio" and using the command "pip install -e ./"
 
 ### Updating tillvisionio as as developer
-Repeat the same steps as for [updating View](#updating-view-as-a-developer) above but by navigating into the folder "tillvisionio".
+Repeat the same steps as for [updating View](#updating-view-as-a-developer) above but by navigating into the folder "tillvisionio" and using the command "pip install -e ./"
