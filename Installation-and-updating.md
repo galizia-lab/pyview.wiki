@@ -26,7 +26,7 @@ This page contains information about installing and updating VIEW. There are two
 
   [advanced] You could also install the latest developmental version of VIEW which might have minor issues:
 
-`pip install git+https://git@github.com/galizia-lab/pyview.git@master`
+`pip install git+https://git@github.com/galizia-lab/pyview.git@dev`
 
 **You have successfully installed VIEW!**
 
