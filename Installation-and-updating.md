@@ -31,15 +31,11 @@ This page contains information about installing and updating VIEW. There are two
 **You have successfully installed VIEW!**
 
 ## Updating VIEW
-1. Open terminal or Anaconda Powershell.
-2. Activate the environment created [above](#creating-a-python-environment), using `conda activate view_py310`
-3. Take note of the latest tag of VIEW from [here](https://github.com/galizia-lab/pyview/tags). Install view by typing the following (replace `<tag name>` with the latest tag, e.g.: 0.8.9)
-`pip install git+https://git@github.com/galizia-lab/pyview.git@<tag name>`
-[advanced] current development version: `pip install git+https://git@github.com/galizia-lab/pyview.git@master`  
+Reinstall VIEW using the same steps as for [installing view](#installing-view) choosing a new tag or the dev branch URL.
 ```
 NOTE:
 ---
-For VIEW version 0.8.11 and above, each version of VIEW is tied to particular versions of Tillvisionio and ILTIS. This means that if newer versions are installed, they will be downgraded to the version specified by VIEW. Take care!
+For VIEW version 0.8.11 and above, each version of VIEW is tied to particular versions of Tillvisionio and ILTIS. This means that if newer versions of these libraries are installed, they will be downgraded to the version specified by VIEW being installed. Take care!
 ```  
 **You have updated successfully VIEW to a new version!**
 
@@ -64,7 +60,7 @@ For VIEW version 0.8.11 and above, each version of VIEW is tied to particular ve
 Each command will create a new folder called "view" or "iltis" or "tillvisionio". These folders contains the source code of different repositories.
 
 ## Step 2: Creating a python environment
-Follow instructions [here](Creating-a-python-environment), but instead using the conda file "conda_py310_dev_***.yml"
+Follow instructions [here](Creating-a-python-environment), but instead using the conda file "conda_py310_dev_***.yml". For linux,  use "conda_py310_linux.yml"
 
 ### Step 3: Installing view
 1. Open a terminal/Powershell.
