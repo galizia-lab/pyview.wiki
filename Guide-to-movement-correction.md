@@ -123,7 +123,7 @@ This is a [tapestry](Glossary#tapestry)-style HTML, is named "shift_move_corr_re
 * They have a strong effect on the output of movement correction.
 
 ## Crispness scores
-Running movement correction experiments also creates a table of crispness scores in the "Reports" folder, which can be used to compare the performance for experiments. Crispness, or the sharpness of borders between brightly lit spots and surrounding dark areas, can be qualitatively assessed by visually inspecting mean images in Shift and Shift+Move Reports. This is quantified using a Crispness metric (see "Crispness and focus measures" [here](https://doi.org/10.1016/j.jneumeth.2017.07.031).
+Running movement correction experiments also creates a table of crispness scores in the "Reports" folder, which can be used to compare the performance for experiments. Crispness, or the sharpness of borders between brightly lit spots and surrounding dark areas, can be qualitatively assessed by visually inspecting mean images in Shift and Shift+Move Reports. This is quantified using a Crispness metric (see "Crispness and focus measures" [here](https://doi.org/10.1016/j.jneumeth.2017.07.031)).
 
 ## Load data and compare data before and after movement correction
 Running movement correction experiments also creates a measurement list file in the "Reports" folder. This file has the same file name as the original measurement list file for the animal in question. It can be used to jointly load original data as well and as movement corrected data into VIEW:
