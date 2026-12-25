@@ -241,6 +241,13 @@ Indicates the file from which component masks are sourced
 - 3 : read the .roi file created in ILTIS
 - 4 : read the .roi.tif file created by a processing pipeline
 - 5 : read the .area.tif file created in ILTIS
+- 7 : for napari labels, extension .napari_labels.tif in STG_OdormaskPath (e.g. 05_COOR)
+- 8 : for napari shapes, extension .napari_shapes.csv in STG_OdormaskPath (e.g. 05_COOR)
+For napari labels and/or shapes, names can be given using a csv file, ending `.napari_names.csv`, in STG_OdormaskPath
+Example:
+  index,name
+  1,glom_A
+  3,glom_C
 
 ### Where are the masks located?
 Information about units (e.g. glomeruli) are in folder STG_OdormaskPath (default: "05_COOR".)
